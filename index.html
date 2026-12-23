@@ -2,7 +2,7 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-957+7JnerzjqNjz53miiza0w4+sHfEUzOfnENsWGmYs=' 'sha256-sxVTLJRQhJDpDQrGnWKPysTdQej58qQgxLsFw35DVDY='; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-957+7JnerzjqNjz53miiza0w4+sHfEUzOfnENsWGmYs=' 'sha256-da9kN+RsnTRDsXl8KcmuYVe7arueg15YWqFquFyVTh0='; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src https:; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dutchweek Universe</title>
 <meta name="robots" content="noindex, nofollow">
@@ -235,6 +235,64 @@ details[open]>summary{margin-bottom:10px}
 .eenmalig code{font:600 16px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .ww{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
 
+/* gegevens uit de tools */
+.midden{max-width:860px}
+.kolommen{columns:350px 3;column-gap:14px}.kolommen>*{break-inside:avoid;margin-bottom:14px}.kolommen.naast{columns:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px;align-items:start}.kolommen.naast>*{margin:0}
+.groep{padding:16px 18px}.midden>.groep{margin-bottom:14px}
+.groep>h2{font-size:15px;display:flex;align-items:center;gap:7px;margin-bottom:6px;min-height:24px}.groep>h2 .ikoon{margin:-6px -8px -6px auto}
+.groep .meta{font-weight:400;letter-spacing:0}
+.stip{width:10px;height:10px;border-radius:50%;flex:none}
+.tussen{font-size:17px;margin:18px 0 12px}
+.vrij{white-space:pre-wrap;overflow-wrap:anywhere}p.vrij{margin:6px 0}
+.blok-meta{display:block;margin-top:1px}
+.kies .in{width:auto;max-width:100%;font-weight:600}
+.taak{align-items:center}.taak.sub{padding-left:34px}
+.taak button.tekst{border:0;background:none;text-align:left;padding:2px 0;font-size:14px;white-space:normal}
+.taak .meta{display:block;margin-top:1px}.taak.klaar .wat{text-decoration:line-through}.taak.klaar .tekst{text-decoration:none}
+.taak button.tekst:hover .wat{color:var(--blue-tekst)}
+.chips{display:flex;flex-wrap:wrap;gap:5px;justify-content:flex-end;max-width:46%}.regel .chips .chip{margin:0}
+.velden{margin:0;display:grid;grid-template-columns:minmax(96px,132px) minmax(0,1fr);gap:8px 14px;font-size:13.5px}
+.velden dt{color:var(--muted)}.velden dd{margin:0;overflow-wrap:anywhere}
+.tijdrij{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:8px 0;border-top:1px solid var(--line-soft);font-size:13.5px}
+.sectie+.tijdrij,.groep>h2+.tijdrij{border-top:0}
+.tijdrij>b{font-variant-numeric:tabular-nums;color:var(--ink-strong);font-weight:600;white-space:nowrap}
+.dagen{display:flex;gap:6px;padding:10px;overflow-x:auto;width:fit-content;max-width:100%}
+.dagen button{border:1px solid transparent;border-radius:10px;background:var(--surface-2);padding:7px 0;width:54px;flex:none;display:grid;justify-items:center;font-size:12px;color:var(--muted)}
+.dagen button b{font-size:16px;line-height:1.2;color:var(--ink-strong)}.dagen button.vandaag{border-color:var(--blue)}
+.dagen button.gekozen,.dagen button.gekozen b{color:#fff}.dagen button.gekozen{background:var(--grad)}
+.agrij{display:grid;grid-template-columns:66px minmax(0,1fr);gap:12px;padding:7px 0;font-size:13.5px}
+.agrij>b{font-weight:600;font-variant-numeric:tabular-nums;color:var(--muted)}
+.agrij>div{border-left:3px solid var(--k);padding-left:10px;overflow-wrap:anywhere}
+.link.kaal{color:inherit;font-weight:inherit;text-decoration:none;text-align:left}.link.kaal:hover{color:var(--blue-tekst)}
+.pakrij{display:grid;grid-template-columns:minmax(0,1fr) 70px 116px;gap:10px;align-items:center;padding:6px 0;font-size:13.5px}.pakrij .meta{text-align:right;white-space:nowrap}
+.voortgang{display:block;height:7px;border-radius:4px;background:var(--hover);overflow:hidden;box-shadow:inset 0 0 0 1px var(--line)}.voortgang i{display:block;height:100%;background:var(--blue)}
+.groep>.voortgang{margin:2px 0 7px}
+.rechts{display:inline-flex;align-items:center;gap:8px}
+.stappen{margin:0;padding-left:20px;display:grid;gap:5px;font-size:13.5px}
+.termrij{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,220px);gap:12px;align-items:center;padding:8px 0;border-top:1px solid var(--line-soft)}
+.toolbinnen{grid-column:2/-1}
+
+/* verkoop en dagrapport */
+.midden-groot{font-size:32px}
+.daynav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 12px;margin-bottom:16px}.daynav input{width:auto}
+.rapport{display:grid;gap:14px;max-width:980px}.rapkop h2{font-size:18px}.rapkop p{margin-top:4px}
+.rapblok{padding:16px 18px;display:grid;gap:14px}.rapblok>header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.rapblok h3{font-size:16px}
+.rapblok.totaal{border-color:var(--line-strong)}
+.cijfers.vier{grid-template-columns:repeat(4,minmax(0,1fr))}
+.rapvak{display:grid;grid-template-columns:1fr 1fr;gap:18px 26px;align-items:start}
+.cijf{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}.cijf+.cijf{margin-top:12px}
+.cijf th{font-size:12px;font-weight:600;color:var(--muted);text-align:left;padding:4px 0}.cijf td{padding:5px 0;border-top:1px solid var(--line-soft)}
+.cijf .r{text-align:right;padding-left:12px;white-space:nowrap}.cijf tfoot td{font-weight:650;color:var(--ink-strong);border-top:1px solid var(--line-strong)}
+.schuif{overflow-x:auto}
+.uurbalk{display:flex;align-items:flex-end;gap:4px;height:74px}.uurbalk div{flex:1;max-width:44px;display:grid;justify-items:center;gap:4px;font-size:11px;color:var(--muted)}
+.uurbalk i{display:block;width:100%;background:var(--blue);border-radius:3px 3px 0 0}
+
+/* een tool binnen Universe */
+main.metkader{max-width:none;padding:0;display:flex;flex-direction:column;height:calc(100dvh - var(--top-h) - var(--boven))}
+.toolbalk{display:flex;align-items:center;gap:8px;padding:9px 18px;background:var(--surface);border-bottom:1px solid var(--line)}
+#toolkader,.kaderleeg{flex:1;width:100%;border:0;background:#fff;min-height:0}
+.kaderleeg{display:grid;place-items:center;color:#5E6A71;padding:20px;text-align:center}
+
 /* venster, toast, laden */
 dialog{border:1px solid var(--line);border-radius:16px;padding:0;width:min(620px,calc(100vw - 24px));max-height:calc(100dvh - 40px);background:var(--surface);color:var(--ink);box-shadow:var(--shadow-lg);overflow:hidden}
 dialog[open]{display:flex;flex-direction:column}
@@ -308,6 +366,25 @@ dialog>footer{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;padd
 :root[data-toestel="telefoon"] dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:18px 18px 0 0;max-height:calc(100dvh - 30px - var(--boven))}
 :root[data-toestel="telefoon"] dialog>footer{padding-bottom:calc(14px + var(--onder))}
 :root[data-toestel="telefoon"] dialog>footer>*{flex:1}
+:root[data-toestel="telefoon"] .kop .acties{width:100%}
+:root[data-toestel="telefoon"] h1.dubbel{display:none}
+:root[data-toestel="telefoon"] .kies{flex:1 1 100%}:root[data-toestel="telefoon"] .kies .in{width:100%}
+:root[data-toestel="telefoon"] .kolommen{columns:auto}:root[data-toestel="telefoon"] .kolommen.naast{grid-template-columns:minmax(0,1fr)}
+:root[data-toestel="telefoon"] .groep{padding:15px 14px}
+:root[data-toestel="telefoon"] .taak button.tekst{font-size:15px;min-height:44px}
+:root[data-toestel="telefoon"] .taak.sub{padding-left:22px}
+:root[data-toestel="telefoon"] .chips{max-width:38%}
+:root[data-toestel="telefoon"] .tijdrij{grid-template-columns:96px minmax(0,1fr)}
+:root[data-toestel="telefoon"] .velden{grid-template-columns:minmax(0,1fr);gap:1px}:root[data-toestel="telefoon"] .velden dd{margin-bottom:10px}
+:root[data-toestel="telefoon"] .dagen button{width:48px;height:52px}
+:root[data-toestel="telefoon"] .pakrij{grid-template-columns:minmax(0,1fr) 116px}:root[data-toestel="telefoon"] .pakrij .voortgang{grid-column:1/-1;grid-row:2}
+:root[data-toestel="telefoon"] .cijfers.vier{grid-template-columns:1fr 1fr}
+:root[data-toestel="telefoon"] .rapvak{grid-template-columns:minmax(0,1fr)}
+:root[data-toestel="telefoon"] .rapblok{padding:15px 14px}
+:root[data-toestel="telefoon"] .daynav input{flex:1 1 150px}:root[data-toestel="telefoon"] .daynav .groei{flex:1 1 100%;height:0;margin:-4px 0}:root[data-toestel="telefoon"] .daynav>.groei~*{flex:1}
+:root[data-toestel="telefoon"] .ww{grid-template-columns:minmax(0,1fr)}
+:root[data-toestel="telefoon"] .termrij{grid-template-columns:minmax(0,1fr)}
+:root[data-toestel="telefoon"] main.metkader{padding:0}
 /* laptopversie in een smal venster: blijft de laptopversie, alleen compacter */
 @media(max-width:1000px){.mini .t{display:none}}
 .hint-smal{display:none}
@@ -320,12 +397,24 @@ dialog>footer{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;padd
   :root[data-toestel="laptop"] .tool{grid-template-columns:auto 1fr}:root[data-toestel="laptop"] .tool .veld{grid-column:1/-1}
 }
 @media(max-width:700px){
+  :root[data-toestel="laptop"] .rapvak{grid-template-columns:minmax(0,1fr)}
+  :root[data-toestel="laptop"] .cijfers.vier{grid-template-columns:1fr 1fr}
   :root[data-toestel="laptop"] .tegel{grid-column:span 12}
   :root[data-toestel="laptop"] .balk{padding:0 14px;gap:9px}
   :root[data-toestel="laptop"] .balk .naam{overflow:hidden;text-overflow:ellipsis;min-width:0}
 }
 @media(max-width:560px){:root[data-toestel="laptop"] .balk .naam{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* afdrukken: alleen het dagrapport, altijd zwart op wit */
+@media print{
+  :root,:root[data-theme="dark"]{--bg:#fff;--surface:#fff;--surface-2:#F4F6F8;--hover:#EEF1F3;--line:#D8DDE1;--line-soft:#E6E9EC;--line-strong:#AAB3BA;--ink:#222;--ink-strong:#111;--muted:#555;--muted-soft:#666;--blue:#0098DB;--shadow:none;color-scheme:light}
+  @page{margin:14mm}
+  .balk,.zij,.los-balk,#toast,dialog,.proef,.geen-print,.kop{display:none!important}
+  .met-zij{padding:0!important}main{padding:0!important;max-width:none}
+  .rapport{display:block;max-width:none}.rapkop{margin-bottom:12px}.rapblok{break-inside:avoid;margin-bottom:12px}
+  .rapvak{grid-template-columns:1fr 1fr!important}.cijfers.vier{grid-template-columns:repeat(4,1fr)!important}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
 
 </style>
 </head>
@@ -336,7 +425,7 @@ dialog>footer{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;padd
 <script src="config.js"></script>
 <script>
 'use strict';
-const VERSIE = '0.1.1';
+const VERSIE = '0.2.0';
 const TEST = window.UNIVERSE_TEST || null;                       // alleen gevuld in de testomgeving
 const API_URL = (window.UNIVERSE && window.UNIVERSE.api) || '';
 const NU = () => (TEST && TEST.nu ? TEST.nu() : Date.now());
@@ -375,6 +464,11 @@ const ICOON = {
   potlood: svg('<path d="M15.5 5l3.5 3.500L8.5 19H5v-3.500z"/>'), weg: svg('<path d="M4.5 7h15M9.5 7V5h5v2M6.5 7l.8 12.500h9.400L17.5 7"/>'),
   greep: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="9" cy="6" r="1.7"/><circle cx="15" cy="6" r="1.7"/><circle cx="9" cy="12" r="1.7"/><circle cx="15" cy="12" r="1.7"/><circle cx="9" cy="18" r="1.7"/><circle cx="15" cy="18" r="1.7"/></svg>',
   hoek: svg('<path d="M19 11v8h-8M19 19l-8-8"/>'), kopie: svg('<rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2"/><path d="M15.5 8.500V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7.500a2 2 0 0 0 2 2h2.5"/>'),
+  agenda: svg('<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 9.500h16M8.5 3v4M15.5 3v4M8 13h3M8 16.500h3M14 13h2"/>'),
+  kassa: svg('<path d="M4 20V10.500M10 20V4.500M16 20v-7M21 20H3"/>'),
+  camera: svg('<path d="M4.5 8h3l1.500-2.500h6L16.500 8h3A1.500 1.500 0 0 1 21 9.500v8a1.500 1.500 0 0 1-1.500 1.500h-15A1.500 1.500 0 0 1 3 17.500v-8A1.500 1.500 0 0 1 4.500 8z"/><circle cx="12" cy="13" r="3.300"/>'),
+  print: svg('<path d="M7.500 9V4h9v5M7.500 17H5a1.500 1.500 0 0 1-1.500-1.500v-5A1.500 1.500 0 0 1 5 9h14a1.500 1.500 0 0 1 1.500 1.500v5A1.500 1.500 0 0 1 19 17h-2.500"/><path d="M7.500 14h9v6h-9z"/>'),
+  extern: svg('<path d="M13.500 4.500H19.500v6M19.500 4.500l-8.500 8.500M17 14v4.500a1 1 0 0 1-1 1H5.500a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1H10"/>'),
   uit: svg('<path d="M14 5h5v14h-5M10.5 8L6.5 12l4 4M6.5 12H15"/>'), pin: svg('<path d="M9 4h6l-.8 6 3.3 3.500h-11L9.8 10z"/><path d="M12 13.500V20"/>')
 };
 const i = n => '<span class="i">' + ICOON[n] + '</span>';
@@ -577,6 +671,7 @@ async function verstuur(opt) {
     if (!S.ik) return;
     Wacht.zet(Wacht.lees().filter(x => { const n = l.findIndex(y => Wacht.zelfde(x, y) && x.gewijzigd === y.gewijzigd); if (n === -1) return true; if (!uit[n].ok) afgewezen.push(uit[n]); return false; }));
     herkansing = 0;
+    new Set(l.map(x => BRON_VAN[x.soort]).filter(Boolean)).forEach(n => haalBron(n, false, true));
     if (afgewezen.length) { toast(afgewezen[0].fout); ververs(); }
   } catch (e) {
     if (S.token && tijdelijk(e)) stuurTimer = setTimeout(verstuur, [4000, 10000, 20000, 45000][Math.min(3, herkansing++)]);
@@ -585,6 +680,7 @@ async function verstuur(opt) {
 }
 // Zet een wijziging meteen in de gegevens op het scherm, precies zoals de server hem straks teruggeeft.
 function pasToe(D, it) {
+  if (BRON_VAN[it.soort]) return pasToeBron(it);
   if (it.soort === 'voorkeur') { D.voorkeuren[it.sleutel] = it.waarde; return; }
   const lijst = { notitie: 'notities', uren: 'uren', opname: 'opnames' }[it.soort], l = D[lijst], n = l.findIndex(r => r.id === it.id);
   if (n !== -1 && l[n].gewijzigd > it.gewijzigd) return;
@@ -608,9 +704,12 @@ function ververs(vers) {
   laadBezig = roep('start', { vers: !!vers }).then(d => {
     if (!S.token) return;
     Wacht.lees().forEach(it => pasToe(d, it));                    // wat nog niet verstuurd is, blijft op je scherm staan
+    if (S.d && S.d.voorkeuren.indeling && !d.voorkeuren.indeling) d.voorkeuren.indeling = S.d.voorkeuren.indeling;      // nog nooit zelf aangepast
     const eerst = !S.d, anders = eerst || JSON.stringify(Object.assign({}, S.d, { tijd: 0 })) !== JSON.stringify(Object.assign({}, d, { tijd: 0 }));
     S.d = d; S.ik = d.ik; S.laatst = NU(); bewaarBeeld();
+    if (eerst) naarWeergave(location.hash.slice(1));
     if (anders) hertekenRustig(eerst);
+    haalBronnen(vers);
   }).finally(() => { laadBezig = null; tekenStatus(); });
   return laadBezig;
 }
@@ -620,12 +719,13 @@ function begin(antw, blijven) {
   S.token = antw.token; S.ik = antw.ik; S.blijven = blijven; S.d = null;
   Kluis.weg('sessie'); Kluis.zet('sessie', { token: S.token, ik: S.ik, blijven: blijven }, !blijven);
   if (blijven) Kluis.zet('naam', S.ik.gebruikersnaam);
-  S.weergave = 'start'; location.hash = '';
+  S.weergave = 'start'; location.hash = ''; laadBronnen();
   tekenLaden('Je gegevens worden opgehaald'); ververs().then(() => verstuur()).catch(e => { if (S.token) tekenLaden(e.message, true); });
 }
-function wisToestel() { if (S.ik) Kluis.weg(beeldSleutel()); Kluis.weg('sessie'); Kluis.weg('notitieConcept'); S.token = ''; S.d = null; S.concept = {}; S.week = ''; S.archief = false; S.beheer = 'accounts'; S.accounts = null; S.bugs = null; S.bewerk = false; clearTimeout(stuurTimer); }
+function wisToestel() { if (S.ik) { Kluis.weg(beeldSleutel()); BRONNAMEN.forEach(n => Kluis.weg(bronSleutel(n))); } S.b = {}; Object.keys(S.af).forEach(k => { clearTimeout(S.af[k]); delete S.af[k]; }); S.kassa.dag = ''; S.kassa.bezig = {}; S.kassa.fout = {}; Kluis.weg('sessie'); Kluis.weg('notitieConcept'); S.token = ''; S.d = null; S.concept = {}; S.week = ''; S.archief = false; S.beheer = 'accounts'; S.accounts = null; S.bugs = null; S.bewerk = false; clearTimeout(stuurTimer); }
 function sessieVoorbij(tekst) { wisToestel(); S.ik = null; sluitVenster(); tekenLogin(tekst || 'Je bent uitgelogd. Log opnieuw in.'); }
 async function logUit(overal) {
+  takenVast();
   if (Wacht.lees().length) await verstuur();
   if (Wacht.lees().length && !(await vraag('Er staat nog invoer klaar die niet is verstuurd. Die blijft op dit toestel bewaard tot je hier weer inlogt. Toch uitloggen?', 'Uitloggen'))) return;
   try { await roep('uitloggen', { overal: !!overal }); } catch (e) { if (overal && tijdelijk(e)) return toast('Overal uitloggen lukt alleen met verbinding.'); }
@@ -642,7 +742,9 @@ const TOOL_INFO = {
 };
 const beheerder = () => S.ik && (S.ik.rol === 'hoofd' || S.ik.rol === 'beheerder');
 const mag = o => S.ik && !(S.ik.verborgen || []).includes(o);
-const WEERGAVEN = { start: 'Start', uren: 'Uren', notities: 'Notities', beheer: 'Beheer', account: 'Mijn account', vandaag: 'Vandaag' };
+// Van deze tools staat het belangrijkste in Universe zelf; de knop daar opent de hele tool.
+const NATIEF = { takenbord: 1, dwb: 1, dws: 1 };
+const WEERGAVEN = { takenbord: 'Takenbord', dwb: 'Briefingsysteem', dws: 'Stocksysteem', kassa: 'Verkoop', agenda: 'Agenda', tool: 'Tool', start: 'Start', uren: 'Uren', notities: 'Notities', beheer: 'Beheer', account: 'Mijn account', vandaag: 'Vandaag' };
 
 function tekenLaden(tekst, fout) {
   wortel.innerHTML = '<div class="laden"><span class="logo"></span><p role="status">' + esc(tekst) + '</p>' + (fout ? '<button class="licht" data-doe="opnieuw">Opnieuw proberen</button><button class="link" data-doe="uit">Uitloggen</button>' : '') + '</div>';
@@ -695,11 +797,16 @@ function teken(blijf) {
   uitgesteld = false;
   if (!S.d) return;
   const v = S.weergave, tel = telefoon(), y = scrollY;
+  // Een tool die openstaat laten we met rust, anders begint hij bij elke verversing opnieuw.
+  if (blijf && v === 'tool' && $('#toolkader') && $('#toolkader').dataset.id === S.tool) return tekenStatus();
+  const rol = {}; if (blijf) $$('.tegel .romp').forEach(r => { if (r.scrollTop) rol[r.parentNode.dataset.tegel] = r.scrollTop; });
   document.title = v === 'start' ? 'Dutchweek Universe' : WEERGAVEN[v] + ' · Universe';
   if (tel && v === 'start') { wortel.innerHTML = thuisHtml(); if (!blijf) scrollTo(0, 0); return tekenStatus(); }
-  const pagina = { start: startHtml, vandaag: startHtml, uren: urenHtml, notities: notitiesHtml, beheer: beheerHtml, account: accountHtml }[v]();
-  wortel.innerHTML = balkHtml(tel, v) + (tel ? '' : zijHtml(v)) + '<div class="met-zij">' + (S.los ? '<div class="los-balk" role="status">' + esc(losTekst()) + '</div>' : '') + '<main id="pagina">' + pagina + '</main></div>';
+  const pagina = { start: startHtml, vandaag: startHtml, uren: urenHtml, notities: notitiesHtml, beheer: beheerHtml, account: accountHtml, takenbord: takenHtml, dwb: briefingHtml, dws: stockHtml, kassa: kassaHtml, agenda: agendaHtml, tool: toolPagina }[v]();
+  wortel.innerHTML = balkHtml(tel, v) + (tel ? '' : zijHtml(v)) + '<div class="met-zij">' + (S.los ? '<div class="los-balk" role="status">' + esc(losTekst()) + '</div>' : '') + '<main id="pagina"' + (v === 'tool' ? ' class="metkader"' : '') + '>' + pagina + '</main></div>';
   tekenStatus(); scrollTo(0, blijf ? y : 0);
+  Object.keys(rol).forEach(k => { const r = $('[data-tegel="' + k + '"] .romp'); if (r) r.scrollTop = rol[k]; });
+  if (v === 'kassa') toonKassaStand();
   $$('textarea[data-groei]').forEach(groei);
 }
 function groei(t) { t.style.height = 'auto'; t.style.height = Math.min(320, t.scrollHeight + 2) + 'px'; }
@@ -711,13 +818,13 @@ function balkHtml(tel, v) {
     '<button class="thema" data-doe="thema" title="Licht of donker (D)" aria-label="Wissel tussen licht en donker"></button><button class="ik" data-ga="account" title="Mijn account" aria-label="Mijn account">' + esc(letters) + '</button></div>';
 }
 function zijHtml(v) {
-  const k = (id, ic, naam, extra) => '<button data-ga="' + id + '"' + (v === id || (v === 'vandaag' && id === 'start') ? ' class="nu" aria-current="page"' : '') + ' title="' + naam + '">' + i(ic) + '<span class="lbl">' + naam + '</span>' + (extra || '') + '</button>';
-  const tools = S.d.tools.map(t => '<a ' + toolLink(t) + ' title="' + esc(t.naam) + '">' + i((TOOL_INFO[t.id] || {}).icoon || 'start') + '<span class="lbl">' + esc(t.naam) + '</span></a>').join('');
-  return '<nav class="zij" aria-label="Onderdelen">' + k('start', 'start', 'Start') + (mag('uren') ? k('uren', 'uren', 'Uren') : '') + (mag('notities') ? k('notities', 'notities', 'Notities') : '') +
-    (tools ? '<hr>' + tools : '') + (beheerder() ? '<hr>' + k('beheer', 'beheer', 'Beheer', S.d.bugsOpen ? '<span class="teller lbl">' + S.d.bugsOpen + '</span>' : '') : '') + '<div class="voet">' + VERSIE + '</div></nav>';
+  const k = (id, ic, naam, extra) => '<button data-ga="' + id + '"' + (v === id || (v === 'vandaag' && id === 'start') || (v === 'tool' && S.tool === id) ? ' class="nu" aria-current="page"' : '') + ' title="' + naam + '">' + i(ic) + '<span class="lbl">' + naam + '</span>' + (extra || '') + '</button>';
+  const tools = S.d.tools.filter(t => !NATIEF[t.id]).map(t => '<a ' + toolLink(t) + ' title="' + esc(t.naam) + '">' + i((TOOL_INFO[t.id] || {}).icoon || 'start') + '<span class="lbl">' + esc(t.naam) + '</span></a>').join('');
+  return '<nav class="zij" aria-label="Onderdelen">' + k('start', 'start', 'Start') + (mag('uren') ? k('uren', 'uren', 'Uren') : '') + (mag('notities') ? k('notities', 'notities', 'Notities') : '') + (mag('agenda') ? k('agenda', 'agenda', 'Agenda') : '') +
+    '<hr>' + ['takenbord', 'dwb', 'dws', 'kassa'].filter(mag).map(id => k(id, id, WEERGAVEN[id], id === 'takenbord' && taakTeller() ? '<span class="teller lbl">' + taakTeller() + '</span>' : '')).join('') + tools + (beheerder() ? '<hr>' + k('beheer', 'beheer', 'Beheer', S.d.bugsOpen ? '<span class="teller lbl">' + S.d.bugsOpen + '</span>' : '') : '') + '<div class="voet">' + VERSIE + '</div></nav>';
 }
 // Tools openen in een eigen tabblad. Zonder link gaat een beheerder naar de plek waar je die invult.
-function toolLink(t) { return t.url ? 'href="' + esc(t.url) + '" target="_blank" rel="noopener"' : 'href="#beheer" data-doe="toolLeeg" data-id="' + esc(t.id) + '"'; }
+function toolLink(t) { return t.url && binnen(t) ? 'href="#tool-' + esc(t.id) + '" data-ga="tool-' + esc(t.id) + '"' : t.url ? 'href="' + esc(t.url) + '" target="_blank" rel="noopener"' : 'href="#beheer" data-doe="toolLeeg" data-id="' + esc(t.id) + '"'; }
 
 /* ------------------------------------------------------------------ */
 /* Startscherm op de telefoon                                          */
@@ -729,7 +836,8 @@ function thuisHtml() {
     '<div class="teller-blok"><span class="groot">' + s.groot + '</span><div><b>' + esc(s.titel) + '</b><span>' + esc(s.onder) + '</span></div></div>' +
     (S.los ? '<p class="los-tekst" role="status">' + esc(losTekst()) + '</p>' : '') +
     '<div class="apps">' + app('data-ga="vandaag"', 'vandaag', '#0098DB', 'Vandaag') + (mag('uren') ? app('data-ga="uren"', 'uren', '#7B34A6', 'Uren') : '') + (mag('notities') ? app('data-ga="notities"', 'notities', '#2E8B57', 'Notities', open) : '') +
-    S.d.tools.map(t => { const o = TOOL_INFO[t.id] || { icoon: 'start', kleur: '#5E6A71', kort: t.naam }; return app(toolLink(t), o.icoon, o.kleur, o.kort, 0, !t.url); }).join('') +
+    (mag('agenda') ? app('data-ga="agenda"', 'agenda', '#B96A12', 'Agenda') : '') + ['takenbord', 'dwb', 'dws'].filter(mag).map(id => app('data-ga="' + id + '"', id, TOOL_INFO[id].kleur, TOOL_INFO[id].kort, id === 'takenbord' ? taakTeller() : 0)).join('') + (mag('kassa') ? app('data-ga="kassa"', 'kassa', '#7B34A6', 'Verkoop') : '') +
+    S.d.tools.filter(t => !NATIEF[t.id]).map(t => { const o = TOOL_INFO[t.id] || { icoon: 'start', kleur: '#5E6A71', kort: t.naam }; return app(toolLink(t), o.icoon, o.kleur, o.kort, 0, !t.url); }).join('') +
     (beheerder() ? app('data-ga="beheer"', 'beheer', '#6B5FC7', 'Beheer', S.d.bugsOpen) : '') + app('data-ga="account"', 'account', '#5E6A71', 'Account') + app('data-doe="bug"', 'bug', '#C23B3B', 'Bug report') + app('data-doe="ververs"', 'ververs', '#0079B0', 'Verversen') + '</div>' +
     '<p class="onder">Universe ' + VERSIE + '</p></div>';
 }
@@ -737,14 +845,22 @@ function thuisHtml() {
 /* ------------------------------------------------------------------ */
 /* Startpagina met tegels                                              */
 /* ------------------------------------------------------------------ */
-const TEGELS = { seizoen: { naam: 'Seizoen', w: 4, h: 5 }, notities: { naam: 'Notities', w: 4, h: 5, deel: 'notities' }, uren: { naam: 'Uren', w: 4, h: 5, deel: 'uren' }, tools: { naam: 'Tools', w: 12, h: 2 } };
+const TEGELS = { taken: { naam: 'Taken', w: 6, h: 5, deel: 'takenbord', ga: 'takenbord' }, planning: { naam: 'Planning', w: 6, h: 5, deel: 'dwb', ga: 'dwb' }, stock: { naam: 'Stock', w: 4, h: 5, deel: 'dws', ga: 'dws' }, verkoop: { naam: 'Verkoop', w: 4, h: 4, deel: 'kassa', ga: 'kassa' }, agenda: { naam: 'Agenda', w: 4, h: 5, deel: 'agenda', ga: 'agenda' },
+  seizoen: { naam: 'Seizoen', w: 4, h: 5 }, notities: { naam: 'Notities', w: 4, h: 5, deel: 'notities', ga: 'notities' }, uren: { naam: 'Uren', w: 4, h: 5, deel: 'uren', ga: 'uren' }, tools: { naam: 'Tools', w: 12, h: 2 } };
 const tg = (type, w, h) => ({ id: nieuwId('t'), type: type, w: w, h: h });
 function indeling() {
   let v = S.d.voorkeuren.indeling;
-  if (!v || !Array.isArray(v.lijst) || !v.lijst.length) v = S.d.voorkeuren.indeling = { huidig: 'voorbereiding', lijst: [
-    { id: 'ochtend', naam: 'Ochtendoverleg', tegels: [tg('notities', 7, 5), tg('seizoen', 5, 5), tg('tools', 12, 2)] },
-    { id: 'voorbereiding', naam: 'Voorbereiding', tegels: [tg('seizoen', 4, 5), tg('notities', 4, 5), tg('uren', 4, 5), tg('tools', 12, 2)] },
-    { id: 'mobiel', naam: 'Mobiel', tegels: [tg('seizoen', 12, 5), tg('notities', 12, 5), tg('uren', 12, 5)] }] };
+  if (!v || !Array.isArray(v.lijst) || !v.lijst.length) v = S.d.voorkeuren.indeling = { versie: 2, huidig: 'voorbereiding', lijst: [
+    { id: 'ochtend', naam: 'Ochtendoverleg', tegels: [tg('planning', 5, 6), tg('taken', 4, 6), tg('notities', 3, 6), tg('verkoop', 4, 4), tg('agenda', 4, 4), tg('seizoen', 4, 4)] },
+    { id: 'voorbereiding', naam: 'Voorbereiding', tegels: [tg('taken', 5, 6), tg('notities', 4, 6), tg('seizoen', 3, 6), tg('agenda', 4, 5), tg('stock', 4, 5), tg('uren', 4, 5), tg('tools', 12, 2)] },
+    { id: 'mobiel', naam: 'Mobiel', tegels: [tg('seizoen', 12, 5), tg('taken', 12, 5), tg('planning', 12, 5), tg('agenda', 12, 5), tg('notities', 12, 5), tg('uren', 12, 5)] }] };
+  // Wie zijn indeling al had aangepast, krijgt de nieuwe tegels er eenmalig bij. De rest blijft staan zoals het stond.
+  else if (!(v.versie >= 2)) {
+    const erbij = { ochtend: [['planning', 6, 6], ['taken', 6, 6], ['verkoop', 6, 4], ['agenda', 6, 4]], voorbereiding: [['taken', 4, 5], ['agenda', 4, 5], ['stock', 4, 5]], mobiel: [['taken', 12, 5], ['planning', 12, 5], ['agenda', 12, 5]] };
+    v.versie = 2;
+    v.lijst.forEach(x => { (erbij[x.id] || []).filter(t => !x.tegels.some(y => y.type === t[0])).forEach(t => { const n = x.tegels.findIndex(y => y.type === 'tools'); x.tegels.splice(n === -1 ? x.tegels.length : n, 0, tg(t[0], t[1], t[2])); }); });
+    setTimeout(() => { if (S.d) bewaarIndeling(); }, 0);
+  }
   return v;
 }
 const huidigeIndeling = () => { const v = indeling(), id = telefoon() ? 'mobiel' : v.huidig; return v.lijst.find(x => x.id === id && (id !== 'mobiel' || telefoon())) || v.lijst.find(x => x.id !== 'mobiel') || v.lijst[0]; };
@@ -762,10 +878,10 @@ function startHtml() {
   return kop + balk + '<div class="raster' + (S.bewerk ? ' bewerk' : '') + '" id="raster">' + zien.map(tegelHtml).join('') + '</div>' + (zien.length ? '' : '<p class="leeg">Deze indeling is nog leeg. Kies Indeling aanpassen en voeg een tegel toe.</p>');
 }
 function tegelHtml(t) {
-  const def = TEGELS[t.type], open = t.type === 'uren' || t.type === 'notities';
+  const def = TEGELS[t.type];
   return '<section class="kaart tegel" data-tegel="' + esc(t.id) + '"' + (t.w > 6 ? ' data-breed' : '') + ' style="--w:' + t.w + ';--h:' + t.h + '"><header>' + (S.bewerk ? '<button class="ikoon greep" aria-label="' + def.naam + ' verplaatsen">' + i('greep') + '</button>' : '') + '<h2>' + def.naam + '</h2>' +
-    (S.bewerk ? '<button class="ikoon" data-doe="tegelWeg" data-id="' + esc(t.id) + '" aria-label="' + def.naam + ' weghalen">' + i('kruis') + '</button>' : open ? '<button class="ikoon" data-ga="' + t.type + '" aria-label="' + def.naam + ' openen">' + i('rechts') + '</button>' : '') + '</header>' +
-    '<div class="romp">' + { seizoen: seizoenTegel, notities: () => notitieInvoer('t') + notitieLijst(), uren: urenTegel, tools: toolsTegel }[t.type]() + '</div>' + (S.bewerk && !telefoon() ? '<span class="maat">' + t.w + ' × ' + t.h + '</span><button class="schaal" aria-label="' + def.naam + ' vergroten of verkleinen">' + ICOON.hoek + '</button>' : '') + '</section>';
+    (S.bewerk ? '<button class="ikoon" data-doe="tegelWeg" data-id="' + esc(t.id) + '" aria-label="' + def.naam + ' weghalen">' + i('kruis') + '</button>' : def.ga ? '<button class="ikoon" data-ga="' + def.ga + '" aria-label="' + def.naam + ' openen">' + i('rechts') + '</button>' : '') + '</header>' +
+    '<div class="romp">' + { taken: takenTegel, planning: planningTegel, stock: stockTegel, verkoop: kassaTegel, agenda: agendaTegel, seizoen: seizoenTegel, notities: () => notitieInvoer('t') + notitieLijst(), uren: urenTegel, tools: toolsTegel }[t.type]() + '</div>' + (S.bewerk && !telefoon() ? '<span class="maat">' + t.w + ' × ' + t.h + '</span><button class="schaal" aria-label="' + def.naam + ' vergroten of verkleinen">' + ICOON.hoek + '</button>' : '') + '</section>';
 }
 function seizoenTegel() {
   const d = vandaag(), s = seizoenStand(d, S.d);
@@ -1035,10 +1151,539 @@ async function kopieer(tekst, html) {
 }
 
 /* ------------------------------------------------------------------ */
+/* Gegevens uit de tools: laden, bewaren en bijwerken                  */
+/* ------------------------------------------------------------------ */
+const BRONNAMEN = ['takenbord', 'dwb', 'dws', 'kassa', 'agenda'];
+const BRON_VAN = { taak: 'takenbord', defect: 'dws', rapport: 'kassa' };       // welke wijziging bij welke tool hoort
+const BRON_VERS = 120000;                                                     // zo lang vinden we een kopie vers genoeg
+S.b = {};
+const bronSleutel = n => 'bron:' + S.ik.id + ':' + n;
+const bron = n => (mag(n) && S.b[n] && S.b[n].d) || null;
+function laadBronnen() { S.b = {}; BRONNAMEN.forEach(n => { const b = Kluis.lees(bronSleutel(n), !S.blijven); if (b && b.d) S.b[n] = b; }); Wacht.lees().forEach(pasToeBron); }
+function bewaarBron(n) { if (S.ik && S.b[n] && S.b[n].d) Kluis.zet(bronSleutel(n), { d: S.b[n].d, tijd: S.b[n].tijd }, !S.blijven); }
+const bronBezig = {};
+function haalBron(n, vers, opnieuw) {
+  if (!S.token || !mag(n)) return Promise.resolve();
+  if (bronBezig[n]) return vers || opnieuw ? bronBezig[n].then(() => haalBron(n, vers)) : bronBezig[n];
+  const token = S.token;
+  return (bronBezig[n] = roep(n, { vers: !!vers }).then(d => {
+    if (S.token !== token) return;
+    const oud = S.b[n] || {};
+    S.b[n] = { d: d, tijd: NU(), fout: '' };
+    Wacht.lees().filter(it => BRON_VAN[it.soort] === n).forEach(pasToeBron);
+    bewaarBron(n);
+    if (oud.fout || JSON.stringify(oud.d) !== JSON.stringify(d)) hertekenRustig();
+  }).catch(e => {
+    if (S.token !== token || e.code === 'sessie') return;
+    const oud = S.b[n] || {}, fout = e.code === 'net' ? (oud.d ? '' : 'Dit laadt zodra je weer verbinding hebt.') : e.code === 'onbekend' ? 'Dit onderdeel staat nog niet op de server. Zet de nieuwe Code.gs in Google Apps Script en maak daar een nieuwe versie.' : e.message;
+    S.b[n] = Object.assign({}, oud, { fout: fout, tijd: tijdelijk(e) ? 0 : NU() });
+    if (fout !== (oud.fout || '')) hertekenRustig();
+  }).finally(() => { delete bronBezig[n]; }));
+}
+function haalBronnen(vers) { return Promise.all(BRONNAMEN.filter(n => vers || !S.b[n] || NU() - (S.b[n].tijd || 0) > BRON_VERS).map(n => haalBron(n, vers))).then(() => { if (S.token && bron('kassa')) kassaBijwerken(); }); }
+// Zet een wijziging die nog onderweg is alvast in wat je op je scherm ziet.
+function pasToeBron(it) {
+  const d = S.b[BRON_VAN[it.soort]] && S.b[BRON_VAN[it.soort]].d; if (!d) return;
+  if (it.soort === 'taak') { const t = d.taken.find(x => x.id === it.id); if (t) t.status = it.klaar ? 'Klaar' : 'Nog niet begonnen'; }
+  else if (it.soort === 'defect') { if (!d.defecten.some(x => x.ID === it.id)) d.defecten.push({ ID: it.id, Product: it.product, Aantal: String(it.aantal), Reden: it.reden, Status: 'Open', Datum: it.datum, Door: S.ik.naam }); }
+  else if (it.soort === 'rapport') { d.rapporten = d.rapporten.filter(r => r.id !== it.rapport); if (it.klaar) d.rapporten.push({ id: it.rapport, dag: it.dag, event: it.event, locatie: it.locatie, door: S.ik.naam, tijd: it.gewijzigd || '' }); }
+}
+// Wat je ziet zolang een tool nog niet geladen is, of als het niet lukt.
+function bronMelding(n, klein) {
+  const b = S.b[n] || {};
+  if (b.fout) return '<p class="melding let">' + esc(b.fout) + '</p>';
+  return klein ? '<p class="leeg">Laden…</p>' : '<div class="kaart vorm"><p class="leeg">' + esc(WEERGAVEN[n]) + ' laden…</p></div>';
+}
+const bronFout = n => (S.b[n] && S.b[n].fout ? '<p class="melding let" style="margin-bottom:14px">' + esc(S.b[n].fout) + '</p>' : '');
+const metLinks = s => esc(s).replace(/https?:\/\/[^\s<]+[^\s<.,;:)]/g, u => '<a href="' + u + '" target="_blank" rel="noopener">' + u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 40) + '</a>');
+const telLinks = s => esc(s).replace(/\+?\d[\d ()\/-]{7,}\d/g, n => '<a href="tel:' + n.replace(/[^\d+]/g, '') + '">' + n + '</a>');
+const tool = id => S.d.tools.find(t => t.id === id);
+function toolKnop(id, tekst) { const t = tool(id); return t ? '<a class="licht" ' + toolLink(t) + '>' + i('extern') + tekst + '</a>' : ''; }
+const dagKort = d => { const n = verschil(vandaag(), d); return n === 0 ? 'vandaag' : n === 1 ? 'morgen' : n === -1 ? 'gisteren' : dagNaam(d).slice(0, 2) + ' ' + kort(d); };
+const tijdSpan = (a, b) => (a && b ? a + ' – ' + b : a ? 'vanaf ' + a : b ? 'tot ' + b : '');
+const laatOpAvond = t => (t && t < '06:00' ? '3' : '1') + (t || '99');                 // 01:00 hoort na 23:00
+const eventKies = (id, l, waarde, label) => '<label class="veld kies"><span class="sr">' + label + '</span><select class="in" id="' + id + '">' + l.map(x => '<option value="' + esc(x[0]) + '"' + (x[0] === waarde ? ' selected' : '') + '>' + esc(x[1]) + '</option>').join('') + '</select></label>';
+const pil = (doe, l, nu) => '<div class="pillen" role="group">' + l.map(x => '<button data-doe="' + doe + '" data-id="' + esc(x[0]) + '" aria-pressed="' + (x[0] === nu) + '">' + esc(x[1]) + '</button>').join('') + '</div>';
+
+/* ------------------------------------------------------------------ */
+/* Taken uit het takenbord                                             */
+/* ------------------------------------------------------------------ */
+const LABELS = { prio: ['Prio', 'oranje'], 'hoge-prio': ['Hoge prio', 'rood'], extern: ['Wacht op extern', 'blauw'] };
+const HERHAAL = { dag: 'elke dag', werkdag: 'elke werkdag', week: 'elke week', '2weken': 'elke twee weken', maand: 'elke maand' };
+S.taken = { bord: '' };
+S.af = {};                                                                     // net afgevinkt, nog vijf seconden terug te draaien
+const eigenaren = t => String(t.eigenaar || '').split(',').map(x => x.trim()).filter(Boolean);
+const taakKlaar = t => t.status === 'Klaar';
+const mijnTaken = () => { const b = bron('takenbord'); return b && b.ik ? b.taken.filter(t => eigenaren(t).includes(b.ik) && (!taakKlaar(t) || S.af[t.id])) : []; };
+const opDeadline = (a, b) => ((a.deadline || '9') < (b.deadline || '9') ? -1 : (a.deadline || '9') > (b.deadline || '9') ? 1 : 0);
+const taakTeller = () => mijnTaken().filter(t => t.deadline && t.deadline <= vandaag() && !S.af[t.id]).length;
+
+function taakRegel(t, opt) {
+  opt = opt || {};
+  const b = bron('takenbord'), d = vandaag(), klaar = taakKlaar(t) || !!S.af[t.id], L = LABELS[t.label], ander = eigenaren(t).filter(n => n !== b.ik);
+  const onder = [opt.sub ? '' : t.hoofdTaak ? 'Onderdeel van ' + t.hoofdTaak : '', opt.bord || opt.sub ? '' : t.plek, opt.bord || opt.sub ? eigenaren(t).join(', ') : ander.length ? 'met ' + ander.join(', ') : ''].filter(Boolean).join(' · ');
+  return '<div class="regel taak' + (klaar ? ' klaar' : '') + (opt.sub ? ' sub' : '') + '"><button class="rond" data-doe="taakAf" data-id="' + esc(t.id) + '" aria-pressed="' + klaar + '" aria-label="' + esc((klaar ? 'Weer openzetten: ' : 'Afvinken: ') + t.taak) + '">' + ICOON.vink + '</button>' +
+    '<button class="tekst" data-doe="taakOpen" data-id="' + esc(t.id) + '"><span class="wat">' + esc(t.taak) + '</span>' + (onder ? '<span class="meta">' + esc(onder) + '</span>' : '') + '</button>' +
+    '<span class="chips">' + (t.deadline && !klaar ? '<span class="chip ' + (t.deadline < d ? 'rood' : t.deadline === d ? 'oranje' : '') + '">' + dagKort(t.deadline) + '</span>' : '') + (L ? '<span class="chip ' + L[1] + '">' + L[0] + '</span>' : '') + (t.status && t.status !== 'Nog niet begonnen' && !taakKlaar(t) ? '<span class="chip">' + esc(t.status) + '</span>' : '') + '</span></div>';
+}
+function takenGroepen(l) {
+  const d = vandaag(), zo = plus(maandag(d), 6), G = [['Te laat', t => t.deadline && t.deadline < d], ['Vandaag', t => t.deadline === d], ['Deze week', t => t.deadline > d && t.deadline <= zo], ['Later', t => t.deadline > zo], ['Zonder deadline', t => !t.deadline]];
+  return G.map(g => [g[0], l.filter(g[1]).sort(opDeadline)]).filter(g => g[1].length);
+}
+function takenTegel() {
+  const b = bron('takenbord'); if (!b) return bronMelding('takenbord', true);
+  if (!b.ik) return '<p class="leeg">Je naam staat niet in het team van het takenbord. De gedeelde borden zie je onder Takenbord.</p>';
+  const g = takenGroepen(mijnTaken()), nu = g.filter(x => x[0] !== 'Zonder deadline' && x[0] !== 'Later'), rest = g.filter(x => x[0] === 'Later' || x[0] === 'Zonder deadline'), later = rest.find(x => x[0] === 'Later');
+  const zien = nu.length ? nu : later ? [['Eerstvolgende', later[1].slice(0, 5)]] : [], n = rest.reduce((s, x) => s + x[1].length, 0) - (nu.length ? 0 : (zien[0] || ['', []])[1].length);
+  return bronFout('takenbord') + (zien.map(x => '<h3 class="sectie">' + x[0] + '</h3>' + x[1].map(t => taakRegel(t)).join('')).join('') || '<p class="leeg">Geen taken met een deadline deze week.</p>') + (n > 0 ? '<p style="margin-top:10px"><button class="link" data-ga="takenbord">' + (n === 1 ? 'Nog 1 taak voor later' : 'Nog ' + n + ' taken voor later') + '</button></p>' : '');
+}
+function takenHtml() {
+  const b = bron('takenbord'), kop = (sub, extra) => '<div class="kop"><div><h1 class="dubbel">Takenbord</h1><p>' + sub + '</p></div><div class="acties">' + (extra || '') + toolKnop('takenbord', 'Openen in takenbord') + '</div></div>';
+  if (!b) return '<div class="midden">' + kop('') + bronMelding('takenbord') + '</div>';
+  const keuze = (b.ik ? [['', 'Al mijn taken']] : []).concat(b.borden.map(x => [x.id, x.naam + (x.eigen ? ' (van jou)' : '')]));
+  if (!keuze.some(x => x[0] === S.taken.bord)) S.taken.bord = keuze.length ? keuze[0][0] : '';
+  const kies = eventKies('takenBord', keuze, S.taken.bord, 'Welk bord');
+  if (!S.taken.bord) {
+    const l = mijnTaken(), g = takenGroepen(l), laat = taakTeller();
+    return '<div class="midden">' + kop(l.length + (l.length === 1 ? ' open taak' : ' open taken') + (laat ? ', waarvan ' + laat + ' voor vandaag of eerder' : ''), kies) + bronFout('takenbord') + (g.length ? g.map(x => '<section class="kaart groep"><h2>' + x[0] + ' <span class="meta">' + x[1].length + '</span></h2>' + x[1].map(t => taakRegel(t)).join('') + '</section>').join('') : '<p class="leeg">Er staan geen open taken op jouw naam.</p>') + '</div>';
+  }
+  const bord = b.borden.find(x => x.id === S.taken.bord), lijst = bord.soort === 'lijst', kinderen = {};
+  b.taken.forEach(t => { if (t.hoofd) (kinderen[t.hoofd] = kinderen[t.hoofd] || []).push(t); });
+  const groepen = bord.groepen.map(g => {
+    let l = b.taken.filter(t => t.groep === g.id && !t.hoofd && (lijst || !taakKlaar(t) || S.af[t.id])); if (lijst) l = l.slice().sort((x, y) => taakKlaar(x) - taakKlaar(y));
+    return { g: g, l: l };
+  }), n = groepen.reduce((s, x) => s + x.l.filter(t => !taakKlaar(t)).length, 0);
+  return '<div class="midden">' + kop(esc(bord.naam) + ', ' + n + (n === 1 ? ' open taak' : ' open taken'), kies) + bronFout('takenbord') + groepen.filter(x => x.l.length).map(x => '<section class="kaart groep"><h2><i class="stip" style="background:' + (/^#[0-9a-f]{6}$/i.test(x.g.kleur || '') ? x.g.kleur : 'var(--blue)') + '"></i>' + esc(x.g.naam) + ' <span class="meta">' + x.l.filter(t => !taakKlaar(t)).length + '</span></h2>' + x.l.map(t => taakRegel(t, { bord: 1 }) + (kinderen[t.id] || []).map(s => taakRegel(s, { sub: 1 })).join('')).join('') + '</section>').join('') + (n ? '' : '<p class="leeg">Op dit bord staan geen open taken.</p>') + '</div>';
+}
+function taakVenster(id) {
+  const b = bron('takenbord'), t = b && b.taken.find(x => x.id === id); if (!t) return;
+  const subs = b.taken.filter(x => x.hoofd === id), r = (k, v) => (v ? '<dt>' + k + '</dt><dd>' + v + '</dd>' : '');
+  venster(t.taak, '<dl class="velden">' + r('Plek', esc(t.plek)) + r('Onderdeel van', esc(t.hoofdTaak || '')) + r('Van wie', esc(eigenaren(t).join(', '))) + r('Gevraagd door', t.van && t.van !== t.eigenaar ? esc(t.van) : '') + r('Deadline', t.deadline ? voluit(t.deadline) : '') + r('Herhaling', HERHAAL[t.herhaal] || '') + r('Status', esc(t.status)) + r('Label', LABELS[t.label] ? LABELS[t.label][0] : '') + r('Notitie', t.notitie ? '<span class="vrij">' + metLinks(t.notitie) + '</span>' : '') + '</dl>' +
+    (subs.length ? '<div><h3 class="sectie">Subtaken (' + subs.filter(taakKlaar).length + ' van ' + subs.length + ' klaar)</h3>' + subs.map(s => taakRegel(s, { sub: 1 })).join('') + '</div>' : ''),
+  toolKnop('takenbord', 'Openen in takenbord') + (taakKlaar(t) ? '<button class="knop" data-doe="sluit">Sluiten</button>' : '<button class="knop" data-doe="taakAf" data-id="' + esc(id) + '" data-sluit="1">' + i('vink') + 'Afvinken</button>'));
+}
+function taakAf(el) {
+  const id = el.dataset.id, b = bron('takenbord'), t = b && b.taken.find(x => x.id === id), inVenster = V.contains(el); if (!t) return;
+  const klaar = () => { if (inVenster && !el.dataset.sluit && V.open) taakVenster(t.hoofd || id); teken(true); };
+  if (el.dataset.sluit) sluitVenster();
+  if (S.af[id]) { clearTimeout(S.af[id]); delete S.af[id]; return klaar(); }
+  if (taakKlaar(t)) { muteer({ soort: 'taak', id: id, klaar: false }); return klaar(); }
+  S.af[id] = setTimeout(() => taakVast(id), 5000); klaar();
+  toast(t.herhaal && !t.hoofd ? 'Afgevinkt, de volgende komt eraan' : 'Taak afgevinkt', 'Ongedaan maken', () => { if (S.af[id]) { clearTimeout(S.af[id]); delete S.af[id]; teken(true); } else toast('Deze taak is al verwerkt. Zet hem terug in het takenbord.'); });
+}
+function taakVast(id) { if (!S.af[id]) return; clearTimeout(S.af[id]); delete S.af[id]; if (!S.d || !S.token) return; muteer({ soort: 'taak', id: id, klaar: true }); hertekenRustig(); }
+const takenVast = () => Object.keys(S.af).forEach(taakVast);
+
+/* ------------------------------------------------------------------ */
+/* Briefingsysteem                                                     */
+/* ------------------------------------------------------------------ */
+S.dwb = { event: '', soort: '', dag: '', loc: '' };
+const nuOfStraks = (l, van, tot) => { const d = vandaag(), g = l.filter(x => x[van]).sort((a, b) => (a[van] < b[van] ? -1 : 1)); return g.find(x => x[van] <= d && x[tot] >= d) || g.find(x => x[van] > d) || g[g.length - 1] || l[0]; };
+const dwbLoc = (B, id) => B.locaties.find(l => l.id === id) || { id: id, Naam: hoofdletter(String(id || '').replace(/-/g, ' ')) };
+function dwbLocaties(B, ev) {
+  const ids = new Set(); B.briefings.concat(B.timetable, B.crew).forEach(r => { if (r.Event === ev.id && r.Locatie) ids.add(r.Locatie); });
+  B.locaties.forEach(l => { if (ev.gebied && l.Gebied === ev.gebied) ids.add(l.id); });
+  return Array.from(ids, id => dwbLoc(B, id)).sort((a, b) => a.Naam.localeCompare(b.Naam, 'nl'));
+}
+// Alles wat er op één dag gebeurt, uit het briefingsysteem en de bouw- en breekdagen van het stocksysteem.
+function dagPlan(dag, alleenEvent) {
+  const B = bron('dwb'), W = bron('dws'), p = { tijden: [], locaties: [], tekst: [], events: [] }, opDag = r => r.Datum === dag;
+  const evs = B ? B.events.filter(e => (!alleenEvent || e.id === alleenEvent)) : [], inEv = r => evs.some(e => e.id === r.Event);
+  if (W) W.planning.filter(opDag).filter(r => !alleenEvent || evs.some(e => e.dws === r.Evenement)).forEach(r => { p.events.push(r.Evenement); p.tijden.push({ van: r.StartTijd, tot: r.EindTijd, soort: { Bouw: 'Opbouw', Breek: 'Afbouw' }[r.Type] || r.Type, wat: r.Locatie || r.Evenement }); });
+  if (!B) return p;
+  B.dagen.filter(opDag).filter(inEv).forEach(r => p.tekst.push(r));
+  B.diensten.filter(opDag).filter(inEv).forEach(r => p.tijden.push({ van: r.Start, tot: r.Eind, soort: r.Soort || 'Dienst', wat: r.Locatie || '', wie: r.Personen, not: r.Notitie }));
+  B.vervoer.filter(opDag).filter(inEv).forEach(r => p.tijden.push({ van: r.Tijd, soort: r.Soort || 'Vervoer', wat: [r.Van, r.Naar].filter(Boolean).join(' naar '), wie: [r.Bestuurder ? 'Bestuurder ' + r.Bestuurder : '', r.Personen].filter(Boolean).join(' · '), not: r.Notitie }));
+  B.eten.filter(opDag).filter(inEv).forEach(r => p.tijden.push({ van: r.Tijd, tot: r.Eind, soort: 'Eten', wat: r.Plek || '', wie: r.Personen, not: r.Notitie }));
+  p.tijden.sort((a, b) => (laatOpAvond(a.van) < laatOpAvond(b.van) ? -1 : 1));
+  const per = {};
+  B.timetable.filter(r => r.Dag === dag && inEv(r)).forEach(r => { const k = r.Event + '|' + r.Locatie; (per[k] = per[k] || { ev: r.Event, loc: dwbLoc(B, r.Locatie), l: [] }).l.push(r); });
+  p.locaties = Object.keys(per).map(k => per[k]).sort((a, b) => a.loc.Naam.localeCompare(b.loc.Naam, 'nl'));
+  p.locaties.forEach(x => x.l.sort((a, b) => (laatOpAvond(a.Van) < laatOpAvond(b.Van) ? -1 : 1)));
+  p.leeg = !p.tijden.length && !p.locaties.length && !p.tekst.length;
+  return p;
+}
+const tijdRegel = r => '<div class="tijdrij"><b>' + esc(tijdSpan(r.van, r.tot) || 'hele dag') + '</b><div><span class="chip ' + ({ Opbouw: 'blauw', Afbouw: 'oranje' }[r.soort] || '') + '">' + esc(r.soort) + '</span> ' + esc(r.wat) + (r.wie ? '<span class="meta blok-meta">' + esc(r.wie) + '</span>' : '') + (r.not ? '<span class="meta blok-meta">' + metLinks(r.not) + '</span>' : '') + '</div></div>';
+const artiestRegel = r => '<div class="tijdrij"><b>' + esc(tijdSpan(r.Van, r.Tot)) + '</b><div>' + esc(r.Artiest) + '</div></div>';
+function planHtml(p) {
+  return p.tekst.map(r => (r.Belangrijk ? '<p class="melding let vrij">' + metLinks(r.Belangrijk) + '</p>' : '') + (r.Intro ? '<p class="vrij">' + metLinks(r.Intro) + '</p>' : '') + (r.Algemeen ? '<p class="vrij">' + metLinks(r.Algemeen) + '</p>' : '')).join('') + p.tijden.map(tijdRegel).join('');
+}
+// De eerste dag vanaf vandaag waarop iets gepland staat.
+function eersteDag() {
+  const d = vandaag(), B = bron('dwb'), W = bron('dws'), l = [];
+  if (W) W.planning.forEach(r => l.push(r.Datum));
+  if (B) { B.timetable.forEach(r => l.push(r.Dag)); [B.dagen, B.diensten, B.eten, B.vervoer].forEach(x => x.forEach(r => l.push(r.Datum))); }
+  return l.filter(x => /^\d{4}-/.test(x || '') && x >= d).sort()[0] || '';
+}
+function planningTegel() {
+  if (!bron('dwb') && !bron('dws')) return bronMelding(mag('dwb') ? 'dwb' : 'dws', true);
+  const d = eersteDag(); if (!d) return '<p class="leeg">Er staat niets meer gepland.</p>';
+  const p = dagPlan(d), n = verschil(vandaag(), d);
+  return '<h3 class="sectie">' + hoofdletter(n === 0 ? 'vandaag' : voluit(d)) + (n > 0 ? ', ' + (n === 1 ? 'morgen' : 'over ' + n + ' dagen') : '') + '</h3>' + planHtml(p) + p.locaties.map(x => '<h3 class="sectie">' + esc(x.loc.Naam) + '</h3>' + x.l.map(artiestRegel).join('')).join('');
+}
+function briefingHtml() {
+  const B = bron('dwb'), kop = extra => '<div class="kop"><div><h1 class="dubbel">Briefingsysteem</h1></div><div class="acties">' + (extra || '') + toolKnop('dwb', 'Openen in briefingsysteem') + '</div></div>';
+  if (!B) return kop() + bronMelding('dwb');
+  if (!B.events.length) return kop() + '<p class="leeg">Er staan nog geen events in het briefingsysteem.</p>';
+  const T = S.dwb; if (!B.events.some(e => e.id === T.event)) { T.event = nuOfStraks(B.events, 'van', 'tot').id; T.dag = T.loc = ''; }
+  // Voor een event wil je de locatieplannen zien, tijdens een event de dag van vandaag.
+  if (!T.soort) { const e = B.events.find(x => x.id === T.event); T.soort = e.van && e.van <= vandaag() ? 'dag' : 'locatie'; }
+  const ev = B.events.find(e => e.id === T.event), h = kop(eventKies('dwbEvent', B.events.map(e => [e.id, e.naam]), T.event, 'Welk event')) + bronFout('dwb') + '<div style="margin-bottom:14px">' + pil('dwbSoort', [['dag', 'Per dag'], ['locatie', 'Per locatie']], T.soort) + '</div>';
+  if (T.soort === 'dag') {
+    const W = bron('dws'), dagen = new Set(); if (ev.van && ev.tot) for (let d = ev.van; d <= ev.tot; d = plus(d, 1)) dagen.add(d);
+    if (W) W.planning.filter(r => r.Evenement === ev.dws).forEach(r => dagen.add(r.Datum));
+    B.timetable.filter(r => r.Event === ev.id && r.Dag).forEach(r => dagen.add(r.Dag)); [B.dagen, B.diensten, B.eten, B.vervoer].forEach(l => l.filter(r => r.Event === ev.id && r.Datum).forEach(r => dagen.add(r.Datum)));
+    const l = Array.from(dagen).sort(); if (!l.length) return h + '<p class="leeg">Dit event heeft nog geen dagen in het briefingsysteem.</p>';
+    if (!l.includes(T.dag)) T.dag = l.includes(vandaag()) ? vandaag() : l.find(d => d >= vandaag()) || l[0];
+    const p = dagPlan(T.dag, ev.id), show = B.briefings.filter(b => b.Event === ev.id && b.Showtijden && !p.locaties.some(x => x.loc.id === b.Locatie) && T.dag >= ev.van && T.dag <= ev.tot);
+    return h + '<div class="kaart dagen">' + l.map(d => '<button data-doe="dwbDag" data-id="' + d + '" class="' + (d === T.dag ? 'gekozen' : '') + (d === vandaag() ? ' vandaag' : '') + '"' + (d === T.dag ? ' aria-current="date"' : '') + '>' + dagNaam(d).slice(0, 2) + '<b>' + Number(d.slice(8)) + '</b></button>').join('') + '</div>' +
+      '<h2 class="tussen">' + hoofdletter(voluit(T.dag)) + '</h2><div class="kolommen naast">' + (p.tekst.length || p.tijden.length ? '<section class="kaart groep"><h2>Dagplanning</h2>' + planHtml(p) + '</section>' : '') +
+      p.locaties.map(x => '<section class="kaart groep"><h2>' + esc(x.loc.Naam) + '<button class="ikoon" data-doe="dwbLoc" data-id="' + esc(x.loc.id) + '" aria-label="Briefing van ' + esc(x.loc.Naam) + '">' + i('rechts') + '</button></h2>' + x.l.map(artiestRegel).join('') + '</section>').join('') +
+      show.map(b => '<section class="kaart groep"><h2>' + esc(dwbLoc(B, b.Locatie).Naam) + '<button class="ikoon" data-doe="dwbLoc" data-id="' + esc(b.Locatie) + '" aria-label="Briefing openen">' + i('rechts') + '</button></h2><p class="meta">Nog geen timetable voor deze dag. Showtijden: ' + esc(b.Showtijden) + '</p></section>').join('') + '</div>' + (p.leeg && !show.length ? '<p class="leeg">Voor deze dag is nog niets ingevuld.</p>' : '');
+  }
+  const locs = dwbLocaties(B, ev); if (!locs.length) return h + '<p class="leeg">Voor dit event zijn nog geen locaties ingevuld.</p>';
+  if (!locs.some(l => l.id === T.loc)) T.loc = (locs.find(l => B.briefings.some(b => b.Event === ev.id && b.Locatie === l.id)) || locs[0]).id;
+  return h + '<div style="margin-bottom:14px">' + (telefoon() || locs.length > 9 ? eventKies('dwbLocatie', locs.map(l => [l.id, l.Naam]), T.loc, 'Welke locatie') : pil('dwbLoc', locs.map(l => [l.id, l.Naam]), T.loc)) + '</div>' + locatieHtml(B, ev, T.loc);
+}
+function locatieHtml(B, ev, id) {
+  const l = dwbLoc(B, id), b = B.briefings.find(x => x.Event === ev.id && x.Locatie === id) || {}, hier = x => x.filter(r => r.Event === ev.id && r.Locatie === id);
+  const v = (o, ...k) => k.map(n => (o[n] ? '<dt>' + n.replace(/^Eten crew /, 'Eten ') + '</dt><dd class="vrij">' + (n === 'Telefoon' ? telLinks(o[n]) : n === 'E-mail' && /^\S+@\S+$/.test(o[n]) ? '<a href="mailto:' + esc(o[n]) + '">' + esc(o[n]) + '</a>' : n === 'Adres' ? '<a href="https://www.google.com/maps/search/?api=1&amp;query=' + encodeURIComponent(l.Naam + ' ' + o[n]) + '" target="_blank" rel="noopener">' + esc(o[n]) + '</a>' : metLinks(o[n])) + '</dd>' : '')).join('');
+  const vak = (n, x) => (x ? '<section class="kaart groep"><h2>' + n + '</h2>' + x + '</section>' : ''), dl = x => (x ? '<dl class="velden">' + x + '</dl>' : '');
+  const eten = b['Eten crew vanaf'] || b['Eten crew tot'] || b['Eten crew waar'] ? '<dt>Eten crew</dt><dd>' + esc([tijdSpan(b['Eten crew vanaf'], b['Eten crew tot']), b['Eten crew waar']].filter(Boolean).join(', ')) + '</dd>' : '';
+  const tt = hier(B.timetable), dagen = Array.from(new Set(tt.map(r => r.Dag || ''))).sort((x, y) => ((x || '9') < (y || '9') ? -1 : 1));
+  const h = vak('Show', dl(v(b, 'Showtijden', 'Afwijkende dagen', 'Muziek', 'Crew aanwezig', 'Waarom') + eten + v(b, 'Drukte'))) +
+    vak('Timetable', dagen.map(d => '<h3 class="sectie">' + (d ? hoofdletter(voluit(d)) : 'Nog zonder dag') + '</h3>' + tt.filter(r => (r.Dag || '') === d).sort((x, y) => (laatOpAvond(x.Van) < laatOpAvond(y.Van) ? -1 : 1)).map(artiestRegel).join('')).join('') || dl(v(b, 'Artiesten per dag'))) +
+    vak('Toegang', dl(v(b, 'Toegang', 'Controle vanaf', 'Dagbandje', 'Verder over toegang'))) + vak('Dagritme', dl(v(b, 'Dagritme voor opening', 'Dagritme tijdens de dag'))) +
+    vak('Crew en partners', dl(hier(B.crew).map(r => '<dt>' + esc(r.Rol || 'Crew') + '</dt><dd>' + esc(r.Naam || '') + (r.Telefoon ? '<br>' + telLinks(r.Telefoon) : '') + '</dd>').join('') + hier(B.partners).map(r => '<dt>' + esc(r.Partner || 'Partner') + '</dt><dd class="vrij">' + esc([r.Contact, r.Afspraken].filter(Boolean).join('\n')) + '</dd>').join(''))) +
+    vak('Locatie', dl(v(l, 'Adres', 'Contactpersoon', 'Telefoon', 'E-mail', 'Bereikbaarheid', 'Opslag en stroom', 'Huisregels', 'Entree', 'Buiten', 'Binnen', 'DJ booth', 'Gereedschap'))) +
+    vak('Opbouw en afbouw', dl(v(b, 'Voorraad bij de start', 'Levering, transport en afbouw', 'Aandachtspunten verder')));
+  return h ? '<div class="kolommen">' + h + '</div>' : '<p class="leeg">Voor ' + esc(l.Naam) + ' is nog niets ingevuld.</p>';
+}
+
+/* ------------------------------------------------------------------ */
+/* Stocksysteem                                                        */
+/* ------------------------------------------------------------------ */
+S.dws = { soort: 'pakbon', event: '', zoek: '' };
+const isJa = v => /^ja$/i.test(v || '');
+const opDag = (a, b) => (a.Datum + laatOpAvond(a.StartTijd) < b.Datum + laatOpAvond(b.StartTijd) ? -1 : 1);
+const stukken = l => l.reduce((s, r) => s + getal(String(r.Aantal || '').replace(',', '.')), 0);
+const pakStand = l => { const uit = l.filter(r => isJa(r.Uit)).length, terug = l.filter(r => isJa(r.Retour)).length; return { n: l.length, uit: uit, terug: terug, pct: l.length ? Math.round(100 * uit / l.length) : 0, tekst: terug ? terug + ' van ' + l.length + ' retour' : uit + ' van ' + l.length + ' ingepakt' }; };
+function dwsEvent(W) { const met = W.evenementen.filter(e => W.regels.some(r => r.Evenement === e.Evenement)); return nuOfStraks(met.length ? met : W.evenementen, 'Start', 'Eind'); }
+const perLocatie = l => { const p = {}; l.forEach(r => { (p[r.Locatie || 'Zonder locatie'] = p[r.Locatie || 'Zonder locatie'] || []).push(r); }); return Object.keys(p).sort((a, b) => a.localeCompare(b, 'nl')).map(k => [k, p[k]]); };
+const balkje = (pct, tekst) => '<span class="voortgang" role="img" aria-label="' + esc(tekst) + '"><i style="width:' + pct + '%"></i></span>';
+function stockTegel() {
+  const W = bron('dws'); if (!W) return bronMelding('dws', true);
+  const e = dwsEvent(W); if (!e) return '<p class="leeg">Er staan nog geen evenementen in het stocksysteem.</p>';
+  const l = perLocatie(W.regels.filter(r => r.Evenement === e.Evenement)), bouw = W.planning.filter(p => p.Type === 'Bouw' && p.Datum >= vandaag()).sort(opDag)[0], def = W.defecten.filter(d => d.Status === 'Open').length;
+  return '<h3 class="sectie">' + esc(e.Evenement) + '</h3>' + (l.map(x => { const s = pakStand(x[1]); return '<div class="pakrij"><span>' + esc(x[0]) + '</span>' + balkje(s.pct, s.tekst) + '<span class="meta">' + s.tekst + '</span></div>'; }).join('') || '<p class="leeg">Nog geen pakbonnen.</p>') +
+    (bouw ? '<div class="som"><span>Eerste bouwdag</span><b>' + dagKort(bouw.Datum) + '</b></div>' : '') + '<div class="som"><span>Open defecten</span><b>' + def + '</b></div>';
+}
+function stockHtml() {
+  const W = bron('dws'), T = S.dws, kop = extra => '<div class="kop"><div><h1 class="dubbel">Stocksysteem</h1></div><div class="acties">' + (extra || '') + (W ? '<button class="licht" data-doe="defectNieuw">' + i('plus') + 'Defect melden</button>' : '') + toolKnop('dws', 'Openen in stocksysteem') + '</div></div>';
+  if (!W) return kop() + bronMelding('dws');
+  if (!W.evenementen.some(e => e.Evenement === T.event)) { const e = dwsEvent(W); T.event = e ? e.Evenement : ''; }
+  const open = W.defecten.filter(d => d.Status === 'Open'), dicht = W.defecten.filter(d => d.Status !== 'Open'), h = kop(T.soort === 'pakbon' ? eventKies('dwsEvent', W.evenementen.map(e => [e.Evenement, e.Evenement]), T.event, 'Welk event') : '') + bronFout('dws') + '<div style="margin-bottom:14px">' + pil('dwsSoort', [['pakbon', 'Pakbonnen'], ['voorraad', 'Voorraad'], ['defect', 'Defecten' + (open.length ? ' (' + open.length + ')' : '')], ['planning', 'Bouwen en breken']], T.soort) + '</div>';
+  if (T.soort === 'pakbon') {
+    const l = perLocatie(W.regels.filter(r => r.Evenement === T.event));
+    return h + (l.length ? '<div class="kolommen naast">' + l.map(x => {
+      const s = pakStand(x[1]), g = {}, loc = W.locaties.find(y => y.Evenement === T.event && y.Locatie === x[0]) || {}; x[1].forEach(r => { (g[r.Groep || 'Overig'] = g[r.Groep || 'Overig'] || []).push(r); });
+      return '<section class="kaart groep"><h2>' + esc(x[0]) + ' <span class="meta">' + stukken(x[1]) + ' stuks</span></h2>' + balkje(s.pct, s.tekst) + '<p class="meta">' + s.tekst + (loc.Notities ? ' · ' + esc(loc.Notities) : '') + '</p>' + Object.keys(g).map(k => '<h3 class="sectie">' + esc(k) + '</h3>' + g[k].map(r => '<div class="som"><span>' + esc(r.Product) + (r.Omschrijving ? '<br><span class="meta">' + esc(r.Omschrijving) + '</span>' : '') + '</span><span class="rechts">' + (isJa(r.Retour) ? '<span class="chip">retour</span>' : isJa(r.Uit) ? '<span class="chip blauw">ingepakt</span>' : '') + '<b>' + esc(r.Aantal || '0') + '×</b></span></div>').join('')).join('') + '</section>';
+    }).join('') + '</div>' : '<p class="leeg">Voor dit event zijn nog geen pakbonnen gemaakt.</p>');
+  }
+  if (T.soort === 'voorraad') return h + '<div class="kaart vorm"><label class="sr" for="dwsZoek">Zoeken in de voorraad</label><input class="in" id="dwsZoek" type="search" placeholder="Zoek op product, categorie of opslagplek" value="' + esc(T.zoek) + '"><div id="dwsLijst">' + voorraadLijst() + '</div></div>';
+  if (T.soort === 'defect') {
+    const r = d => '<div class="kaart bug"><div class="acties"><span class="chip ' + (d.Status === 'Open' ? 'rood' : '') + '">' + esc(d.Status || 'Open') + '</span><b class="groei">' + esc(d.Aantal || '1') + '× ' + esc(d.Product) + '</b><span class="meta">' + esc(d.Door || '') + (d.Datum ? ' · ' + kort(d.Datum) : '') + '</span></div>' + (d.Reden ? '<p class="tekst">' + esc(d.Reden) + '</p>' : '') + '</div>';
+    return '<div class="midden">' + h + '<div class="lijst">' + (open.slice().reverse().map(r).join('') || '<p class="leeg">Er zijn geen open defecten.</p>') + (dicht.length ? '<details><summary>Afgehandeld (' + dicht.length + ')</summary><div class="lijst">' + dicht.slice().reverse().map(r).join('') + '</div></details>' : '') + '</div><p class="meta" style="margin-top:12px">Een defect op gemaakt zetten doe je in het stocksysteem.</p></div>';
+  }
+  const l = W.planning.filter(p => p.Datum >= vandaag() && p.Type !== 'Show').sort(opDag); let dag = '';
+  return '<div class="midden">' + h + (l.length ? '<div class="kaart groep">' + l.map(p => (p.Datum !== dag ? '<h3 class="sectie">' + hoofdletter(voluit(dag = p.Datum)) + '</h3>' : '') + tijdRegel({ van: p.StartTijd, tot: p.EindTijd, soort: p.Type === 'Bouw' ? 'Opbouw' : 'Afbouw', wat: [p.Locatie, p.Evenement].filter(Boolean).join(', ') })).join('') + '</div>' : '<p class="leeg">Er staan geen bouw- of breekdagen meer gepland.</p>') + '</div>';
+}
+function voorraadLijst() {
+  const W = bron('dws'), z = S.dws.zoek.toLowerCase(), def = {}; W.defecten.filter(d => d.Status === 'Open').forEach(d => { def[d.Product] = (def[d.Product] || 0) + getal(d.Aantal); });
+  const l = W.producten.filter(p => !z || [p.Product, p.Categorie, p.Opslag].join(' ').toLowerCase().includes(z)).sort((a, b) => (a.Categorie || '~').localeCompare(b.Categorie || '~', 'nl') || a.Product.localeCompare(b.Product, 'nl')); let c = null;
+  return l.map(p => ((p.Categorie || 'Zonder categorie') !== c ? '<h3 class="sectie">' + esc(c = p.Categorie || 'Zonder categorie') + '</h3>' : '') + '<div class="som"><span>' + esc(p.Product) + (p.Opslag ? ' <span class="meta">' + esc(p.Opslag) + '</span>' : '') + '</span><span class="rechts">' + (def[p.Product] ? '<span class="chip rood">' + def[p.Product] + ' defect</span>' : '') + '<b>' + esc(p['In bezit'] || '0') + '</b></span></div>').join('') || '<p class="leeg">Niets gevonden.</p>';
+}
+function defectVenster() {
+  const W = bron('dws');
+  venster('Defect melden', '<form id="fDefect" novalidate style="display:grid;gap:14px"><p id="dMeld" class="melding fout" role="alert" hidden></p><label class="veld"><span>Product</span><input class="in" id="dProduct" list="dProducten" autocomplete="off" placeholder="Begin te typen en kies uit de lijst"></label><datalist id="dProducten">' + W.producten.map(p => '<option value="' + esc(p.Product) + '">').join('') + '</datalist>' +
+    '<label class="veld"><span>Aantal</span><input class="in" id="dAantal" inputmode="numeric" value="1"></label><label class="veld"><span>Wat is er kapot?</span><textarea class="in" id="dReden" rows="3" maxlength="1000"></textarea></label></form>', '<button class="licht" data-doe="sluit">Annuleren</button><button class="knop" form="fDefect">Melden</button>');
+  if (!telefoon()) $('#dProduct').focus();
+}
+function bewaarDefect() {
+  const W = bron('dws'), naam = $('#dProduct').value.trim(), p = W.producten.find(x => x.Product.toLowerCase() === naam.toLowerCase()), n = Math.round(Number($('#dAantal').value)), meld = t => { const m = $('#dMeld'); m.textContent = t; m.hidden = false; };
+  if (!p) return meld('Kies een product uit de lijst van het stocksysteem.');
+  if (!(n >= 1 && n <= 10000)) return meld('Vul in hoeveel er kapot zijn.');
+  muteer({ soort: 'defect', id: 'D' + nieuwId('x').slice(2), product: p.Product, aantal: n, reden: $('#dReden').value.trim(), datum: vandaag() });
+  sluitVenster(); teken(true); toast('Defect gemeld in het stocksysteem');
+}
+
+/* ------------------------------------------------------------------ */
+/* Agenda                                                              */
+/* ------------------------------------------------------------------ */
+S.agenda = { ver: 14 };
+const AG_KLEUR = { afspraak: 'var(--blue)', event: 'var(--purple)', bouw: '#12877F', taak: 'var(--oranje)', reis: 'var(--muted-soft)' };
+// Je eigen afspraken samen met events, bouw- en breekdagen, reisdagen en deadlines van je taken.
+function agendaItems(van, tot) {
+  const l = [], A = bron('agenda'), W = bron('dws'), er = (dag, o) => { if (dag >= van && dag <= tot) l.push(Object.assign({ dag: dag }, o)); };
+  if (A) A.items.forEach(x => { const a = x.van.slice(0, 10), b = x.tot.slice(0, 10), uren = !x.heel && (b === a || (b === plus(a, 1) && x.tot.slice(11) <= '06:00')); for (let d = a, n = 0; d <= (uren ? a : b) && n < 40; d = plus(d, 1), n++) er(d, uren ? { van: x.van.slice(11), tot: x.tot.slice(11), titel: x.titel, plek: x.plek, soort: 'afspraak' } : { titel: x.titel, plek: x.plek, soort: 'afspraak' }); });
+  S.d.evenementen.forEach(e => { for (let d = e.van; d <= e.tot; d = plus(d, 1)) er(d, { titel: e.naam, plek: 'Dag ' + (verschil(e.van, d) + 1) + ' van ' + (verschil(e.van, e.tot) + 1), soort: 'event' }); });
+  S.d.periodes.forEach(p => { er(p.van, { titel: 'Vertrek', soort: 'reis' }); er(p.tot, { titel: 'Terugreis', soort: 'reis' }); });
+  if (W) W.planning.filter(p => p.Type === 'Bouw' || p.Type === 'Breek').forEach(p => er(p.Datum, { van: p.StartTijd, tot: p.EindTijd, titel: (p.Type === 'Bouw' ? 'Opbouw ' : 'Afbouw ') + (p.Locatie || p.Evenement), soort: 'bouw' }));
+  mijnTaken().filter(t => t.deadline && !S.af[t.id]).forEach(t => er(t.deadline, { titel: t.taak, plek: 'Deadline', soort: 'taak', id: t.id }));
+  return l.sort((a, b) => (a.dag + (a.van || '') < b.dag + (b.van || '') ? -1 : 1));
+}
+function agendaLijst(van, tot) {
+  let dag = '';
+  return agendaItems(van, tot).map(x => (x.dag !== dag ? '<h3 class="sectie">' + hoofdletter((dag = x.dag) === vandaag() ? 'vandaag' : dag === plus(vandaag(), 1) ? 'morgen' : voluit(dag)) + '</h3>' : '') +
+    '<div class="agrij" style="--k:' + AG_KLEUR[x.soort] + '"><b>' + (x.van ? x.van : 'hele dag') + '</b><div>' + (x.id ? '<button class="link kaal" data-doe="taakOpen" data-id="' + esc(x.id) + '">' + esc(x.titel) + '</button>' : esc(x.titel)) + (x.van && x.tot || x.plek ? '<span class="meta blok-meta">' + esc([x.van && x.tot ? 'tot ' + x.tot : '', x.plek].filter(Boolean).join(' · ')) + '</span>' : '') + '</div></div>').join('');
+}
+function agendaTegel() {
+  const d = vandaag(), A = bron('agenda'), l = agendaLijst(d, plus(d, 6));
+  return bronFout('agenda') + (l || '<p class="leeg">De komende week staat er niets.</p>') + (A && !A.gekoppeld ? '<p style="margin-top:10px"><button class="link" data-ga="agenda">Koppel je Outlook-agenda</button></p>' : '');
+}
+function agendaHtml() {
+  const d = vandaag(), A = bron('agenda'), link = (S.d.voorkeuren.agenda || {}).link || '', l = agendaLijst(d, plus(d, S.agenda.ver));
+  const uitleg = '<ol class="stappen"><li>Open Outlook in je browser en ga naar Instellingen, Agenda, Gedeelde agenda\'s.</li><li>Kies onder Een agenda publiceren je agenda en Kan alle details weergeven, en klik op Publiceren.</li><li>Kopieer de ICS-link en plak hem hieronder.</li></ol>';
+  const vorm = '<form data-vorm="agenda" class="ww"><label class="sr" for="agLink">ICS-link van je agenda</label><input class="in" id="agLink" type="url" inputmode="url" autocapitalize="none" spellcheck="false" placeholder="https://outlook.office365.com/owa/calendar/…/calendar.ics" value="' + esc(link) + '"><button class="knop">Opslaan</button></form><p class="meta">Wie deze link heeft, kan je agenda lezen. Hij staat alleen bij jouw account en Universe kan niets in je agenda veranderen.</p>';
+  return '<div class="midden"><div class="kop"><div><h1 class="dubbel">Agenda</h1><p>Je afspraken met de events, bouw- en breekdagen en deadlines van je taken</p></div></div>' + bronFout('agenda') + (A && !link ? '<div class="kaart vorm" style="margin-bottom:14px"><h2 style="font-size:16px">Outlook koppelen</h2>' + uitleg + vorm + '</div>' : '') +
+    '<div class="kaart groep">' + (l || '<p class="leeg">In deze periode staat er niets.</p>') + (S.agenda.ver < 60 ? '<p style="margin-top:14px"><button class="licht klein" data-doe="agendaMeer">Verder vooruit kijken</button></p>' : '') + '</div>' +
+    (link ? '<details class="kaart groep"><summary>Outlook-koppeling</summary><div style="display:grid;gap:12px">' + uitleg + vorm + '</div></details>' : '') + '</div>';
+}
+async function bewaarAgendaLink(link) {
+  link = link.trim().replace(/^webcal:/i, 'https:');
+  if (link && !/^https:\/\/\S+$/.test(link)) return toast('Plak de hele link, die begint met https://');
+  muteer({ soort: 'voorkeur', sleutel: 'agenda', waarde: { link: link } }); document.activeElement.blur(); teken(true);
+  await verstuur(); if (Wacht.lees().length) return toast('Opgeslagen, de agenda laadt zodra je verbinding hebt.');
+  await haalBron('agenda', true); teken(true); const b = S.b.agenda || {}; toast(b.fout ? 'De koppeling lukt nog niet' : link ? 'Je agenda is gekoppeld' : 'De koppeling is weg');
+}
+
+/* ------------------------------------------------------------------ */
+/* Verkoop uit SumUp en dagrapporten                                   */
+/* ------------------------------------------------------------------ */
+S.kassa = { tab: 'dag', dag: '', event: '', bezig: {}, fout: {}, nieuw: null };
+const KASSA_VERS = 300000;
+const euro = (c, munt) => (c / 100).toLocaleString('nl-NL', { style: 'currency', currency: munt || 'EUR' });
+const aantal = n => (Math.round(n * 100) / 100).toLocaleString('nl-NL');
+// Een verkoopdag loopt van 06:00 tot 06:00.
+const verkoopdag = () => isoVan(new Date(NU() - 6 * 3600000));
+const WIJZE = { CASH: 'Contant', POS: 'Pin', ECOM: 'Online', RECURRING: 'Online', APPLE_PAY: 'Pin', GOOGLE_PAY: 'Pin', MOTO: 'Op afstand', ONBEKEND: 'Onbekend' };
+const eventsOp = d => S.d.evenementen.filter(e => e.van <= d && d <= e.tot);
+const kassaAccounts = () => ((bron('kassa') || {}).accounts || []).filter(a => a.klaar);
+const kassaRegel = (acc, dag) => ((bron('kassa') || {}).dagen || []).find(r => r.account === acc && r.dag === dag);
+
+function telBij(a, b) {
+  ['n', 'omzet', 'nTerug', 'terug', 'fooi'].forEach(k => { a[k] += b[k]; });
+  [['wijze', 2], ['btw', 3], ['producten', 2], ['uren', 2]].forEach(x => Object.keys(b[x[0]]).forEach(k => { const z = a[x[0]][k] = a[x[0]][k] || Array(x[1]).fill(0); b[x[0]][k].forEach((v, n) => { z[n] += v; }); }));
+  if (b.eerste && (!a.eerste || b.eerste < a.eerste)) a.eerste = b.eerste; if (b.laatste && (!a.laatste || b.laatste > a.laatste)) a.laatste = b.laatste;
+  return a;
+}
+const leegBlok = o => Object.assign({ n: 0, omzet: 0, nTerug: 0, terug: 0, fooi: 0, wijze: {}, btw: {}, producten: {}, uren: {}, eerste: '', laatste: '' }, o);
+// De verkoop van één dag, per locatie. Terminals zonder locatie staan er los in, met de naam die SumUp ze geeft.
+function kassaBlokken(dag) {
+  const K = bron('kassa'), ev = eventsOp(dag).map(e => e.id), per = {}, u = { l: [], tot: leegBlok({ naam: 'Totaal' }), munt: 'EUR', later: 0, zonder: 0, oud: '', compleet: true };
+  kassaAccounts().forEach(a => {
+    const r = kassaRegel(a.id, dag); if (!r) { u.compleet = false; return; }
+    if (!r.volledig) u.compleet = false; if (!u.oud || r.berekend < u.oud) u.oud = r.berekend;
+    u.munt = r.g.munt || u.munt; u.later += r.g.later || 0; u.zonder += r.g.zonder || 0;
+    r.g.terminals.forEach(t => {
+      const m = K.terminals.find(x => x.account === a.id && x.apparaat === t.id && ev.includes(x.event)), k = m ? 'l|' + m.event + '|' + m.locatie : 't|' + a.id + '|' + t.id;
+      per[k] = per[k] || leegBlok({ sleutel: k, naam: m ? m.locatie : t.naam, event: m ? m.event : ev[0] || '', los: !m, account: a.naam });
+      telBij(per[k], t); telBij(u.tot, t);
+    });
+  });
+  u.l = Object.keys(per).map(k => per[k]).sort((a, b) => b.omzet - a.omzet);
+  return u;
+}
+const rapportId = (dag, b) => [dag, b.event, b.naam].join('|');
+
+/* --- ophalen: op een drukke dag in een paar rondes --- */
+async function haalKassaDag(acc, dag, vers) {
+  const k = acc + '|' + dag, T = S.kassa; if (T.bezig[k]) return;
+  T.bezig[k] = 'Ophalen bij SumUp…'; delete T.fout[k]; toonKassaStand();
+  try {
+    let r, n = 0;
+    do { r = await roep('kassaDag', { account: acc, dag: dag, vers: !!vers && !n }); if (!r.klaar) { T.bezig[k] = r.gedaan + ' van ' + r.totaal + ' transacties opgehaald'; toonKassaStand(); } } while (!r.klaar && ++n < 60 && S.token);
+    const K = bron('kassa'); if (r.klaar && K) { K.dagen = K.dagen.filter(x => x.id !== r.dag.id).concat([r.dag]); bewaarBron('kassa'); }
+  } catch (e) { T.fout[k] = e.code === 'net' ? 'Voor nieuwe cijfers heb je verbinding nodig.' : e.message; }
+  delete T.bezig[k]; if (S.token) hertekenRustig();
+}
+const haalDag = (dag, vers) => Promise.all(kassaAccounts().map(a => haalKassaDag(a.id, dag, vers)));
+function toonKassaStand() { const e = $('#kassaStand'), l = Object.keys(S.kassa.bezig).map(k => S.kassa.bezig[k]); if (e) { e.hidden = !l.length; e.textContent = l.join(' · '); } $$('[data-doe="kassaHaal"]').forEach(k => { k.disabled = !!l.length; }); }
+// Tijdens een event haalt Universe de verkoop van vandaag vanzelf op, en één keer het restant van gisteren.
+function kassaBijwerken() {
+  if (S.los) return; const d = verkoopdag();
+  [d, plus(d, -1)].filter(x => eventsOp(x).length).forEach(x => kassaAccounts().forEach(a => { const r = kassaRegel(a.id, x); if (!r || (!r.volledig && NU() - Date.parse(r.berekend) > KASSA_VERS)) haalKassaDag(a.id, x); }));
+}
+// Een gekozen dag die nog niet (of nog niet helemaal) binnen is, halen we meteen op.
+function kassaDagOpenen() { const d = S.kassa.dag; if (S.los || d > verkoopdag()) return; kassaAccounts().forEach(a => { const r = kassaRegel(a.id, d); if (!S.kassa.fout[a.id + '|' + d] && (!r || (!r.volledig && NU() - Date.parse(r.berekend) > KASSA_VERS))) haalKassaDag(a.id, d); }); }
+
+function kassaTegel() {
+  const K = bron('kassa'); if (!K) return bronMelding('kassa', true);
+  if (!kassaAccounts().length) return '<p class="leeg">Er is nog geen SumUp-account gekoppeld.</p>' + (beheerder() ? '<button class="licht klein" data-doe="kassaInst">Account koppelen</button>' : '');
+  const v = verkoopdag(), met = K.dagen.filter(r => r.dag <= v && r.g.terminals.length).map(r => r.dag).sort(), dag = eventsOp(v).length ? v : met[met.length - 1];
+  if (!dag) return '<p class="leeg">Tijdens een event zie je hier de verkoop van de dag.</p>';
+  const u = kassaBlokken(dag);
+  return '<div class="stand-kop"><span class="groot midden-groot">' + euro(u.tot.omzet, u.munt) + '</span></div><p class="meta">' + hoofdletter(dag === v ? 'vandaag' : voluit(dag)) + ', ' + u.tot.n + ' betalingen' + (u.oud && !u.compleet ? ', bijgewerkt om ' + kloktijd(u.oud) : '') + '</p>' + u.l.map(b => '<div class="som"><span>' + esc(b.naam) + '</span><b>' + euro(b.omzet, u.munt) + '</b></div>').join('');
+}
+function kassaHtml() {
+  const K = bron('kassa'), T = S.kassa, kop = extra => '<div class="kop"><div><h1 class="dubbel">Verkoop</h1></div><div class="acties geen-print">' + (extra || '') + '<a class="licht" href="https://me.sumup.com/" target="_blank" rel="noopener">' + i('extern') + 'SumUp openen</a></div></div>';
+  if (!K) return kop() + bronMelding('kassa');
+  const heeft = kassaAccounts().length; if (!heeft && beheerder() && T.tab !== 'inst') T.tab = 'inst';
+  const h = kop() + bronFout('kassa') + '<div class="geen-print" style="margin-bottom:14px">' + pil('kassaTab', [['dag', 'Dagrapport'], ['event', 'Per event']].concat(beheerder() ? [['inst', 'Koppelingen']] : []), T.tab) + '</div>';
+  if (T.tab === 'inst' && beheerder()) return h + kassaInstHtml(K);
+  if (!heeft) return h + '<p class="leeg">Er is nog geen SumUp-account gekoppeld. Een beheerder regelt dat onder Koppelingen.</p>';
+  return h + (T.tab === 'event' ? kassaEventHtml(K) : kassaDagHtml(K));
+}
+function kassaDagHtml(K) {
+  const T = S.kassa, v = verkoopdag();
+  if (!T.dag) { const met = K.dagen.filter(r => r.g.terminals.length && r.dag <= v).map(r => r.dag).sort(); T.dag = eventsOp(plus(v, -1)).length ? plus(v, -1) : eventsOp(v).length ? v : met[met.length - 1] || v; setTimeout(kassaDagOpenen, 0); }
+  const d = T.dag, u = kassaBlokken(d), ev = eventsOp(d), bezig = Object.keys(T.bezig).filter(k => k.endsWith('|' + d)), fout = kassaAccounts().map(a => T.fout[a.id + '|' + d]).filter(Boolean);
+  const nav = '<div class="kaart daynav geen-print"><button class="licht" data-doe="kassaStap" data-id="-1" aria-label="Vorige dag">' + i('links') + '</button><label class="sr" for="kassaDag">Verkoopdag</label><input class="in" type="date" id="kassaDag" value="' + d + '" max="' + v + '"><button class="licht" data-doe="kassaStap" data-id="1" aria-label="Volgende dag"' + (d >= v ? ' disabled' : '') + '>' + i('rechts') + '</button>' +
+    '<span class="groei"></span><button class="licht" data-doe="kassaHaal"' + (bezig.length ? ' disabled' : '') + '>' + i('ververs') + 'Opnieuw ophalen</button>' + (u.l.length ? '<button class="licht" data-doe="rapKopie">' + i('kopie') + 'Kopieer</button><button class="knop" data-doe="rapPrint">' + i('print') + 'Afdrukken of pdf</button>' : '') + '</div>';
+  const kop = '<div class="rapkop"><h2>Dagrapport ' + voluit(d) + ' ' + d.slice(0, 4) + '</h2><p class="meta">' + (ev.length ? esc(ev.map(e => e.naam).join(' en ')) + '. ' : '') + 'Verkoop van 06:00 tot 06:00 de volgende dag' + (u.oud ? ', opgehaald op ' + kort(isoVan(new Date(u.oud))) + ' om ' + kloktijd(u.oud) : '') + (u.compleet || !u.oud ? '' : '. Deze dag loopt nog') + '.</p></div>';
+  const meld = '<p id="kassaStand" class="melding geen-print" role="status"' + (bezig.length ? '' : ' hidden') + '>' + esc(bezig.map(k => T.bezig[k]).join(' · ')) + '</p>' + fout.map(f => '<p class="melding fout geen-print">' + esc(f) + '</p>').join('');
+  const los = u.l.filter(b => b.los).length;
+  return nav + '<div class="rapport">' + kop + meld + (u.l.length ? (u.l.length > 1 ? rapBlok(u.tot, u, true) : '') + u.l.map(b => rapBlok(b, u)).join('') +
+    (los && beheerder() ? '<p class="meta geen-print">' + (los === 1 ? 'Eén terminal is' : los + ' terminals zijn') + ' nog niet aan een locatie gekoppeld. Dat doe je onder Koppelingen.</p>' : '') + (u.later ? '<p class="meta">Van deze betalingen is ' + euro(u.later, u.munt) + ' later terugbetaald. Dat bedrag zit nog in de omzet en staat bij Terugbetaald op de dag dat het gebeurde.</p>' : '') + (u.zonder ? '<p class="meta">Van ' + u.zonder + ' betalingen gaf SumUp geen producten of btw door. Die tellen wel mee in de omzet.</p>' : '')
+    : bezig.length ? '' : '<p class="leeg">' + (kassaAccounts().every(a => kassaRegel(a.id, d)) ? 'Op deze dag is niets verkocht.' : 'Deze dag is nog niet opgehaald.') + '</p>') + '</div>';
+}
+const rijen = (o, f) => Object.keys(o).map(k => f(k, o[k]));
+function wijzen(b) { const w = {}; rijen(b.wijze, (k, z) => { const n = WIJZE[k] || 'Pin'; w[n] = w[n] || [0, 0]; w[n][0] += z[0]; w[n][1] += z[1]; }); return w; }
+function rapBlok(b, u, totaal) {
+  const m = u.munt, klaar = !totaal && ((bron('kassa') || {}).rapporten || []).find(r => r.id === rapportId(S.kassa.dag, b)), prod = rijen(b.producten, (k, z) => [k, z]).sort((x, y) => y[1][1] - x[1][1]), tab = (k, r) => (r.length ? '<table class="cijf"><thead><tr>' + k.map((x, n) => '<th' + (n ? ' class="r"' : '') + '>' + x + '</th>').join('') + '</tr></thead><tbody>' + r.map(q => '<tr>' + q.map((x, n) => '<td' + (n ? ' class="r"' : '') + '>' + x + '</td>').join('') + '</tr>').join('') + '</tbody></table>' : '');
+  // Ook de uren zonder verkoop ertussen, anders lijkt de avond korter dan hij was.
+  const nr = Object.keys(b.uren).map(k => (+k + 18) % 24), uren = []; for (let n = Math.min(...nr); n <= Math.max(...nr); n++) uren.push(p2((n + 6) % 24));
+  const per = k => (b.uren[k] || [0, 0])[1], top = Math.max(1, ...uren.map(per));
+  return '<section class="kaart rapblok' + (totaal ? ' totaal' : '') + '"><header><h3>' + esc(b.naam) + '</h3>' + (b.los && !totaal ? '<span class="chip geen-print">zonder locatie</span>' : '') + '<span class="groei"></span>' + (totaal ? '' : '<label class="vink geen-print"><input type="checkbox" data-rapport="' + esc(b.sleutel) + '"' + (klaar ? ' checked' : '') + '> Opgeleverd</label>' + (klaar ? '<span class="meta geen-print">door ' + esc(klaar.door || '') + '</span>' : '')) + '</header>' +
+    '<div class="cijfers vier"><div><b>' + euro(b.omzet, m) + '</b><span>Omzet</span></div><div><b>' + b.n + '</b><span>Betalingen</span></div><div><b>' + euro(b.terug, m) + '</b><span>Terugbetaald' + (b.nTerug ? ' (' + b.nTerug + ')' : '') + '</span></div><div><b>' + euro(b.omzet - b.terug, m) + '</b><span>Na terugbetaling</span></div></div>' +
+    '<div class="rapvak"><div>' + tab(['Betaalwijze', 'Aantal', 'Bedrag'], rijen(wijzen(b), (k, z) => [k, z[0], euro(z[1], m)])) + tab(['Btw', 'Excl.', 'Btw', 'Incl.'], Object.keys(b.btw).sort((x, y) => y - x).map(k => [k.replace('.', ',') + '%'].concat(b.btw[k].map(x => euro(x, m))))) + (b.fooi ? '<p class="meta">Waarvan fooi: ' + euro(b.fooi, m) + '</p>' : '') + '</div>' +
+    '<div>' + tab(['Product', 'Aantal', 'Bedrag'], prod.map(p => [esc(p[0]), aantal(p[1][0]), euro(p[1][1], m)])) + '</div></div>' +
+    (uren.length > 1 ? '<div class="uurbalk" role="img" aria-label="Omzet per uur">' + uren.map(k => '<div title="' + k + ':00, ' + euro(per(k), m) + '"><i style="height:' + Math.max(1, Math.round(52 * per(k) / top)) + 'px"></i><span>' + k + '</span></div>').join('') + '</div>' : '') +
+    (b.eerste ? '<p class="meta">Eerste betaling ' + kloktijd(b.eerste) + ', laatste ' + kloktijd(b.laatste) + '</p>' : '') + '</section>';
+}
+function rapportTekst() {
+  const d = S.kassa.dag, u = kassaBlokken(d), m = u.munt, blok = b => [['', ''], [b.naam, ''], ['Omzet', euro(b.omzet, m)], ['Betalingen', b.n], ['Terugbetaald', euro(b.terug, m)], ['Na terugbetaling', euro(b.omzet - b.terug, m)]].concat(rijen(wijzen(b), (k, z) => [k + ' (' + z[0] + ')', euro(z[1], m)]), rijen(b.btw, (k, z) => ['Btw ' + k.replace('.', ',') + '%', euro(z[1], m)]), rijen(b.producten, (k, z) => [k + ' × ' + aantal(z[0]), euro(z[1], m)]));
+  const r = [['Dagrapport ' + voluit(d) + ' ' + d.slice(0, 4), eventsOp(d).map(e => e.naam).join(' en ')]].concat((u.l.length > 1 ? [u.tot] : []).concat(u.l).reduce((s, b) => s.concat(blok(b)), []));
+  return { tekst: r.map(x => x.filter(y => y !== '').join('\t')).join('\n'), html: '<table>' + r.map(x => '<tr><td>' + (x[1] === '' && x[0] ? '<b>' + esc(x[0]) + '</b>' : esc(x[0])) + '</td><td align="right">' + esc(x[1]) + '</td></tr>').join('') + '</table>' };
+}
+function kassaEventHtml(K) {
+  const T = S.kassa, evs = S.d.evenementen, v = verkoopdag(); if (!evs.some(e => e.id === T.event)) { const e = evs.filter(x => x.van <= v).pop() || evs[0]; T.event = e ? e.id : ''; }
+  const e = evs.find(x => x.id === T.event); if (!e) return '<p class="leeg">Er staan nog geen events in Universe.</p>';
+  const dagen = []; for (let d = e.van; d <= e.tot; d = plus(d, 1)) dagen.push(d);
+  const per = {}, tot = leegBlok({}), opD = {}; let munt = 'EUR';
+  dagen.forEach(d => { const u = kassaBlokken(d); munt = u.munt; u.l.filter(b => !b.event || b.event === e.id).forEach(b => { const r = per[b.naam] = per[b.naam] || leegBlok({ naam: b.naam, d: {} }); r.d[d] = (r.d[d] || 0) + b.omzet; opD[d] = (opD[d] || 0) + b.omzet; telBij(r, b); telBij(tot, b); }); });
+  const l = Object.keys(per).map(k => per[k]).sort((a, b) => b.omzet - a.omzet), mist = dagen.filter(d => d <= v && kassaAccounts().some(a => !(kassaRegel(a.id, d) || {}).volledig && !(d === v && kassaRegel(a.id, d)))), bezig = Object.keys(T.bezig).length;
+  const prod = rijen(tot.producten, (k, z) => [k, z]).sort((a, b) => b[1][1] - a[1][1]);
+  return '<div class="kaart daynav geen-print">' + eventKies('kassaEvent', evs.map(x => [x.id, x.naam]), T.event, 'Welk event') + '<span class="groei"></span>' + (mist.length ? '<button class="licht" data-doe="kassaMist"' + (bezig ? ' disabled' : '') + '>' + i('ververs') + (mist.length === 1 ? '1 dag ophalen' : mist.length + ' dagen ophalen') + '</button>' : '') + '</div><p id="kassaStand" class="melding geen-print" role="status"' + (bezig ? '' : ' hidden') + '></p>' +
+    (l.length ? '<div class="kaart groep"><h2>' + esc(e.naam) + '</h2><div class="cijfers vier" style="margin:4px 0 14px"><div><b>' + euro(tot.omzet, munt) + '</b><span>Omzet</span></div><div><b>' + tot.n + '</b><span>Betalingen</span></div><div><b>' + euro(tot.terug, munt) + '</b><span>Terugbetaald</span></div><div><b>' + euro(tot.omzet - tot.terug, munt) + '</b><span>Na terugbetaling</span></div></div><div class="schuif"><table class="cijf"><thead><tr><th>Locatie</th>' + dagen.map(d => '<th class="r">' + dagNaam(d).slice(0, 2) + ' ' + Number(d.slice(8)) + '</th>').join('') + '<th class="r">Totaal</th></tr></thead><tbody>' +
+      l.map(r => '<tr><td>' + esc(r.naam) + '</td>' + dagen.map(d => '<td class="r">' + (r.d[d] ? euro(r.d[d], munt) : '–') + '</td>').join('') + '<td class="r"><b>' + euro(r.omzet, munt) + '</b></td></tr>').join('') + '</tbody><tfoot><tr><td>Totaal</td>' + dagen.map(d => '<td class="r">' + (opD[d] ? euro(opD[d], munt) : '–') + '</td>').join('') + '<td class="r">' + euro(tot.omzet, munt) + '</td></tr></tfoot></table></div></div>' +
+      (prod.length ? '<div class="kaart groep" style="margin-top:14px"><h2>Producten</h2><table class="cijf"><thead><tr><th>Product</th><th class="r">Aantal</th><th class="r">Bedrag</th></tr></thead><tbody>' + prod.map(p => '<tr><td>' + esc(p[0]) + '</td><td class="r">' + aantal(p[1][0]) + '</td><td class="r">' + euro(p[1][1], munt) + '</td></tr>').join('') + '</tbody></table></div>' : '')
+      : '<p class="leeg">' + (e.van > v ? 'Dit event is nog niet begonnen.' : 'Van dit event is nog geen verkoop opgehaald.') + '</p>');
+}
+/* --- koppelingen, alleen voor beheerders --- */
+function kassaInstHtml(K) {
+  const T = S.kassa, evs = S.d.evenementen; if (!evs.some(e => e.id === T.event)) { const e = nuOfStraks(evs, 'van', 'tot'); T.event = e ? e.id : ''; }
+  const term = {}; K.dagen.forEach(r => r.g.terminals.forEach(t => { const k = r.account + '|' + t.id; if (!term[k] || term[k].dag < r.dag) term[k] = { account: r.account, id: t.id, naam: t.naam, dag: r.dag }; }));
+  const l = Object.keys(term).map(k => term[k]).filter(t => K.accounts.some(a => a.id === t.account)).sort((a, b) => (a.naam < b.naam ? -1 : 1)), B = bron('dwb'), e = evs.find(x => x.id === T.event) || {}, bev = B && B.events.find(x => x.van === e.van), locs = bev ? dwbLocaties(B, bev).map(x => x.Naam) : [];
+  return '<div class="midden"><div class="lijst">' + K.accounts.map(a => '<div class="kaart acc"><div class="wie"><b>' + esc(a.naam) + '</b><div class="meta">Merchant code ' + esc(a.code || '') + '<span id="test-' + esc(a.id) + '"></span></div></div><button class="licht klein" data-doe="kassaTest" data-id="' + esc(a.id) + '">Verbinding testen</button><button class="licht klein" data-doe="kassaAcc" data-id="' + esc(a.id) + '">Wijzigen</button></div>').join('') + '</div>' +
+    '<p style="margin:12px 0 22px"><button class="' + (K.accounts.length ? 'licht' : 'knop') + '" data-doe="kassaAcc">' + i('plus') + 'SumUp-account koppelen</button></p>' +
+    (K.accounts.length ? '<div class="kaart vorm"><h2 style="font-size:16px">Terminals per locatie</h2><p class="meta">Zet per event achter elke terminal waar hij staat. Dan krijg je een dagrapport per locatie. Een terminal verschijnt hier na de eerste betaling die Universe ophaalt.</p>' + eventKies('kassaInstEvent', evs.map(x => [x.id, x.naam]), T.event, 'Welk event') + '<datalist id="kassaLocs">' + locs.map(n => '<option value="' + esc(n) + '">').join('') + '</datalist>' +
+      (l.map(t => { const m = K.terminals.find(x => x.account === t.account && x.apparaat === t.id && x.event === T.event); return '<label class="termrij"><span><b>' + esc(t.naam) + '</b><span class="meta blok-meta">' + esc((K.accounts.find(a => a.id === t.account) || {}).naam || '') + ', laatst gebruikt ' + kort(t.dag) + '</span></span><input class="in" list="kassaLocs" data-term="' + esc(t.id) + '" data-acc="' + esc(t.account) + '" placeholder="Locatie" maxlength="80" value="' + esc(m ? m.locatie : '') + '"></label>'; }).join('') || '<p class="leeg">Nog geen terminals gezien.</p>') + '</div>' : '') + '</div>';
+}
+function kassaAccVenster(id) {
+  const a = (bron('kassa').accounts || []).find(x => x.id === id) || { naam: '', code: '' };
+  venster(id ? a.naam : 'SumUp-account koppelen', '<form id="fKassa" data-id="' + esc(id || '') + '" novalidate style="display:grid;gap:14px"><p id="kMeld" class="melding fout" role="alert" hidden></p>' + (id ? '' : '<ol class="stappen"><li>Log in op <a href="https://me.sumup.com/settings/api-keys" target="_blank" rel="noopener">me.sumup.com, API-sleutels</a> en maak een sleutel voor Universe.</li><li>De merchant code staat in SumUp bij je bedrijfsprofiel, vaak begint hij met een M.</li></ol>') +
+    '<label class="veld"><span>Naam</span><input class="in" id="kNaam" maxlength="60" autocomplete="off" placeholder="Bijvoorbeeld Dutchweek Oostenrijk" value="' + esc(a.naam) + '"></label><label class="veld"><span>Merchant code</span><input class="in" id="kCode" autocomplete="off" autocapitalize="characters" spellcheck="false" value="' + esc(a.code || '') + '"></label><label class="veld"><span>API-sleutel</span><input class="in" id="kSleutel" type="password" autocomplete="off" spellcheck="false" placeholder="' + (id ? 'Leeg laten om de huidige te houden' : '') + '"><small>De sleutel gaat naar de server en is daarna op geen enkel toestel meer te zien.</small></label></form>',
+  (id ? '<button class="gevaar" data-doe="kassaAccWeg" data-id="' + esc(id) + '">Ontkoppelen</button>' : '<button class="licht" data-doe="sluit">Annuleren</button>') + '<button class="knop" form="fKassa" id="kKnop">Opslaan</button>');
+  if (!telefoon()) $('#kNaam').focus();
+}
+async function bewaarKassa(f) {
+  const k = $('#kKnop'), meld = t => { const m = $('#kMeld'); m.textContent = t; m.hidden = false; k.disabled = false; }; k.disabled = true;
+  try {
+    const r = await roep('kassaZet', { id: f.dataset.id, naam: $('#kNaam').value, code: $('#kCode').value, sleutel: $('#kSleutel').value });
+    S.b.kassa.d = r.kassa; bewaarBron('kassa'); sluitVenster(); teken(true); toast('Opgeslagen'); kassaTest(r.id);
+  } catch (e) { if (S.token) meld(e.message); }
+}
+async function kassaTest(id) {
+  const zet = t => { const x = document.getElementById('test-' + id); if (x) x.textContent = ' · ' + t; }; zet('testen…');
+  try { zet((await roep('kassaTest', { id: id })).tekst); } catch (e) { zet(e.message); }
+}
+function rapportAf(el) {
+  const T = S.kassa, b = kassaBlokken(T.dag).l.find(x => x.sleutel === el.dataset.rapport); if (!b) return;
+  muteer({ soort: 'rapport', id: 'r:' + rapportId(T.dag, b), rapport: rapportId(T.dag, b), dag: T.dag, event: b.event, locatie: b.naam, klaar: el.checked }); teken(true);
+}
+function rapportPrint() { const t = document.title; document.title = 'Dagrapport ' + S.kassa.dag; try { window.print(); } catch (e) { toast('Afdrukken lukt niet in deze browser. Gebruik Kopieer.'); } setTimeout(() => { document.title = t; }, 1000); }
+
+/* ------------------------------------------------------------------ */
+/* Een tool binnen Universe                                            */
+/* ------------------------------------------------------------------ */
+// Google weigert dit voor web-apps tot de tool het zelf toestaat, dus die openen standaard in een eigen tabblad.
+const binnen = t => !!t.url && (t.binnen === 'ja' || (t.binnen !== 'nee' && !/^https:\/\/script\.google\.com\//.test(t.url)));
+function toolPagina() {
+  const t = tool(S.tool); if (!t || !t.url) return '<p class="leeg">Voor deze tool is nog geen link ingevuld.</p>';
+  return '<div class="toolbalk"><b class="groei">' + esc(t.naam) + '</b>' + (NATIEF[t.id] ? '<button class="licht klein" data-ga="' + t.id + '">Overzicht</button>' : '') + '<a class="licht klein" href="' + esc(t.url) + '" target="_blank" rel="noopener">' + i('extern') + 'In eigen tabblad</a></div><iframe id="toolkader" data-id="' + esc(t.id) + '" title="' + esc(t.naam) + '" src="' + esc(t.url) + '" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-downloads allow-modals" allow="clipboard-write"></iframe>';
+}
+
+/* ------------------------------------------------------------------ */
+/* Screenshot voor een bug report                                      */
+/* ------------------------------------------------------------------ */
+/**
+ * Tekent de pagina zoals die nu op je scherm staat na in een afbeelding. Dat gebeurt helemaal op het toestel,
+ * zonder dat je je scherm hoeft te delen, en werkt daardoor ook op de telefoon. Het venster Bug report zelf
+ * staat er niet op. Van een tool binnen Universe kan de browser de inhoud zo niet laten zien; daarvoor is er
+ * op de laptop de knop die het tabblad echt vastlegt.
+ */
+async function schermfoto() {
+  const W = innerWidth, H = innerHeight, y = scrollY, html = document.documentElement, XH = 'http://www.w3.org/1999/xhtml', SV = 'http://www.w3.org/2000/svg';
+  const kopieW = wortel.cloneNode(true);
+  // Wat je typt, aanvinkt en hoe ver een tegel gescrold is, zit niet in de kopie van de pagina zelf.
+  const echt = $$('input,textarea,select', wortel); $$('input,textarea,select', kopieW).forEach((k, n) => {
+    const e = echt[n];
+    if (k.tagName === 'TEXTAREA') k.textContent = e.value; else if (k.tagName === 'SELECT') Array.from(k.options).forEach((o, m) => o.toggleAttribute('selected', m === e.selectedIndex));
+    else if (/checkbox|radio/.test(k.type)) k.toggleAttribute('checked', e.checked); else k.setAttribute('value', e.type === 'password' ? '•'.repeat(e.value.length) : e.value);
+    if (k.id === 'toolkader') return; k.removeAttribute('autofocus');
+  });
+  const vakken = $$('.romp,.schuif', wortel); $$('.romp,.schuif', kopieW).forEach((k, n) => { const e = vakken[n]; if (e.scrollTop && k.firstElementChild) k.firstElementChild.style.marginTop = -e.scrollTop + 'px'; if (e.scrollLeft && k.firstElementChild) k.firstElementChild.style.marginLeft = -e.scrollLeft + 'px'; });
+  $$('iframe', kopieW).forEach(f => { const d = document.createElement('div'); d.className = 'kaderleeg'; d.textContent = 'De inhoud van deze tool staat niet op deze screenshot.'; f.replaceWith(d); });
+  $$('.balk', kopieW).forEach(b => { b.style.position = 'relative'; b.style.top = y + 'px'; });
+  const body = document.createElementNS(XH, 'body'), rol = document.createElementNS(XH, 'div'), stijl = document.createElementNS(XH, 'style');
+  stijl.textContent = $$('style').map(s => s.textContent).join('\n') + '\n*,*::before,*::after{animation:none!important;transition:none!important}body{width:' + W + 'px;height:' + H + 'px!important;overflow:hidden!important}';
+  rol.setAttribute('style', 'margin-top:' + -y + 'px;width:' + html.clientWidth + 'px'); rol.appendChild(kopieW); body.append(stijl, rol);
+  const vak = document.createElementNS(SV, 'foreignObject'), s = document.createElementNS(SV, 'svg');
+  [['x', 0], ['y', 0], ['width', W], ['height', H]].forEach(a => vak.setAttribute(a[0], a[1])); s.setAttribute('width', W); s.setAttribute('height', H); s.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+  s.setAttribute('data-theme', html.dataset.theme || 'light'); s.setAttribute('data-toestel', html.dataset.toestel); vak.appendChild(body); s.appendChild(vak);
+  const xml = new XMLSerializer().serializeToString(s).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\uFFFE\uFFFF]/g, ''), im = new Image();
+  await new Promise((ok, mis) => { im.onload = ok; im.onerror = () => mis(new Error('tekenen')); im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(xml); });
+  if (im.decode) await im.decode().catch(() => {});
+  const schaal = Math.min(2, Math.max(1, devicePixelRatio || 1), 1800 / Math.max(W, H)), c = document.createElement('canvas'); c.width = Math.round(W * schaal); c.height = Math.round(H * schaal);
+  const x = c.getContext('2d'), teken1 = () => { x.fillStyle = getComputedStyle(document.body).backgroundColor; x.fillRect(0, 0, c.width, c.height); x.drawImage(im, 0, 0, c.width, c.height); };
+  // Safari laadt het logo pas na de eerste keer tekenen.
+  teken1(); if (/^((?!chrome|android).)*safari/i.test(navigator.userAgent)) { await new Promise(ok => setTimeout(ok, 250)); teken1(); }
+  return c.toDataURL('image/jpeg', .88);
+}
+// Legt het echte tabblad vast. De browser vraagt hiervoor om toestemming en laat je kiezen wat je deelt.
+async function schermDelen() {
+  const st = await navigator.mediaDevices.getDisplayMedia({ video: true, audio: false, preferCurrentTab: true, selfBrowserSurface: 'include' });
+  try {
+    if (V.open) V.close();
+    const v = document.createElement('video'); v.srcObject = st; v.muted = true; await v.play(); await new Promise(ok => setTimeout(ok, 400));
+    const s = Math.min(1, 1920 / v.videoWidth), c = document.createElement('canvas'); c.width = Math.round(v.videoWidth * s); c.height = Math.round(v.videoHeight * s); c.getContext('2d').drawImage(v, 0, 0, c.width, c.height);
+    return c.toDataURL('image/jpeg', .88);
+  } finally { st.getTracks().forEach(t => t.stop()); }
+}
+async function bugFoto(delen) {
+  if (bug.afb.length >= 3) return toast('Maximaal drie screenshots per melding.');
+  const k = $(delen ? '[data-doe="bugDeel"]' : '[data-doe="bugFoto"]'); if (k) k.disabled = true;
+  let fout = '';
+  try { bug.afb.push(await (delen ? schermDelen() : schermfoto())); } catch (e) { fout = delen ? (e.name === 'NotAllowedError' ? '' : 'Het scherm delen lukt niet in deze browser.') : 'Een screenshot maken lukt niet in deze browser. Maak er een met de knoppen van je toestel en kies hem hieronder.'; }
+  bugVenster(); if (fout) toast(fout);
+}
+
+/* ------------------------------------------------------------------ */
 /* Beheer: accounts, tools, bug reports                                */
 /* ------------------------------------------------------------------ */
 const ROLLEN = { hoofd: 'Hoofdbeheerder', beheerder: 'Beheerder', gebruiker: 'Gebruiker' };
-const ONDERDELEN = { uren: 'Uren', notities: 'Notities', takenbord: 'Takenbord', dwb: 'Briefingsysteem', dws: 'Stocksysteem', mails: 'Mails' };
+const ONDERDELEN = { uren: 'Uren', notities: 'Notities', agenda: 'Agenda', takenbord: 'Takenbord', dwb: 'Briefingsysteem', dws: 'Stocksysteem', kassa: 'Verkoop', mails: 'Mails' };
 function beheerHtml() {
   if (!beheerder()) return '<p class="leeg">Dit onderdeel is alleen voor beheerders.</p>';
   const t = S.beheer, tab = (id, n) => '<button data-doe="beheerTab" data-id="' + id + '" aria-pressed="' + (t === id) + '">' + n + '</button>';
@@ -1053,7 +1698,7 @@ function accountsHtml() {
     (vast ? '' : '<button class="licht klein" data-doe="accWijzig" data-id="' + esc(a.id) + '">Wijzigen</button>') + '</div>'; }).join('');
 }
 function toolsHtml() {
-  return '<p class="meta">Vul per tool de link in, voor Apps Script is dat de link die eindigt op /exec. Tools openen in deze versie in een eigen tabblad.</p>' + S.d.tools.map(t => { const o = TOOL_INFO[t.id] || { icoon: 'start' }; return '<div class="kaart tool"><span class="vak">' + ICOON[o.icoon] + '</span><div><b>' + esc(t.naam) + '</b><div class="meta">' + esc(t.omschrijving || '') + '</div></div><label class="veld"><span class="sr">Link van ' + esc(t.naam) + '</span><input class="in" id="tl-' + esc(t.id) + '" data-tool="' + esc(t.id) + '" type="url" inputmode="url" autocapitalize="none" spellcheck="false" placeholder="https://script.google.com/macros/s/…/exec" value="' + esc(t.url || '') + '"></label></div>'; }).join('');
+  return '<p class="meta">Vul per tool de link in, voor Apps Script is dat de link die eindigt op /exec. Tools op script.google.com openen in een eigen tabblad, want Google staat ze pas binnen een andere pagina toe als de tool dat zelf regelt.</p>' + S.d.tools.map(t => { const o = TOOL_INFO[t.id] || { icoon: 'start' }; return '<div class="kaart tool"><span class="vak">' + ICOON[o.icoon] + '</span><div><b>' + esc(t.naam) + '</b><div class="meta">' + esc(t.omschrijving || '') + '</div></div><label class="veld"><span class="sr">Link van ' + esc(t.naam) + '</span><input class="in" id="tl-' + esc(t.id) + '" data-tool="' + esc(t.id) + '" type="url" inputmode="url" autocapitalize="none" spellcheck="false" placeholder="https://script.google.com/macros/s/…/exec" value="' + esc(t.url || '') + '"></label><label class="vink toolbinnen"><input type="checkbox" data-binnen="' + esc(t.id) + '"' + (binnen(t) ? ' checked' : '') + (t.url ? '' : ' disabled') + '> Openen binnen Universe</label></div>'; }).join('');
 }
 const BUGSOORT = { fout: 'Fout', layout: 'Layout', snelheid: 'Snelheid', suggestie: 'Suggestie' };
 function bugsHtml() {
@@ -1066,7 +1711,7 @@ function bugsHtml() {
 const bugTekst = b => ['Bug report Universe ' + (b.versie || ''), 'Soort: ' + (BUGSOORT[b.soort] || '-'), 'Door: ' + b.door, 'Onderdeel: ' + (WEERGAVEN[b.tool] || b.tool || '-'), 'Tijd: ' + b.tijd, 'Scherm: ' + (b.scherm || '-'), 'Browser: ' + (b.browser || '-'), 'Omschrijving: ' + (b.tekst || '-')].concat(b.fouten ? ['Foutmeldingen: ' + b.fouten] : [], b.bestanden ? ['Screenshots: ' + b.bestanden.replace(/\n/g, ', ')] : []).join('\n');
 
 function accountVenster(a) {
-  const nieuw = !a, zelf = a && a.id === S.ik.id, vast = a && (a.rol === 'hoofd' || zelf); a = a || { rol: 'gebruiker', verborgen: [], actief: true, naam: '', gebruikersnaam: '' };
+  const nieuw = !a, zelf = a && a.id === S.ik.id, vast = a && (a.rol === 'hoofd' || zelf); a = a || { rol: 'gebruiker', verborgen: ['kassa'], actief: true, naam: '', gebruikersnaam: '' };
   venster(nieuw ? 'Account maken' : a.naam, '<form id="fAcc" data-id="' + esc(a.id || '') + '" novalidate style="display:grid;gap:14px"><p id="aMeld" class="melding fout" role="alert" hidden></p><div class="twee"><label class="veld"><span>Naam</span><input class="in" id="aNaam" maxlength="80" autocomplete="off" value="' + esc(a.naam) + '"></label><label class="veld"><span>Gebruikersnaam</span><input class="in" id="aGn" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="off" value="' + esc(a.gebruikersnaam) + '"' + (nieuw ? '' : ' disabled') + '></label></div>' +
     (vast ? '' : '<div class="veld"><span>Rol</span><div class="pillen" id="aRol" role="group"><button type="button" data-doe="rol" data-id="gebruiker" aria-pressed="' + (a.rol === 'gebruiker') + '">Gebruiker</button><button type="button" data-doe="rol" data-id="beheerder" aria-pressed="' + (a.rol === 'beheerder') + '">Beheerder</button></div><small id="aUitleg">' + rolUitleg(a.rol) + '</small></div>' +
       '<fieldset id="aDelen" style="border:0;padding:0;margin:0"' + (a.rol === 'beheerder' ? ' hidden' : '') + '><legend class="label meta" style="padding:0;margin-bottom:8px;font-weight:600">Deze gebruiker ziet</legend><div class="twee">' + Object.keys(ONDERDELEN).map(k => '<label class="vink"><input type="checkbox" data-deel="' + k + '"' + (a.verborgen.includes(k) ? '' : ' checked') + '> ' + ONDERDELEN[k] + '</label>').join('') + '</div></fieldset>') +
@@ -1136,7 +1781,7 @@ addEventListener('unhandledrejection', e => { const r = e.reason || {}; if (!r.c
 const bug = { soort: 'fout', afb: [], tekst: '' };
 function bugVenster() {
   venster('Bug report', '<div class="veld"><span>Soort</span><div class="pillen" role="group">' + Object.keys(BUGSOORT).map(k => '<button data-doe="bugSoort" data-id="' + k + '" aria-pressed="' + (bug.soort === k) + '">' + BUGSOORT[k] + '</button>').join('') + '</div></div>' +
-    '<label class="veld"><span>Wat ging er mis, of hoe zie je het liever?</span><textarea class="in" id="bTekst" rows="4">' + esc(bug.tekst) + '</textarea></label><button class="zone" id="bZone" data-doe="bugKies">' + (telefoon() ? 'Tik om een screenshot te kiezen' : 'Plak een screenshot met Ctrl+V, sleep hem hierheen of klik om te kiezen') + '</button><input type="file" id="bBestand" accept="image/*" multiple hidden>' +
+    '<label class="veld"><span>Wat ging er mis, of hoe zie je het liever?</span><textarea class="in" id="bTekst" rows="4">' + esc(bug.tekst) + '</textarea></label><div class="acties"><button class="licht" data-doe="bugFoto">' + i('camera') + 'Maak screenshot</button>' + (S.weergave === 'tool' && !telefoon() && navigator.mediaDevices && navigator.mediaDevices.getDisplayMedia ? '<button class="licht" data-doe="bugDeel">' + i('camera') + 'Met de tool erop</button>' : '') + '<span class="meta">Van het scherm achter dit venster</span></div><button class="zone" id="bZone" data-doe="bugKies">' + (telefoon() ? 'Of kies er een uit je foto\'s' : 'Of plak er een met Ctrl+V, sleep hem hierheen of klik om te kiezen') + '</button><input type="file" id="bBestand" accept="image/*" multiple hidden>' +
     '<div class="plaatjes">' + bug.afb.map((a, n) => '<div><img src="' + a + '" alt="Screenshot ' + (n + 1) + '"><button data-doe="bugAfbWeg" data-id="' + n + '" aria-label="Screenshot weghalen">' + ICOON.kruis + '</button></div>').join('') + '</div><p id="bMeld" class="melding fout" role="alert" hidden></p>',
   '<button class="licht" data-doe="sluit">Annuleren</button><button class="knop" id="bKnop" data-doe="bugStuur">Versturen</button>');
   if (!telefoon()) $('#bTekst').focus();
@@ -1224,11 +1869,23 @@ const DOE = {
   kopieer: async el => toast((await kopieer(el.dataset.tekst)) ? 'Gekopieerd' : 'Kopiëren lukt niet. Selecteer de gegevens met de hand.'),
   bugSoort: el => { bug.soort = el.dataset.id; $$('[data-doe="bugSoort"]').forEach(b => b.setAttribute('aria-pressed', b === el)); }, bugKies: () => $('#bBestand').click(), bugAfbWeg: el => { bug.afb.splice(+el.dataset.id, 1); bugVenster(); }, bugStuur: bugStuur,
   bugKopie: async el => { const l = el.dataset.id ? S.bugs.filter(b => b.id === el.dataset.id) : S.bugs.filter(b => b.status === 'open'); toast((await kopieer(l.map(bugTekst).join('\n\n'))) ? 'Gekopieerd, plak het in de chat' : 'Kopiëren lukt niet in deze browser.'); },
+  bugFoto: () => bugFoto(), bugDeel: () => bugFoto(true),
+  // takenbord, briefing, stock en agenda
+  taakAf: taakAf, taakOpen: el => taakVenster(el.dataset.id),
+  dwbSoort: el => { S.dwb.soort = el.dataset.id; teken(true); }, dwbDag: el => { S.dwb.dag = el.dataset.id; teken(true); }, dwbLoc: el => { S.dwb.soort = 'locatie'; S.dwb.loc = el.dataset.id; teken(!!el.closest('.pillen')); },
+  dwsSoort: el => { S.dws.soort = el.dataset.id; teken(true); }, defectNieuw: defectVenster, agendaMeer: () => { S.agenda.ver = Math.min(60, S.agenda.ver + 23); teken(true); },
+  // verkoop
+  kassaTab: el => { S.kassa.tab = el.dataset.id; teken(); if (S.kassa.tab === 'dag' && S.kassa.dag) kassaDagOpenen(); }, kassaInst: () => { S.kassa.tab = 'inst'; ga('kassa'); }, kassaStap: el => { S.kassa.dag = plus(S.kassa.dag, +el.dataset.id); teken(true); kassaDagOpenen(); },
+  kassaHaal: () => haalDag(S.kassa.dag, true), kassaMist: async () => { const e = S.d.evenementen.find(x => x.id === S.kassa.event), v = verkoopdag(); for (let d = e.van; d <= e.tot && d <= v && S.token; d = plus(d, 1)) for (const a of kassaAccounts()) { const r = kassaRegel(a.id, d); if (!r || !r.volledig) await haalKassaDag(a.id, d); } const f = Object.keys(S.kassa.fout).map(k => S.kassa.fout[k])[0]; if (f) toast(f); },
+  rapKopie: async () => { const r = rapportTekst(); toast((await kopieer(r.tekst, r.html)) ? 'Gekopieerd, plak het in Excel of een mail' : 'Kopiëren lukt niet in deze browser.'); }, rapPrint: rapportPrint,
+  kassaAcc: el => kassaAccVenster(el.dataset.id), kassaTest: el => kassaTest(el.dataset.id), kassaAccWeg: async el => { if (!(await vraag('Dit SumUp-account ontkoppelen? De sleutel wordt gewist. De opgehaalde verkoopdagen blijven in de Sheet staan.', 'Ontkoppelen'))) return; try { S.b.kassa.d = await roep('kassaWeg', { id: el.dataset.id }); bewaarBron('kassa'); teken(true); toast('Account ontkoppeld'); } catch (e) { if (S.token) toast(e.message); } },
   bugStatus: async el => { const b = S.bugs.find(x => x.id === el.dataset.id); try { S.bugs = await roep('bugStatus', { id: b.id, status: b.status === 'open' ? 'opgelost' : 'open' }); S.d.bugsOpen = S.bugs.filter(x => x.status === 'open').length; teken(true); } catch (e) { if (S.token) toast(e.message); } }
 };
 
-function ga(naar) { typKlaar(); S.bewerk = false; if (naar === 'uren') { S.week = maandag(vandaag()); S.dag = vandaag(); } if (location.hash.slice(1) === naar || (naar === 'start' && !location.hash)) { S.weergave = naar; teken(); } else location.hash = naar; }
-addEventListener('hashchange', () => { if (!S.token && location.hash === '#herstel') return tekenInrichten(true); if (!S.d) return; const n = location.hash.slice(1) || 'start'; S.weergave = WEERGAVEN[n] && (mag(n)) ? n : 'start'; if (S.weergave === 'uren' && !S.week) { S.week = maandag(vandaag()); S.dag = vandaag(); } S.bewerk = false; teken(); });
+// 'tool-dws' is de pagina met die tool erin, de rest zijn pagina's van Universe zelf.
+function naarWeergave(n) { const t = /^tool-([a-z]+)$/.exec(n || ''); S.tool = t ? t[1] : ''; S.weergave = t ? (mag(t[1]) && tool(t[1]) && tool(t[1]).url ? 'tool' : 'start') : WEERGAVEN[n] && n !== 'tool' && mag(n) ? n : 'start'; if (S.weergave === 'kassa' && S.kassa.dag) setTimeout(kassaDagOpenen, 0); }
+function ga(naar) { typKlaar(); S.bewerk = false; if (naar === 'uren') { S.week = maandag(vandaag()); S.dag = vandaag(); } if (location.hash.slice(1) === naar || (naar === 'start' && !location.hash)) { naarWeergave(naar); teken(); } else location.hash = naar; }
+addEventListener('hashchange', () => { if (!S.token && location.hash === '#herstel') return tekenInrichten(true); if (!S.d) return; const n = location.hash.slice(1) || 'start'; naarWeergave(n); if (S.weergave === 'uren' && !S.week) { S.week = maandag(vandaag()); S.dag = vandaag(); } S.bewerk = false; teken(); });
 
 document.addEventListener('click', e => {
   const g = e.target.closest('[data-ga]'); if (g) { e.preventDefault(); return ga(g.dataset.ga); }
@@ -1240,6 +1897,7 @@ document.addEventListener('input', e => {
   if (t.matches('[data-groei]')) groei(t);
   if (/Not$/.test(t.id) && t.closest('.not-in')) Kluis.zet('notitieConcept', t.value);
   else if (t.id === 'zoekNot') $('#archiefLijst').innerHTML = archiefLijst(t.value.trim().toLowerCase());
+  else if (t.id === 'dwsZoek') { S.dws.zoek = t.value.trim(); $('#dwsLijst').innerHTML = voorraadLijst(); }
   else if (t.id === 'bTekst') bug.tekst = t.value;
   else if (t.id === 'indNaam') { huidigeIndeling().naam = t.value.trim() || 'Naamloos'; straks(bewaarIndeling); }
   else if (t.dataset.veld && t.closest('[data-dag]')) { if (['toelichting', 'kmToelichting'].includes(t.dataset.veld)) straks(() => urenVeld(t)); else if (['duur', 'pauze'].includes(t.dataset.veld) || (t.type === 'time' && t.value)) urenVeld(t); }
@@ -1247,9 +1905,15 @@ document.addEventListener('input', e => {
 document.addEventListener('change', e => {
   const t = e.target;
   if (t.dataset.veld && t.closest('[data-dag]')) { if (typActie) { clearTimeout(typTimer); typActie = null; } urenVeld(t, true); }
+  else if (t.id === 'takenBord') { S.taken.bord = t.value; t.blur(); teken(true); }
+  else if (t.id === 'dwbEvent') { S.dwb.event = t.value; S.dwb.dag = S.dwb.loc = ''; t.blur(); teken(true); } else if (t.id === 'dwbLocatie') { S.dwb.loc = t.value; t.blur(); teken(true); } else if (t.id === 'dwsEvent') { S.dws.event = t.value; t.blur(); teken(true); }
+  else if (t.id === 'kassaEvent' || t.id === 'kassaInstEvent') { S.kassa.event = t.value; t.blur(); teken(true); } else if (t.id === 'kassaDag') { if (t.value && t.value <= verkoopdag()) { S.kassa.dag = t.value; t.blur(); teken(true); kassaDagOpenen(); } }
+  else if (t.dataset.rapport) rapportAf(t);
+  else if (t.dataset.term) roep('kassaTerminal', { account: t.dataset.acc, apparaat: t.dataset.term, event: S.kassa.event, locatie: t.value.trim() }).then(l => { S.b.kassa.d.terminals = l; bewaarBron('kassa'); t.classList.remove('mis'); toast('Opgeslagen'); }).catch(x => { t.classList.add('mis'); toast(x.message); });
+  else if (t.dataset.binnen) { const g = tool(t.dataset.binnen); roep('toolZet', { id: g.id, url: g.url, binnen: t.checked }).then(l => { S.d.tools = l; bewaarBeeld(); toast('Opgeslagen'); }).catch(x => { t.checked = !t.checked; toast(x.message); }); }
   else if (t.dataset.inst) instVeld(t);
   else if (t.id === 'indErbij' && t.value) { huidigeIndeling().tegels.push(tg(t.value, TEGELS[t.value].w, TEGELS[t.value].h)); bewaarIndeling(); teken(true); }
-  else if (t.dataset.tool) roep('toolZet', { id: t.dataset.tool, url: t.value.trim() }).then(l => { S.d.tools = l; bewaarBeeld(); t.classList.remove('mis'); toast('Link opgeslagen'); }).catch(x => { t.classList.add('mis'); toast(x.message); });
+  else if (t.dataset.tool) roep('toolZet', { id: t.dataset.tool, url: t.value.trim() }).then(l => { S.d.tools = l; bewaarBeeld(); t.classList.remove('mis'); toast('Link opgeslagen'); hertekenRustig(); }).catch(x => { t.classList.add('mis'); toast(x.message); });
   else if (t.id === 'bBestand') bugPlaatjes(t.files);
 });
 document.addEventListener('submit', e => {
@@ -1258,11 +1922,12 @@ document.addEventListener('submit', e => {
   else if (f.dataset.vorm === 'notitie') bewaarNieuweNotitie($('textarea', f));
   else if (f.dataset.vorm === 'opname') { const m = urenRuim($('#opU').value.trim()) || leesDuur($('#opU').value), d = $('#opD').value; if (!m || isNaN(m) || !d) return toast('Vul een datum en het aantal uren in, bijvoorbeeld 4u.'); muteer({ soort: 'opname', id: nieuwId('o'), datum: d, minuten: m, toelichting: $('#opT').value.trim() }); document.activeElement.blur(); S.opOpen = false; teken(true); toast('Opname geboekt'); }
   else if (f.id === 'fNot') { const n = S.d.notities.find(x => x.id === f.dataset.id), t = $('#nTekst').value.trim(); if (!t) return $('#nTekst').focus(); const o = { tekst: t, onderwerp: $('#nOnd').value, type: $('#nVast').checked ? 'vast' : 'dag' }; sluitVenster(); if (n) muteer(notItem(n, o)); teken(true); }
+  else if (f.id === 'fDefect') bewaarDefect(); else if (f.id === 'fKassa') bewaarKassa(f); else if (f.dataset.vorm === 'agenda') bewaarAgendaLink($('#agLink').value);
   else if (f.id === 'fAcc') bewaarAccount(f); else if (f.id === 'fWoord') wijzigWoord();
 });
 document.addEventListener('keydown', e => {
   if (e.key === 'Enter' && !e.shiftKey && !telefoon() && e.target.matches && e.target.matches('.not-in textarea')) { e.preventDefault(); return bewaarNieuweNotitie(e.target); }
-  if (e.key === 'Enter' && e.target.matches && e.target.matches('.dag input, .inst input, [data-tool]')) return e.target.blur();
+  if (e.key === 'Enter' && e.target.matches && e.target.matches('.dag input, .inst input, [data-tool], [data-term]')) return e.target.blur();
   if (!S.d || V.open || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
   if (e.key.toLowerCase() === 'b') { e.preventDefault(); bugVenster(); } else if (e.key.toLowerCase() === 'd') DOE.thema();
 });
@@ -1296,15 +1961,14 @@ function start() {
   }
   S.token = s.token; S.ik = s.ik; S.blijven = s.blijven;
   const b = Kluis.lees(beeldSleutel(), !S.blijven), h = location.hash.slice(1);
-  if (WEERGAVEN[h]) S.weergave = h;
-  if (b && b.d) { S.ik = b.ik; S.d = b.d; S.laatst = b.laatst; Wacht.lees().forEach(it => pasToe(S.d, it)); teken(); } else tekenLaden('Je gegevens worden opgehaald');
+  if (b && b.d) { S.ik = b.ik; S.d = b.d; S.laatst = b.laatst; laadBronnen(); naarWeergave(h); Wacht.lees().forEach(it => pasToe(S.d, it)); teken(); } else tekenLaden('Je gegevens worden opgehaald');
   ververs().then(() => verstuur()).catch(e => { if (S.token && !S.d) tekenLaden(e.message, true); });
 }
 addEventListener('online', () => { if (S.token) { herkansing = 0; ververs().then(() => verstuur()).catch(() => {}); } });
 addEventListener('offline', () => zetLos(true));
 document.addEventListener('visibilitychange', () => {
   if (!S.token) return;
-  if (document.visibilityState === 'hidden') { typKlaar(); verstuur({ afsluiten: true }); }
+  if (document.visibilityState === 'hidden') { typKlaar(); takenVast(); verstuur({ afsluiten: true }); }
   else if (NU() - S.laatst > 60000) ververs().then(() => verstuur()).catch(() => {});
 });
 setInterval(() => { if (S.token && document.visibilityState === 'visible' && !S.bewerk && (S.los || NU() - S.laatst > 240000)) ververs().then(() => verstuur()).catch(() => {}); }, 20000);
@@ -1315,7 +1979,7 @@ let dagNu = vandaag(); setInterval(() => { if (vandaag() !== dagNu) { dagNu = va
 
 if ('serviceWorker' in navigator && !TEST && window.isSecureContext) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
-  navigator.serviceWorker.addEventListener('message', e => { if (e.data === 'nieuw') toast('Er staat een nieuwe versie van Universe klaar', 'Openen', () => { typKlaar(); verstuur({ afsluiten: true }); location.reload(); }); });
+  navigator.serviceWorker.addEventListener('message', e => { if (e.data === 'nieuw') toast('Er staat een nieuwe versie van Universe klaar', 'Openen', () => { typKlaar(); takenVast(); verstuur({ afsluiten: true }); location.reload(); }); });
 }
 start();
 
