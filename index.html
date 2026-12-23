@@ -2,7 +2,7 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-957+7JnerzjqNjz53miiza0w4+sHfEUzOfnENsWGmYs=' 'sha256-nbY+kWEbAMFLgDLiu8yGUO+7L31eZs0nnispZnO8YJo='; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src https:; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-957+7JnerzjqNjz53miiza0w4+sHfEUzOfnENsWGmYs=' 'sha256-CQs3mGqrev2cipApuIA+lA5du3eOUrKBcNjwYTj/HK4='; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src https:; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dutchweek Universe</title>
 <meta name="robots" content="noindex, nofollow">
@@ -425,7 +425,7 @@ dialog>footer{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;padd
 <script src="config.js"></script>
 <script>
 'use strict';
-const VERSIE = '0.2.0';
+const VERSIE = '0.2.1';
 const TEST = window.UNIVERSE_TEST || null;                       // alleen gevuld in de testomgeving
 const API_URL = (window.UNIVERSE && window.UNIVERSE.api) || '';
 const NU = () => (TEST && TEST.nu ? TEST.nu() : Date.now());
@@ -1835,7 +1835,7 @@ const DOE = {
   toastKnop: () => { $('#toast').classList.remove('zien'); if (toastActie) toastActie(); },
   toon: el => { const v = $('input', el.parentNode); v.type = v.type === 'password' ? 'text' : 'password'; el.textContent = v.type === 'password' ? 'Toon' : 'Verberg'; },
   genereer: el => { const v = $('#' + el.dataset.voor); v.value = genereer(); v.type = 'text'; const k = $('button', v.parentNode); if (k) k.textContent = 'Verberg'; v.select(); },
-  ververs: () => { S.accounts = S.bugs = null; ververs(true).then(() => { verstuur(); teken(true); toast('Bijgewerkt'); }).catch(e => { if (S.token) toast(e.message); }); },
+  ververs: () => { S.accounts = S.bugs = null; ververs(true).then(() => { verstuur(); teken(true); toast('Bijgewerkt'); kijkVersie(true); }).catch(e => { if (S.token) toast(e.message); }); },
   bug: bugVenster, thema: () => zetThema(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark', true),
   toolLeeg: el => { if (!beheerder()) return toast('Voor deze tool is nog geen link ingevuld. Vraag een beheerder.'); S.beheer = 'tools'; ga('beheer'); const v = $('#tl-' + el.dataset.id); if (v) v.focus(); },
   // indeling
@@ -1977,10 +1977,21 @@ function controleerToestel() { const t = toestel(); if (t === document.documentE
 addEventListener('resize', controleerToestel);
 let dagNu = vandaag(); setInterval(() => { if (vandaag() !== dagNu) { dagNu = vandaag(); if (S.d) hertekenRustig(); } }, 60000);
 
+// Op de telefoon blijft de app soms dagen openstaan. Daarom kijken we zelf of er een nieuwere versie klaarstaat.
+let versieGezien = 0;
+function nieuweVersie() { toast('Er staat een nieuwe versie van Universe klaar', 'Openen', () => { typKlaar(); takenVast(); verstuur({ afsluiten: true }); location.reload(); }); }
+async function kijkVersie(altijd) {
+  if (TEST || (!altijd && Date.now() - versieGezien < 900000)) return false;
+  versieGezien = Date.now();
+  try { const r = await fetch('versie.txt?' + Date.now(), { cache: 'no-store' }), v = r.ok ? (await r.text()).trim() : ''; if (/^\d+\.\d+\.\d+$/.test(v) && v !== VERSIE) { nieuweVersie(); return true; } } catch (e) { /* dan een volgende keer */ }
+  return false;
+}
 if ('serviceWorker' in navigator && !TEST && window.isSecureContext) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
-  navigator.serviceWorker.addEventListener('message', e => { if (e.data === 'nieuw') toast('Er staat een nieuwe versie van Universe klaar', 'Openen', () => { typKlaar(); takenVast(); verstuur({ afsluiten: true }); location.reload(); }); });
+  navigator.serviceWorker.addEventListener('message', e => { if (e.data === 'nieuw') kijkVersie(true); });
 }
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') kijkVersie(); });
+setInterval(() => { if (document.visibilityState === 'visible') kijkVersie(); }, 60000);
 start();
 
 </script>
