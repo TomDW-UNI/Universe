@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-957+7JnerzjqNjz53miiza0w4+sHfEUzOfnENsWGmYs=' 'sha256-sxVTLJRQhJDpDQrGnWKPysTdQej58qQgxLsFw35DVDY='; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dutchweek Universe</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Universe">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icoon-180.png">
+<link rel="icon" type="image/png" href="icoon-192.png">
+<script>
+(function(){var t;try{t=JSON.parse(localStorage.getItem('unv:thema'))}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})();
+</script>
+<style>
+:root{
+  --bg:#EDEFF2;--surface:#FFFFFF;--surface-2:#F7F8FA;--hover:#F1F3F5;
+  --line:#E6E9EC;--line-soft:#F1F3F5;--line-strong:#D3D8DD;
+  --ink:#37424A;--ink-strong:#2A333B;--muted:#5E6A71;--muted-soft:#7C8893;
+  --blue:#0098DB;--blue-tekst:#0077AD;--purple:#7B34A6;--grad:linear-gradient(135deg,#0098DB 0%,#7B34A6 100%);
+  --ok:#1F9D63;--warn:#C0453A;--warn-soft:#FBE9E7;--oranje:#A5560F;--oranje-soft:#FDF1E2;--blue-soft:#E6F5FC;
+  --topbar:#FFFFFF;--input-bg:#FFFFFF;
+  --shadow:0 1px 2px rgba(55,66,74,.05),0 10px 30px -18px rgba(55,66,74,.25);--shadow-lg:0 24px 60px -24px rgba(55,66,74,.4);
+  --r:14px;--r-sm:10px;--top-h:57px;--rail:60px;--rail-open:224px;--rij:72px;--gat:14px;
+  --boven:env(safe-area-inset-top,0px);--onder:env(safe-area-inset-bottom,0px);
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --logo:url("data:image/png;base64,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");color-scheme:light}
+:root[data-theme="dark"]{
+  --bg:#0F151B;--surface:#19212B;--surface-2:#212B36;--hover:#232E39;
+  --line:#2B3742;--line-soft:#232E39;--line-strong:#3A4753;
+  --ink:#E7ECF1;--ink-strong:#F2F5F8;--muted:#A3AFBB;--muted-soft:#8493A1;
+  --blue:#39B4EC;--blue-tekst:#5CC3F2;--purple:#C273C6;--grad:linear-gradient(135deg,#0E8FCF 0%,#8E3FA9 100%);
+  --ok:#3FC182;--warn:#F0776C;--warn-soft:#3A1E1B;--oranje:#F0A73A;--oranje-soft:#3A2D18;--blue-soft:#16303F;
+  --topbar:#141B22;--input-bg:#121A22;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 34px -18px rgba(0,0,0,.6);--shadow-lg:0 24px 60px -20px rgba(0,0,0,.7);color-scheme:dark}
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);font-size:14px;line-height:1.45;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+h1,h2,h3{margin:0;font-weight:650;letter-spacing:-.02em;color:var(--ink-strong)}
+p{margin:0}
+svg{display:block;width:100%;height:100%}
+a{color:var(--blue-tekst)}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+::placeholder{color:var(--muted-soft);opacity:1}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.meta{font-size:12.5px;color:var(--muted)}
+.rood{color:var(--warn)}
+.groei{flex:1;min-width:0}
+
+/* knoppen en velden */
+.knop,.licht,.gevaar{border:1px solid var(--line);background:var(--surface);padding:9px 15px;border-radius:10px;font-size:13.5px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;text-decoration:none;color:var(--ink);line-height:1.2;transition:background .12s,border-color .12s,transform .12s}
+.licht:hover,.gevaar:hover{border-color:var(--line-strong);background:var(--surface-2)}
+.knop:active,.licht:active,.gevaar:active{transform:scale(.97)}
+.knop{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 8px 18px -8px rgba(0,152,219,.6)}
+.knop:hover{filter:brightness(1.05)}
+.gevaar{color:var(--warn)}
+.knop:disabled,.licht:disabled,.gevaar:disabled{opacity:.55;cursor:default;transform:none}
+.klein{padding:6px 11px;font-size:12.5px}
+.vol{width:100%}
+.i{width:17px;height:17px;flex:none;display:inline-block}
+.ikoon{width:32px;height:32px;display:grid;place-items:center;border:0;border-radius:8px;background:transparent;color:var(--muted-soft);flex:none;padding:0}
+.ikoon:hover{background:var(--surface-2);color:var(--ink)}
+.ikoon .i{width:18px;height:18px}
+.link{border:0;background:none;padding:0;color:var(--blue-tekst);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.veld{display:flex;flex-direction:column;gap:5px;min-width:0}
+.veld>span,.veld>.label{font-size:12px;font-weight:600;color:var(--muted)}
+.veld small{font-size:12.5px;color:var(--muted)}
+.in{padding:9px 11px;border:1px solid var(--line-strong);border-radius:8px;background:var(--input-bg);width:100%;min-width:0;font-size:14px;line-height:1.4}
+textarea.in{resize:vertical;min-height:42px}
+.in:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 18%,transparent)}
+.in.mis{border-color:var(--warn)}
+.oog{position:relative}.oog .in{padding-right:74px}
+.oog button{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--blue-tekst);font-size:12.5px;font-weight:600;padding:8px}
+.vink{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;cursor:pointer;user-select:none}
+.vink input{accent-color:var(--blue);width:18px;height:18px;margin:0;flex:none}
+.pillen{display:inline-flex;flex-wrap:wrap;gap:6px}
+.pillen button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:600}
+.pillen button:hover{border-color:var(--line-strong)}
+.pillen button[aria-pressed="true"]{background:var(--blue-tekst);border-color:var(--blue-tekst);color:#fff}
+[data-theme="dark"] .pillen button[aria-pressed="true"]{background:#1B86BA;border-color:#1B86BA}
+.chip{display:inline-flex;align-items:center;font-size:12px;font-weight:600;border-radius:10px;padding:2px 9px;background:var(--hover);color:var(--muted);white-space:nowrap}
+.chip.blauw{background:var(--blue-soft);color:var(--blue-tekst)}.chip.oranje{background:var(--oranje-soft);color:var(--oranje)}.chip.rood{background:var(--warn-soft);color:var(--warn)}
+.kaart{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.melding{border-radius:10px;padding:10px 13px;font-size:13.5px;background:var(--blue-soft);color:var(--ink)}
+.melding.fout{background:var(--warn-soft);color:var(--warn)}
+.melding.let{background:var(--oranje-soft);color:var(--oranje)}
+
+/* inloggen */
+.inlog{min-height:100dvh;display:grid;place-items:center;padding:calc(24px + var(--boven)) 16px calc(24px + var(--onder));background:var(--grad)}
+.inlog form,.inlog .doos{width:min(400px,100%);background:var(--surface);border-radius:20px;padding:30px 28px 26px;box-shadow:0 30px 70px -20px rgba(10,20,50,.55);display:grid;gap:16px}
+.inlog .merk{display:flex;align-items:center;gap:12px;margin-bottom:2px}
+.inlog h1{font-size:21px}
+.inlog .in{padding:12px 13px;font-size:16px}
+.inlog .knop{padding:13px;font-size:15px}
+.logo{width:34px;height:34px;flex:none;background:var(--logo) center/contain no-repeat}
+.inlog .logo{width:46px;height:52px}
+
+/* balk en zijbalk */
+.balk{position:sticky;top:0;z-index:45;display:flex;align-items:center;gap:12px;height:calc(var(--top-h) + var(--boven));padding:var(--boven) 22px 0;background:var(--topbar);border-bottom:1px solid var(--line)}
+.balk .naam{font-weight:700;font-size:15px;color:var(--ink-strong);white-space:nowrap;letter-spacing:-.01em}
+.stand{font-size:12px;color:var(--muted);display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.stand i{width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none}
+.stand.bezig i{background:var(--blue)}.stand.los i{background:var(--oranje)}
+.mini{border:1px solid var(--line);background:transparent;color:var(--muted);font-size:12px;font-weight:600;padding:7px 11px;border-radius:8px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.mini:hover{border-color:var(--line-strong);color:var(--ink);background:var(--surface-2)}
+.mini .i{width:15px;height:15px}
+.thema{position:relative;width:46px;height:26px;border-radius:13px;background:var(--line-strong);border:0;flex:none;padding:0;transition:background .2s}
+.thema::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .18s}
+[data-theme="dark"] .thema{background:var(--blue)}[data-theme="dark"] .thema::after{transform:translateX(20px)}
+.ik{width:34px;height:34px;border-radius:50%;border:0;background:var(--grad);color:#fff;font-weight:700;font-size:13px;flex:none;padding:0}
+.zij{position:fixed;top:var(--top-h);left:0;bottom:0;width:var(--rail);background:var(--topbar);border-right:1px solid var(--line);z-index:40;padding:12px 10px;overflow:hidden;transition:width .18s ease;display:flex;flex-direction:column;gap:3px}
+.zij:hover,.zij:focus-within{width:var(--rail-open);box-shadow:var(--shadow)}
+.zij a,.zij button{display:flex;align-items:center;gap:12px;width:100%;height:40px;padding:10px;border:0;border-radius:10px;background:transparent;color:var(--muted);font-size:13.5px;font-weight:600;white-space:nowrap;text-decoration:none;flex:none;text-align:left}
+.zij .i{width:20px;height:20px}
+.zij a:hover,.zij button:hover{background:var(--surface-2);color:var(--ink)}
+.zij .nu{background:var(--surface-2);color:var(--ink-strong)}.zij .nu .i{color:var(--blue)}
+.zij span.lbl{opacity:0;transition:opacity .12s}.zij:hover span.lbl,.zij:focus-within span.lbl{opacity:1}
+.zij hr{width:100%;border:0;border-top:1px solid var(--line);margin:6px 0;flex:none}
+.zij .voet{margin-top:auto;font-size:10.5px;color:var(--muted-soft);padding:8px 4px 0;white-space:nowrap}
+.teller{min-width:19px;height:19px;border-radius:10px;background:var(--warn);color:#fff;font-size:11px;font-weight:700;display:inline-grid;place-items:center;padding:0 5px}
+.teller.blauw{background:var(--blue-tekst)}
+[data-theme="dark"] .teller{color:#1B1110}[data-theme="dark"] .teller.blauw{color:#06202E}
+.los-balk{background:var(--oranje-soft);color:var(--oranje);font-size:13.5px;font-weight:600;padding:9px 24px;display:flex;gap:8px;align-items:center}
+.met-zij{padding-left:var(--rail)}
+main{max-width:1480px;margin:0 auto;padding:26px 24px 60px}
+.kop{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.kop h1{font-size:22px}.kop p{margin-top:5px;color:var(--muted);font-size:13.5px}
+.acties{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+
+/* tegels */
+.raster{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:var(--rij);grid-auto-flow:row dense;gap:var(--gat)}
+.tegel{position:relative;grid-column:span var(--w);grid-row:span var(--h);display:flex;flex-direction:column;min-width:0;min-height:0;overflow:hidden}
+.tegel>header{display:flex;align-items:center;gap:8px;padding:14px 12px 8px 18px;min-height:50px;flex:none}
+.tegel>header h2{font-size:15px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tegel .romp{flex:1;min-height:0;overflow:auto;padding:0 18px 16px;overscroll-behavior:contain}
+.bewerk .tegel{outline:2px dashed color-mix(in srgb,var(--blue) 55%,transparent);outline-offset:-2px}
+.bewerk .romp{pointer-events:none;opacity:.5;user-select:none}
+.greep{cursor:grab;touch-action:none}
+.schaal{position:absolute;right:2px;bottom:2px;width:30px;height:30px;display:grid;place-items:center;border:0;border-radius:6px;background:var(--surface);color:var(--blue-tekst);cursor:nwse-resize;touch-action:none;padding:6px}
+.maat{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);font-size:12px;background:var(--surface);color:var(--muted);padding:1px 7px;border-radius:6px}
+.tegel.sleept{opacity:.45}
+.bewerkbalk{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 16px;margin-bottom:18px}
+.bewerkbalk .in{width:auto}
+.groot{font-size:44px;font-weight:700;line-height:1;letter-spacing:-.03em;color:var(--ink-strong);font-variant-numeric:tabular-nums}
+.stand-kop{display:flex;align-items:center;gap:12px;margin:2px 0 14px}
+.stand-kop b{display:block;font-size:15px;color:var(--ink-strong)}
+.events{list-style:none;margin:0;padding:0}
+.events li{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line-soft);font-size:13.5px}
+.events li b{font-weight:600;flex:1;min-width:0}
+.events li.voorbij{color:var(--muted-soft)}
+.events li.nu b{color:var(--blue-tekst)}
+.snel{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.snel a,.snel button{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);text-decoration:none;color:var(--ink);text-align:left}
+.snel a:hover,.snel button:hover{border-color:var(--line-strong);background:var(--surface-2)}
+.snel b{display:block;font-size:13.5px;color:var(--ink-strong)}.snel .meta{display:block;line-height:1.3}
+.vak{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:var(--blue-soft);color:var(--k,var(--blue-tekst));flex:none;padding:9px}
+.cijfers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.cijfers div{background:var(--surface-2);border-radius:var(--r-sm);padding:10px 12px;min-width:0}
+.cijfers b{display:block;font-size:18px;line-height:1.2;color:var(--ink-strong);font-variant-numeric:tabular-nums;white-space:nowrap}
+.cijfers span{font-size:12px;color:var(--muted);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* notities */
+.not-in{display:grid;gap:8px;margin-bottom:12px}
+.not-in .rij{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.not-in .knop{margin-left:auto}
+.sectie{font-size:12.5px;font-weight:700;color:var(--muted);margin:14px 0 2px}
+.sectie:first-child{margin-top:0}
+.regel{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line-soft)}
+.regel:last-child{border-bottom:0}
+.regel .tekst{flex:1;min-width:0;overflow-wrap:anywhere;white-space:pre-wrap;padding-top:2px}
+.regel.klaar .tekst{text-decoration:line-through;color:var(--muted-soft)}
+.regel .chip{margin-left:6px;white-space:nowrap;text-decoration:none}
+.rond{width:24px;height:24px;border-radius:50%;border:2px solid var(--line-strong);background:transparent;flex:none;padding:3px;color:transparent;position:relative}
+.rond::before{content:"";position:absolute;inset:-10px}
+@media(hover:hover){.rond:hover{border-color:var(--ok);color:var(--ok)}}
+.klaar .rond{background:var(--ok);border-color:var(--ok);color:#fff}
+.leeg{color:var(--muted);padding:6px 0}
+
+/* uren */
+.uren{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;align-items:start}
+.strook{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;padding:12px;margin-bottom:14px}
+.strook button{border:1px solid transparent;border-radius:10px;background:var(--surface-2);padding:8px 2px;display:grid;gap:1px;justify-items:center;font-size:12px;color:var(--muted);min-width:0}
+.strook button b{font-size:16px;color:var(--ink-strong);line-height:1.2}
+.strook button em{font-style:normal;font-variant-numeric:tabular-nums;font-size:12px;white-space:nowrap}
+.strook button.heeft em{color:var(--blue-tekst);font-weight:700}
+.strook button.vandaag{border-color:var(--blue)}
+.strook button.gekozen{background:var(--grad);color:#fff}.strook button.gekozen b,.strook button.gekozen em{color:#fff}
+#dagen>.kaart{margin-bottom:12px}
+.dag{padding:15px 18px;scroll-margin-top:80px}
+.evkeuze{border:1px solid transparent;background:var(--hover);color:var(--muted);border-radius:10px;font-size:12.5px;font-weight:600;padding:4px 6px;max-width:240px}
+.evkeuze:hover{border-color:var(--line-strong);color:var(--ink)}
+.dag>header{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:11px}
+.dag>header h2{font-size:15px}.dag>header .tot{margin-left:auto;font-size:15px;color:var(--ink-strong);font-variant-numeric:tabular-nums}
+.dag-rij{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px}
+.dag-extra{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:11px}
+.dag-extra .km{display:flex;gap:8px;align-items:center;flex:1;min-width:230px}
+.dag-extra .km .in:first-of-type{width:72px;flex:none}
+.blok{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 0;border-top:1px solid var(--line-soft)}
+.blok .in{width:auto}.blok .tijd{width:76px;text-align:center;font-variant-numeric:tabular-nums}
+.blok .pau{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:13px}.blok .pau .in{width:58px;text-align:right}
+.blok .duur{margin-left:auto;font-weight:650;font-variant-numeric:tabular-nums;color:var(--ink-strong)}
+.blok .uitleg{flex-basis:100%;font-size:12.5px}
+.blokvoet{margin-top:6px}
+.zijkaart{padding:16px 18px;margin-bottom:12px}
+.zijkaart h2{font-size:15px;margin-bottom:8px}
+.som{display:flex;justify-content:space-between;gap:12px;padding:6px 0;font-size:13.5px}
+.som b{font-variant-numeric:tabular-nums;color:var(--ink-strong);white-space:nowrap}
+.som.hoofd{font-size:15px;font-weight:650;color:var(--ink-strong)}.som.hoofd b{font-size:20px}
+.som.sub{color:var(--muted);padding-left:12px}
+.opname{display:grid;grid-template-columns:1fr 84px;gap:8px;margin-top:10px}.opname .breed{grid-column:1/-1}
+.inst{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+details>summary{cursor:pointer;font-weight:600;color:var(--blue-tekst);font-size:13.5px;padding:4px 0}
+details[open]>summary{margin-bottom:10px}
+
+/* beheer */
+.lijst{display:grid;gap:10px}
+.acc{display:flex;align-items:center;gap:12px;padding:14px 16px;flex-wrap:wrap}
+.acc .wie{flex:1;min-width:180px}.acc .wie b{color:var(--ink-strong);font-size:15px}
+.tool{display:grid;grid-template-columns:auto minmax(130px,220px) minmax(0,1fr);gap:14px;align-items:center;padding:14px 16px}
+.bug{padding:14px 16px}.bug .tekst{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}
+.smal{max-width:620px}
+.vorm{display:grid;gap:14px;padding:20px 22px}
+.twee{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.eenmalig{display:grid;gap:4px;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:15px;user-select:all;-webkit-user-select:all;overflow-wrap:anywhere}
+.eenmalig code{font:600 16px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.ww{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+
+/* venster, toast, laden */
+dialog{border:1px solid var(--line);border-radius:16px;padding:0;width:min(620px,calc(100vw - 24px));max-height:calc(100dvh - 40px);background:var(--surface);color:var(--ink);box-shadow:var(--shadow-lg);overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:rgba(15,21,27,.5)}
+dialog>header{display:flex;align-items:center;gap:10px;padding:16px 14px 14px 22px;border-bottom:1px solid var(--line)}
+dialog>header h2{font-size:17px;flex:1}
+dialog>.inhoud{padding:18px 22px;overflow:auto;display:grid;gap:14px;align-content:start}
+dialog>footer{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;padding:14px 22px;border-top:1px solid var(--line);background:var(--surface-2)}
+.wim{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:#fff;color:#222;font-size:14px;line-height:1.5}
+.zone{border:2px dashed var(--line-strong);border-radius:10px;padding:18px 14px;text-align:center;color:var(--muted);background:var(--surface-2);width:100%}
+.zone:hover,.zone.over{border-color:var(--blue)}
+.plaatjes{display:flex;gap:8px;flex-wrap:wrap}.plaatjes div{position:relative}.plaatjes img{width:130px;height:84px;object-fit:cover;border-radius:8px;border:1px solid var(--line);display:block}
+.plaatjes button{position:absolute;top:4px;right:4px;width:26px;height:26px;border-radius:50%;border:0;background:rgba(19,25,29,.8);color:#fff;padding:6px}
+#toast{position:fixed;left:50%;bottom:calc(22px + var(--onder));transform:translate(-50%,14px);opacity:0;pointer-events:none;background:#26323B;color:#fff;border-radius:10px;padding:11px 15px;display:flex;gap:14px;align-items:center;box-shadow:var(--shadow-lg);transition:opacity .16s,transform .16s;z-index:90;max-width:calc(100vw - 32px);width:max-content;border:0;margin:0}
+#toast.zien{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+#toast button{border:0;background:transparent;color:#7FD0F5;font-weight:700;padding:0;white-space:nowrap}
+.laden{min-height:100dvh;display:grid;place-items:center;align-content:center;gap:14px;background:var(--bg);text-align:center;padding:20px}
+.laden .logo{width:56px;height:66px;animation:puls 1.4s ease-in-out infinite}
+@keyframes puls{50%{opacity:.4}}
+
+/* startscherm op de telefoon */
+.thuis{min-height:100dvh;background:linear-gradient(165deg,#0098DB 0%,#4C66C4 46%,#7B34A6 100%);color:#fff;padding:calc(18px + var(--boven)) 18px calc(20px + var(--onder));display:flex;flex-direction:column;gap:26px}
+[data-theme="dark"] .thuis{background:linear-gradient(165deg,#06618C 0%,#2F3F80 46%,#4A1E66 100%)}
+.thuis .boven{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600}
+.thuis .stand{color:#fff;margin-left:auto;font-weight:600}.thuis .stand i{background:#7BF0B4}.thuis .stand.los i{background:#FFC46B}.thuis .stand.bezig i{background:#fff}
+.thuis .teller-blok{display:flex;align-items:center;gap:14px}
+.thuis .teller-blok .groot{font-size:68px;color:#fff}
+.thuis .teller-blok b{display:block;font-size:17px}.thuis .teller-blok span{font-size:14px}
+.apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 8px}
+.apps a,.apps button{display:grid;justify-items:center;gap:7px;border:0;background:none;color:#fff;text-decoration:none;font-size:12px;font-weight:600;padding:0;min-width:0;position:relative;transition:transform .12s}
+.apps a:active,.apps button:active{transform:scale(.93)}
+.apps .app{width:62px;height:62px;border-radius:15px;background:#fff;color:var(--k);display:grid;place-items:center;padding:16px;box-shadow:0 6px 16px -6px rgba(10,20,60,.5);position:relative}
+.apps .app .teller{position:absolute;top:-6px;right:-6px;color:#fff}
+.apps .uit .app{opacity:.55}
+.apps span.lbl{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.thuis .onder{margin-top:auto;font-size:12.5px;text-align:center}
+.thuis .los-tekst{background:rgba(20,16,50,.35);border-radius:12px;padding:10px 13px;font-size:13.5px}
+
+@media(max-width:1080px){.uren{grid-template-columns:minmax(0,1fr)}}
+/* telefoonversie: geldt op een telefoon, hoe breed het venster ook is */
+:root[data-toestel="telefoon"] .in{font-size:16px}
+:root[data-toestel="telefoon"] .balk{padding:var(--boven) 10px 0;gap:6px}
+:root[data-toestel="telefoon"] .balk .naam{font-size:16px;flex:1;overflow:hidden;text-overflow:ellipsis}
+:root[data-toestel="telefoon"] .terug{display:inline-flex;align-items:center;gap:2px;border:0;background:none;color:var(--blue-tekst);font-size:16px;font-weight:600;padding:10px 8px 10px 0}
+:root[data-toestel="telefoon"] .terug .i{width:22px;height:22px}
+:root[data-toestel="telefoon"] .met-zij{padding-left:0}
+:root[data-toestel="telefoon"] main{padding:16px 12px calc(40px + var(--onder))}
+:root[data-toestel="telefoon"] .los-balk{padding:9px 14px}
+:root[data-toestel="telefoon"] .kop{margin-bottom:14px}
+:root[data-toestel="telefoon"] .kop h1{font-size:21px}
+:root[data-toestel="telefoon"] .raster{display:flex;flex-direction:column}
+:root[data-toestel="telefoon"] .tegel .romp{overflow:visible}
+:root[data-toestel="telefoon"] .ikoon{width:44px;height:44px}
+:root[data-toestel="telefoon"] .licht,:root[data-toestel="telefoon"] .knop,:root[data-toestel="telefoon"] .gevaar{min-height:44px}
+:root[data-toestel="telefoon"] .klein{min-height:40px;padding:8px 13px}
+:root[data-toestel="telefoon"] .pillen button{padding:9px 14px}
+:root[data-toestel="telefoon"] .strook{padding:8px;gap:4px}
+:root[data-toestel="telefoon"] .strook button{padding:9px 0}
+:root[data-toestel="telefoon"] .strook button em{font-size:11px}
+:root[data-toestel="telefoon"] .dag{padding:15px 14px}
+:root[data-toestel="telefoon"] .dag-rij{grid-template-columns:minmax(0,1fr)}
+:root[data-toestel="telefoon"] .dag-extra .km{min-width:100%}
+:root[data-toestel="telefoon"] .blok{gap:8px 6px}
+:root[data-toestel="telefoon"] .blok .tijd{flex:1;width:auto;min-width:96px}
+:root[data-toestel="telefoon"] .evkeuze{font-size:16px;max-width:190px}
+:root[data-toestel="telefoon"] .blok .pau{flex-basis:auto}
+:root[data-toestel="telefoon"] .tool{grid-template-columns:auto 1fr}
+:root[data-toestel="telefoon"] .tool .veld{grid-column:1/-1}
+:root[data-toestel="telefoon"] .rond{width:28px;height:28px}
+:root[data-toestel="telefoon"] .twee,:root[data-toestel="telefoon"] .inst{grid-template-columns:minmax(0,1fr)}
+:root[data-toestel="telefoon"] dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:18px 18px 0 0;max-height:calc(100dvh - 30px - var(--boven))}
+:root[data-toestel="telefoon"] dialog>footer{padding-bottom:calc(14px + var(--onder))}
+:root[data-toestel="telefoon"] dialog>footer>*{flex:1}
+/* laptopversie in een smal venster: blijft de laptopversie, alleen compacter */
+@media(max-width:1000px){.mini .t{display:none}}
+.hint-smal{display:none}
+@media(max-width:900px){
+  :root[data-toestel="laptop"] .tegel{grid-column:span 6}
+  :root[data-toestel="laptop"] .tegel[data-breed],:root[data-toestel="laptop"] .tegel:last-child:nth-child(odd){grid-column:span 12}
+  :root[data-toestel="laptop"] .schaal,:root[data-toestel="laptop"] .maat,:root[data-toestel="laptop"] .hint-breed{display:none}
+  :root[data-toestel="laptop"] .hint-smal{display:inline}
+  :root[data-toestel="laptop"] main{padding:20px 16px 60px}
+  :root[data-toestel="laptop"] .tool{grid-template-columns:auto 1fr}:root[data-toestel="laptop"] .tool .veld{grid-column:1/-1}
+}
+@media(max-width:700px){
+  :root[data-toestel="laptop"] .tegel{grid-column:span 12}
+  :root[data-toestel="laptop"] .balk{padding:0 14px;gap:9px}
+  :root[data-toestel="laptop"] .balk .naam{overflow:hidden;text-overflow:ellipsis;min-width:0}
+}
+@media(max-width:560px){:root[data-toestel="laptop"] .balk .naam{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+</style>
+</head>
+<body>
+<div id="wortel"><div class="laden"><span class="logo"></span></div></div>
+<dialog id="venster" aria-labelledby="vTitel"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="config.js"></script>
+<script>
+'use strict';
+const VERSIE = '0.1.1';
+const TEST = window.UNIVERSE_TEST || null;                       // alleen gevuld in de testomgeving
+const API_URL = (window.UNIVERSE && window.UNIVERSE.api) || '';
+const NU = () => (TEST && TEST.nu ? TEST.nu() : Date.now());
+
+/* ------------------------------------------------------------------ */
+/* Kleine hulpfuncties                                                 */
+/* ------------------------------------------------------------------ */
+const $ = (s, w) => (w || document).querySelector(s);
+const $$ = (s, w) => Array.from((w || document).querySelectorAll(s));
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const getal = v => Number(v) || 0;
+const kopie = o => JSON.parse(JSON.stringify(o));
+// Twee versies: laptop en telefoon. Het toestel bepaalt welke je krijgt, niet de breedte van het venster.
+const isTelefoon = () => /iPhone|iPod|Android.+Mobile/.test(navigator.userAgent) || (matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) <= 540);
+const toestel = () => (TEST && TEST.toestel && TEST.toestel()) || (isTelefoon() ? 'telefoon' : 'laptop');
+const telefoon = () => document.documentElement.dataset.toestel === 'telefoon';
+document.documentElement.dataset.toestel = toestel();
+const nieuwId = v => v + '-' + Array.from(crypto.getRandomValues(new Uint8Array(12)), x => x.toString(16).padStart(2, '0')).join('');
+
+const svg = p => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + p + '</svg>';
+const ICOON = {
+  start: svg('<rect x="3.5" y="3.5" width="7" height="8" rx="1.8"/><rect x="13.5" y="3.5" width="7" height="5" rx="1.8"/><rect x="3.5" y="14.5" width="7" height="6" rx="1.8"/><rect x="13.5" y="11.5" width="7" height="9" rx="1.8"/>'),
+  uren: svg('<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.2 2"/>'),
+  notities: svg('<path d="M6 3.5h9l4 4V19a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 19V4.5a1 1 0 0 1 1-1z"/><path d="M8.5 11h7M8.5 15h4.5"/>'),
+  takenbord: svg('<rect x="3.5" y="4" width="17" height="16" rx="2.5"/><path d="M9.2 4v16M14.8 4v16M5.8 8h1M11.5 8h1M11.5 11.5h1M17.2 8h1"/>'),
+  dwb: svg('<path d="M9 4.5l6-1.5v16.5l-6 1.5zM9 4.5L3.5 6v15L9 19.5M15 3l5.5 1.500v15L15 19.5"/>'),
+  dws: svg('<path d="M12 3l8 4.300v9.400L12 21l-8-4.300V7.300z"/><path d="M4.2 7.400L12 11.700l7.8-4.300M12 11.700V21"/>'),
+  mails: svg('<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M4.5 7l7.5 6 7.5-6"/>'),
+  beheer: svg('<circle cx="9" cy="8.5" r="3.5"/><path d="M2.8 19.500c.5-3.3 3-5.2 6.2-5.200s5.7 1.9 6.2 5.200M15.5 5.300a3.5 3.5 0 0 1 0 6.400M17.5 14.800c2 .7 3.3 2.3 3.7 4.7"/>'),
+  account: svg('<circle cx="12" cy="8.5" r="4"/><path d="M4.5 20c.7-3.9 3.7-6 7.5-6s6.8 2.1 7.5 6"/>'),
+  bug: svg('<path d="M8.7 7.500a3.3 3.3 0 0 1 6.6 0"/><rect x="7" y="7.5" width="10" height="12.5" rx="5"/><path d="M12 11v9M3.5 12.500H7M17 12.500h3.500M4.5 19l2.7-1.800M19.5 19l-2.7-1.800M5 6.500l2.5 2.200M19 6.500l-2.5 2.2"/>'),
+  ververs: svg('<path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.300M19.5 3.500v4h-4"/>'),
+  vandaag: svg('<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 9.500h16M8.5 3v4M15.5 3v4M8.5 14.500l2.3 2.2 4.7-4.5"/>'),
+  vink: svg('<path d="M5 12.500l4.5 4.500L19 7"/>'), kruis: svg('<path d="M6.5 6.500l11 11M17.5 6.500l-11 11"/>'), plus: svg('<path d="M12 5v14M5 12h14"/>'),
+  links: svg('<path d="M14.5 5.500L8 12l6.5 6.5"/>'), rechts: svg('<path d="M9.5 5.500L16 12l-6.5 6.5"/>'),
+  potlood: svg('<path d="M15.5 5l3.5 3.500L8.5 19H5v-3.500z"/>'), weg: svg('<path d="M4.5 7h15M9.5 7V5h5v2M6.5 7l.8 12.500h9.400L17.5 7"/>'),
+  greep: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="9" cy="6" r="1.7"/><circle cx="15" cy="6" r="1.7"/><circle cx="9" cy="12" r="1.7"/><circle cx="15" cy="12" r="1.7"/><circle cx="9" cy="18" r="1.7"/><circle cx="15" cy="18" r="1.7"/></svg>',
+  hoek: svg('<path d="M19 11v8h-8M19 19l-8-8"/>'), kopie: svg('<rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2"/><path d="M15.5 8.500V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7.500a2 2 0 0 0 2 2h2.5"/>'),
+  uit: svg('<path d="M14 5h5v14h-5M10.5 8L6.5 12l4 4M6.5 12H15"/>'), pin: svg('<path d="M9 4h6l-.8 6 3.3 3.500h-11L9.8 10z"/><path d="M12 13.500V20"/>')
+};
+const i = n => '<span class="i">' + ICOON[n] + '</span>';
+
+/* ------------------------------------------------------------------ */
+/* Datums: overal als tekst jjjj-mm-dd                                 */
+/* ------------------------------------------------------------------ */
+const DAGEN = ['maandag', 'dinsdag', 'woensdag', 'donderdag', 'vrijdag', 'zaterdag', 'zondag'];
+const MAANDEN = ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'];
+const hoofdletter = s => s.charAt(0).toUpperCase() + s.slice(1);
+const p2 = n => String(n).padStart(2, '0');
+const isoVan = d => d.getFullYear() + '-' + p2(d.getMonth() + 1) + '-' + p2(d.getDate());
+// Een dag loopt door tot vijf uur 's nachts: wie om 01:00 iets invult, bedoelt nog de avond ervoor.
+const vandaag = () => isoVan(new Date(NU() - 5 * 3600000));
+const utc = d => new Date(d + 'T12:00:00Z');
+const plus = (d, n) => { const x = utc(d); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+const verschil = (a, b) => Math.round((utc(b) - utc(a)) / 86400000);
+const dagNr = d => (utc(d).getUTCDay() + 6) % 7;
+const maandag = d => plus(d, -dagNr(d));
+const weekNr = d => { const don = plus(maandag(d), 3), j = don.slice(0, 4); return 1 + Math.floor(verschil(j + '-01-01', don) / 7); };
+const dagNaam = d => DAGEN[dagNr(d)];
+const kort = d => Number(d.slice(8)) + ' ' + MAANDEN[+d.slice(5, 7) - 1];
+const voluit = d => dagNaam(d) + ' ' + kort(d);
+const bereik = (a, b) => (a.slice(0, 7) === b.slice(0, 7) ? Number(a.slice(8)) : kort(a)) + ' t/m ' + kort(b);
+const kloktijd = iso => { const d = new Date(iso); return p2(d.getHours()) + ':' + p2(d.getMinutes()); };
+const geleden = iso => { if (!iso) return ''; const d = isoVan(new Date(iso)), v = verschil(d, isoVan(new Date(NU()))); return v <= 0 ? 'vandaag om ' + kloktijd(iso) : v === 1 ? 'gisteren om ' + kloktijd(iso) : kort(d); };
+
+/* ------------------------------------------------------------------ */
+/* Rekenen met uren                                                    */
+/* ------------------------------------------------------------------ */
+// 450 wordt "7 u 30". Dezelfde schrijfwijze mag je ook weer invullen.
+function duur(min) { const m = Math.round(Math.abs(min)), u = Math.floor(m / 60), r = m % 60; return u && r ? u + ' u ' + p2(r) : r ? r + ' min' : u + ' u'; }
+const metTeken = min => (min > 0 ? '+' : min < 0 ? '−' : '') + duur(min);
+function duurVoluit(min) { const u = Math.floor(min / 60), r = min % 60; return (u ? u + ' uur' : '') + (u && r ? ' ' : '') + (r || !u ? r + ' min' : ''); }
+// Leest 7,5 · 7u30 · 7:30 · 7 uur 30 min · 45 min · 450 (boven de 24 zijn het minuten). Onleesbaar geeft NaN.
+function leesDuur(tekst) {
+  const s = String(tekst || '').trim().toLowerCase().replace(/,/g, '.');
+  if (!s) return 0;
+  let m, uit = NaN;
+  if ((m = /^(\d{1,2}):([0-5]\d)$/.exec(s))) uit = +m[1] * 60 + +m[2];
+  else if ((m = /^(\d+(?:\.\d+)?)\s*(?:uren|uur|u|h)\.?\s*(?:(\d{1,2})\s*(?:minuten|min|m)?\.?)?$/.exec(s))) uit = +m[1] * 60 + +(m[2] || 0);
+  else if ((m = /^(\d+)\s*(?:minuten|min|m)\.?$/.exec(s))) uit = +m[1];
+  else if (/^\d+(\.\d+)?$/.test(s)) uit = +s <= 24 ? +s * 60 : +s;
+  uit = Math.round(uit);
+  return uit >= 0 && uit <= 1440 ? uit : NaN;
+}
+// Leest 9 · 930 · 9:30 · 9.30 · 18u en geeft 09:00, 09:30, 18:00. Onleesbaar geeft een lege tekst.
+function leesKlok(t) {
+  const s = String(t || '').trim().toLowerCase().replace(/\s*uur$|u$/, ''), m = /^(\d{1,2})(?:[:.,u ]([0-5]\d))?$/.exec(s) || /^(\d{1,2})([0-5]\d)$/.exec(s);
+  if (!m || +m[1] > 24 || (+m[1] === 24 && +(m[2] || 0))) return '';
+  return p2(+m[1] % 24) + ':' + (m[2] || '00');
+}
+const klokMin = t => { const m = /^(\d\d):(\d\d)/.exec(t || ''); return m ? +m[1] * 60 + +m[2] : NaN; };
+// Lengte van een blok. 18:00 tot 02:00 loopt over middernacht en telt op de dag dat het begon.
+function blokMin(van, tot, pauze) {
+  const v = klokMin(van), t = klokMin(tot), p = Math.round(Number(String(pauze || 0).replace(',', '.')));
+  if (isNaN(v) || isNaN(t)) return { fout: 'Vul een begin- en eindtijd in.' };
+  if (v === t) return { fout: 'Begin- en eindtijd zijn gelijk.' };
+  let d = t - v; if (d < 0) d += 1440;
+  if (isNaN(p) || p < 0) return { fout: 'Vul de pauze in minuten in.' };
+  if (p >= d) return { fout: 'De pauze is langer dan het blok.' };
+  return { min: d - p, eind: v + d, begin: v, pauze: p };
+}
+
+const seizoenVan = d => { const j = +d.slice(0, 4), s = +d.slice(5, 7) >= 8 ? j : j - 1; return { van: s + '-08-01', tot: (s + 1) + '-07-31', naam: 'Seizoen ' + String(s).slice(2) + '/' + String(s + 1).slice(2) }; };
+const periodeVan = (d, D) => D.periodes.find(p => p.van <= d && d <= p.tot) || null;
+const eventsIn = (p, D) => D.evenementen.filter(e => e.van <= p.tot && e.tot >= p.van);
+// Bij welk event hoort een dag in een reisperiode? Opbouw telt bij het event dat eraan komt, afbreken na het laatste event bij dat laatste.
+function eventVoor(d, D) {
+  const p = periodeVan(d, D); if (!p) return '';
+  const l = eventsIn(p, D); if (!l.length) return '';
+  return (l.find(e => e.tot >= d) || l[l.length - 1]).id;
+}
+const som = (l, f) => l.reduce((s, r) => s + getal(f ? f(r) : r.minuten), 0);
+
+/**
+ * Overuren, met dezelfde regels als het Urenlogboek: beginsaldo plus alles boven of onder de norm in
+ * afgeronde weken waarin is gewerkt, plus wat er deze week al boven de norm zit, min wat is opgenomen.
+ */
+function overuren(rijen, opnames, inst, dag) {
+  const weken = {}, nu = maandag(dag);
+  rijen.forEach(r => { if (!getal(r.minuten) || (inst.overVanaf && r.datum < inst.overVanaf)) return; const w = maandag(r.datum); weken[w] = (weken[w] || 0) + getal(r.minuten); });
+  let opgebouwd = 0, n = 0;
+  Object.keys(weken).forEach(w => { if (w < nu) { opgebouwd += weken[w] - inst.normMin; n++; } });
+  const deze = weken[nu] || 0, boven = Math.max(0, deze - inst.normMin), op = som(opnames);
+  return { saldo: inst.beginMin + opgebouwd + boven - op, opgebouwd: opgebouwd, weken: n, deze: deze, boven: boven, opgenomen: op };
+}
+const UREN_STANDAARD = { normMin: 840, kmKantoor: 116, overVanaf: '', beginMin: 0 };
+
+// Waar staan we in het seizoen? Voor de teller op de startpagina.
+function seizoenStand(d, D) {
+  const ev = D.evenementen, bezig = ev.filter(e => e.van <= d && d <= e.tot);
+  if (bezig.length) {
+    const e = bezig[bezig.length - 1], n = verschil(e.van, d) + 1, m = verschil(e.van, e.tot) + 1;
+    return { groot: n, titel: e.naam, onder: 'Dag ' + n + ' van ' + m + (bezig.length > 1 ? ', en ' + bezig[0].naam + ' sluit af' : ''), nu: bezig.map(x => x.id) };
+  }
+  const p = periodeVan(d, D), volg = ev.find(e => e.van > d), dg = n => (n === 1 ? 'dag' : 'dagen');
+  if (p) {
+    if (volg && volg.van <= p.tot) { const n = verschil(d, volg.van); return { groot: n, titel: dg(n) + ' tot ' + volg.naam, onder: hoofdletter(voluit(volg.van)), nu: [] }; }
+    const n = verschil(d, p.tot); return { groot: n, titel: n ? dg(n) + ' tot de terugreis' : 'Vandaag terug naar huis', onder: hoofdletter(voluit(p.tot)), nu: [] };
+  }
+  const pv = D.periodes.find(x => x.van > d);
+  if (pv) { const n = verschil(d, pv.van), e = eventsIn(pv, D)[0]; return { groot: n, titel: dg(n) + ' tot vertrek', onder: hoofdletter(voluit(pv.van)) + (e ? ', naar ' + e.naam : ''), nu: [] }; }
+  return { groot: '', titel: 'Het seizoen zit erop', onder: 'Er staan geen nieuwe events in de planning.', nu: [] };
+}
+
+/* ------------------------------------------------------------------ */
+/* Wachtwoorden                                                        */
+/* ------------------------------------------------------------------ */
+// Het wachtwoord zelf verlaat het toestel niet: alleen de uitkomst van 600.000 rondes PBKDF2 gaat naar de server.
+async function maakSleutel(gebruikersnaam, wachtwoord) {
+  if (!(window.crypto && crypto.subtle)) throw new Error('Deze browser is te oud om veilig in te loggen.');
+  const t = new TextEncoder(), k = await crypto.subtle.importKey('raw', t.encode(wachtwoord.normalize('NFKC')), 'PBKDF2', false, ['deriveBits']);
+  const b = await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: t.encode('dutchweek-universe|' + gebruikersnaam.trim().toLowerCase()), iterations: 600000 }, k, 256);
+  return Array.from(new Uint8Array(b), x => x.toString(16).padStart(2, '0')).join('');
+}
+const MIN_LENGTE = 15;
+function wachtwoordFout(w, naam) {
+  const l = Array.from(w).length;
+  if (l < MIN_LENGTE) return 'Neem minstens ' + MIN_LENGTE + ' tekens (nu ' + l + '). Een paar losse woorden achter elkaar is prima.';
+  if (new Set(w.toLowerCase()).size < 6) return 'Dit wachtwoord is te eenvoudig. Gebruik meer verschillende tekens.';
+  if (naam && naam.length > 3 && w.toLowerCase().includes(naam.toLowerCase())) return 'Gebruik niet je gebruikersnaam in je wachtwoord.';
+  return '';
+}
+function genereer() {
+  const t = 'abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789', max = 256 - (256 % t.length);
+  let s = '';
+  while (s.length < 20) for (const b of crypto.getRandomValues(new Uint8Array(32))) if (b < max && s.length < 20) s += t.charAt(b % t.length);
+  return s.match(/.{5}/g).join('-');
+}
+
+/* ------------------------------------------------------------------ */
+/* Opslag op het toestel                                               */
+/* ------------------------------------------------------------------ */
+const Kluis = (() => {
+  const nood = {};
+  const w = soort => { try { const s = soort === 'kort' ? sessionStorage : localStorage; s.setItem('unv:t', '1'); s.removeItem('unv:t'); return s; } catch (e) { return null; } };
+  const L = w('lang'), K = w('kort');
+  const b = kort => (kort ? K : L);
+  return {
+    lees(k, kort) { try { const v = b(kort) ? b(kort).getItem('unv:' + k) : nood[k]; return v == null ? null : JSON.parse(v); } catch (e) { return null; } },
+    zet(k, v, kort) { const s = JSON.stringify(v); try { b(kort).setItem('unv:' + k, s); } catch (e) { nood[k] = s; } },
+    weg(k) { try { L && L.removeItem('unv:' + k); K && K.removeItem('unv:' + k); } catch (e) { /* niets */ } delete nood[k]; }
+  };
+})();
+
+/* ------------------------------------------------------------------ */
+/* Praten met de server                                                */
+/* ------------------------------------------------------------------ */
+const S = { token: '', blijven: false, ik: null, d: null, los: false, bezig: false, laatst: 0, weergave: 'start', week: '', dag: '', concept: {}, bewerk: false, beheer: 'accounts', accounts: null, bugs: null, archief: false };
+function Fout(code, tekst, extra) { const e = new Error(tekst); e.code = code; e.extra = extra || {}; return e; }
+
+async function roep(fn, args, opt) {
+  const verzoek = { fn: fn, args: args || {}, token: S.token };
+  let j;
+  try {
+    if (TEST) j = await TEST.roep(verzoek);
+    else {
+      const stop = new AbortController(), t = setTimeout(() => stop.abort(), 40000);
+      // Zonder eigen headers: dan stuurt de browser het in één keer door en gaat het langs de beveiliging van Google goed.
+      const r = await fetch(API_URL, { method: 'POST', body: JSON.stringify(verzoek), redirect: 'follow', credentials: 'omit', signal: stop.signal, keepalive: !!(opt && opt.afsluiten) });
+      const tekst = await r.text(); clearTimeout(t);
+      try { j = JSON.parse(tekst); } catch (e) { throw Fout('google', 'Google gaf geen bruikbaar antwoord. Controleer of de web-app openstaat voor Iedereen.'); }
+    }
+  } catch (e) {
+    zetLos(true);
+    throw e.code === 'google' ? e : Fout('net', 'Er is geen verbinding met Universe.');
+  }
+  zetLos(false);
+  if (j.ok) return j.data;
+  if (j.code === 'sessie' && S.token) sessieVoorbij(j.fout);
+  throw Fout(j.code, j.fout, j.extra);
+}
+const tijdelijk = e => ['net', 'google', 'druk', 'server'].includes(e.code);
+
+function zetLos(los) { if (S.los === los) return; S.los = los; tekenStatus(); if (S.d) hertekenRustig(); }
+
+/* --- wachtrij: elke wijziging staat eerst veilig op het toestel --- */
+const Wacht = {
+  k: () => 'wacht:' + S.ik.id,
+  lees() { return (S.ik && Kluis.lees(this.k())) || []; },
+  zet(l) { if (l.length) Kluis.zet(this.k(), l); else Kluis.weg(this.k()); },
+  zelfde: (a, b) => a.soort === b.soort && (a.soort === 'voorkeur' ? a.sleutel === b.sleutel : a.id === b.id),
+  erbij(it) { this.zet(this.lees().filter(x => !this.zelfde(x, it)).concat([it])); }
+};
+let laatsteTik = 0, stuurTimer = null, herkansing = 0;
+function muteer(it) {
+  laatsteTik = Math.max(NU(), laatsteTik + 1);
+  it.gewijzigd = new Date(laatsteTik).toISOString();
+  Wacht.erbij(it); pasToe(S.d, it); bewaarBeeld(); tekenStatus();
+  clearTimeout(stuurTimer); stuurTimer = setTimeout(verstuur, 700);
+}
+async function verstuur(opt) {
+  clearTimeout(stuurTimer);
+  if (!S.token || (S.bezig && !(opt && opt.afsluiten))) return;
+  const l = Wacht.lees(); if (!l.length) return tekenStatus();
+  S.bezig = true; tekenStatus();
+  try {
+    const uit = await roep('bewaar', { items: l }, opt), afgewezen = [];
+    if (!S.ik) return;
+    Wacht.zet(Wacht.lees().filter(x => { const n = l.findIndex(y => Wacht.zelfde(x, y) && x.gewijzigd === y.gewijzigd); if (n === -1) return true; if (!uit[n].ok) afgewezen.push(uit[n]); return false; }));
+    herkansing = 0;
+    if (afgewezen.length) { toast(afgewezen[0].fout); ververs(); }
+  } catch (e) {
+    if (S.token && tijdelijk(e)) stuurTimer = setTimeout(verstuur, [4000, 10000, 20000, 45000][Math.min(3, herkansing++)]);
+  } finally { S.bezig = false; tekenStatus(); }
+  if (S.token && !S.los && Wacht.lees().length) stuurTimer = setTimeout(verstuur, 300);
+}
+// Zet een wijziging meteen in de gegevens op het scherm, precies zoals de server hem straks teruggeeft.
+function pasToe(D, it) {
+  if (it.soort === 'voorkeur') { D.voorkeuren[it.sleutel] = it.waarde; return; }
+  const lijst = { notitie: 'notities', uren: 'uren', opname: 'opnames' }[it.soort], l = D[lijst], n = l.findIndex(r => r.id === it.id);
+  if (n !== -1 && l[n].gewijzigd > it.gewijzigd) return;
+  if (it.weg) { if (n !== -1) l.splice(n, 1); return; }
+  let r;
+  if (it.soort === 'notitie') r = { id: it.id, datum: it.datum, soort: it.type, onderwerp: it.onderwerp, tekst: it.tekst, klaar: it.klaar, aangemaakt: it.aangemaakt };
+  else if (it.soort === 'opname') r = { id: it.id, datum: it.datum, minuten: it.minuten, toelichting: it.toelichting };
+  else if (it.type === 'blok') r = { id: it.id, datum: it.datum, soort: 'blok', van: it.van, tot: it.tot, pauze: it.pauze, minuten: blokMin(it.van, it.tot, it.pauze).min, event: it.event };
+  else r = { id: it.id, datum: it.datum, soort: 'duur', minuten: it.minuten, toelichting: it.toelichting, kantoor: it.kantoor ? 'ja' : '', km: it.km, kmToelichting: it.kmToelichting, schatting: it.schatting ? 'ja' : '', event: it.event };
+  r.gewijzigd = it.gewijzigd;
+  if (n === -1) l.push(r); else l[n] = r;
+}
+
+/* --- laden --- */
+const beeldSleutel = () => 'beeld:' + S.ik.id;
+function bewaarBeeld() { if (S.ik && S.d) Kluis.zet(beeldSleutel(), { ik: S.ik, d: S.d, laatst: S.laatst }, !S.blijven); }
+let laadBezig = null;
+function ververs(vers) {
+  if (laadBezig) return laadBezig;
+  tekenStatus();
+  laadBezig = roep('start', { vers: !!vers }).then(d => {
+    if (!S.token) return;
+    Wacht.lees().forEach(it => pasToe(d, it));                    // wat nog niet verstuurd is, blijft op je scherm staan
+    const eerst = !S.d, anders = eerst || JSON.stringify(Object.assign({}, S.d, { tijd: 0 })) !== JSON.stringify(Object.assign({}, d, { tijd: 0 }));
+    S.d = d; S.ik = d.ik; S.laatst = NU(); bewaarBeeld();
+    if (anders) hertekenRustig(eerst);
+  }).finally(() => { laadBezig = null; tekenStatus(); });
+  return laadBezig;
+}
+
+/* --- in- en uitloggen --- */
+function begin(antw, blijven) {
+  S.token = antw.token; S.ik = antw.ik; S.blijven = blijven; S.d = null;
+  Kluis.weg('sessie'); Kluis.zet('sessie', { token: S.token, ik: S.ik, blijven: blijven }, !blijven);
+  if (blijven) Kluis.zet('naam', S.ik.gebruikersnaam);
+  S.weergave = 'start'; location.hash = '';
+  tekenLaden('Je gegevens worden opgehaald'); ververs().then(() => verstuur()).catch(e => { if (S.token) tekenLaden(e.message, true); });
+}
+function wisToestel() { if (S.ik) Kluis.weg(beeldSleutel()); Kluis.weg('sessie'); Kluis.weg('notitieConcept'); S.token = ''; S.d = null; S.concept = {}; S.week = ''; S.archief = false; S.beheer = 'accounts'; S.accounts = null; S.bugs = null; S.bewerk = false; clearTimeout(stuurTimer); }
+function sessieVoorbij(tekst) { wisToestel(); S.ik = null; sluitVenster(); tekenLogin(tekst || 'Je bent uitgelogd. Log opnieuw in.'); }
+async function logUit(overal) {
+  if (Wacht.lees().length) await verstuur();
+  if (Wacht.lees().length && !(await vraag('Er staat nog invoer klaar die niet is verstuurd. Die blijft op dit toestel bewaard tot je hier weer inlogt. Toch uitloggen?', 'Uitloggen'))) return;
+  try { await roep('uitloggen', { overal: !!overal }); } catch (e) { if (overal && tijdelijk(e)) return toast('Overal uitloggen lukt alleen met verbinding.'); }
+  sessieVoorbij('Je bent uitgelogd.');
+}
+
+/* ------------------------------------------------------------------ */
+/* Tekenen: hoofdlijn                                                  */
+/* ------------------------------------------------------------------ */
+const wortel = $('#wortel');
+const TOOL_INFO = {
+  takenbord: { icoon: 'takenbord', kleur: '#0079B0', kort: 'Takenbord' }, dwb: { icoon: 'dwb', kleur: '#C94F7C', kort: 'Briefing' },
+  dws: { icoon: 'dws', kleur: '#12877F', kort: 'Stock' }, mails: { icoon: 'mails', kleur: '#B96A12', kort: 'Mails' }
+};
+const beheerder = () => S.ik && (S.ik.rol === 'hoofd' || S.ik.rol === 'beheerder');
+const mag = o => S.ik && !(S.ik.verborgen || []).includes(o);
+const WEERGAVEN = { start: 'Start', uren: 'Uren', notities: 'Notities', beheer: 'Beheer', account: 'Mijn account', vandaag: 'Vandaag' };
+
+function tekenLaden(tekst, fout) {
+  wortel.innerHTML = '<div class="laden"><span class="logo"></span><p role="status">' + esc(tekst) + '</p>' + (fout ? '<button class="licht" data-doe="opnieuw">Opnieuw proberen</button><button class="link" data-doe="uit">Uitloggen</button>' : '') + '</div>';
+}
+
+function tekenLogin(tekst, soort) {
+  wortel.innerHTML = '<div class="inlog"><form id="fLogin" novalidate><div class="merk"><span class="logo"></span><h1>Dutchweek Universe</h1></div>' +
+    '<p id="lMeld" role="alert" class="melding ' + (soort || '') + '"' + (tekst ? '' : ' hidden') + '>' + esc(tekst || '') + '</p>' +
+    '<label class="veld"><span>Gebruikersnaam</span><input class="in" id="lNaam" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" value="' + esc(Kluis.lees('naam') || '') + '"></label>' +
+    '<div class="veld"><label class="label" for="lWoord">Wachtwoord</label><div class="oog"><input class="in" id="lWoord" name="password" type="password" autocomplete="current-password"><button type="button" data-doe="toon">Toon</button></div></div>' +
+    '<label class="vink"><input type="checkbox" id="lBlijf"' + (Kluis.lees('naam') ? ' checked' : '') + '> Ingelogd blijven (30 dagen)</label>' +
+    '<button class="knop vol" id="lKnop">Inloggen</button><p class="meta">Wachtwoord kwijt? Vraag een beheerder om een nieuw wachtwoord.</p></form></div>';
+  const v = $('#lNaam').value ? $('#lWoord') : $('#lNaam'); if (!telefoon()) v.focus();
+}
+// herstel = de hoofdbeheerder is zijn wachtwoord kwijt en heeft in Apps Script een nieuwe code gemaakt.
+function tekenInrichten(herstel) {
+  wortel.innerHTML = '<div class="inlog"><form id="fInricht" novalidate><div class="merk"><span class="logo"></span><h1>' + (herstel ? 'Wachtwoord herstellen' : 'Universe inrichten') + '</h1></div>' +
+    '<p>' + (herstel ? 'Alleen voor de hoofdbeheerder. Voer in Apps Script nieuweInstallatiecode uit en vul de code uit het logboek hier in.' : 'Je maakt nu het account van de hoofdbeheerder. De installatiecode staat in het logboek van Apps Script.') + '</p><p id="lMeld" role="alert" class="melding fout" hidden></p>' +
+    '<label class="veld"><span>Installatiecode</span><input class="in" id="iCode" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX"></label>' +
+    (herstel ? '' : '<label class="veld"><span>Je naam</span><input class="in" id="iNaam" autocomplete="name"></label>') +
+    '<label class="veld"><span>Gebruikersnaam</span><input class="in" id="lNaam" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false"></label>' +
+    wachtwoordVeld('lWoord', herstel ? 'Nieuw wachtwoord' : 'Wachtwoord') +
+    '<label class="vink"><input type="checkbox" id="lBlijf" checked> Ingelogd blijven (30 dagen)</label><button class="knop vol" id="lKnop">' + (herstel ? 'Wachtwoord instellen' : 'Account maken') + '</button></form></div>';
+}
+function wachtwoordVeld(id, label) {
+  return '<div class="veld"><label class="label" for="' + id + '">' + label + '</label><div class="ww"><div class="oog"><input class="in" id="' + id + '" name="new-password" type="password" autocomplete="new-password" autocapitalize="none" spellcheck="false"><button type="button" data-doe="toon">Toon</button></div>' +
+    '<button type="button" class="licht" data-doe="genereer" data-voor="' + id + '">Genereer</button></div><small>Minstens ' + MIN_LENGTE + ' tekens.</small></div>';
+}
+
+function standHtml() {
+  const n = S.ik ? Wacht.lees().length : 0;
+  if (S.los) return ['los', 'Geen verbinding' + (n ? ' · ' + n + (n === 1 ? ' wacht' : ' wachten') : '')];
+  if (S.bezig || n) return ['bezig', 'Opslaan…'];
+  if (laadBezig) return ['bezig', 'Verversen…'];
+  return ['', 'Alles opgeslagen'];
+}
+function tekenStatus() {
+  const [k, t] = standHtml();
+  $$('.stand').forEach(e => { e.className = 'stand ' + k; e.innerHTML = '<i></i>' + esc(t); });
+}
+const losTekst = () => 'Geen verbinding. Je ziet de stand van ' + (S.laatst ? geleden(new Date(S.laatst).toISOString()) : 'de laatste keer') + '. Wat je invult, wordt bewaard en later verstuurd.';
+
+// Tekent opnieuw zodra dat kan: nooit terwijl iemand aan het typen is of een tegel versleept.
+let uitgesteld = false;
+function aanHetTypen() { const a = document.activeElement; return !!a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && a.type !== 'checkbox' && wortel.contains(a); }
+function hertekenRustig(nu) { if (!nu && (aanHetTypen() || S.bewerk)) { uitgesteld = true; return; } teken(true); }
+document.addEventListener('focusout', () => setTimeout(() => { if (uitgesteld && !aanHetTypen() && !S.bewerk) teken(true); }, 250));
+
+function teken(blijf) {
+  uitgesteld = false;
+  if (!S.d) return;
+  const v = S.weergave, tel = telefoon(), y = scrollY;
+  document.title = v === 'start' ? 'Dutchweek Universe' : WEERGAVEN[v] + ' · Universe';
+  if (tel && v === 'start') { wortel.innerHTML = thuisHtml(); if (!blijf) scrollTo(0, 0); return tekenStatus(); }
+  const pagina = { start: startHtml, vandaag: startHtml, uren: urenHtml, notities: notitiesHtml, beheer: beheerHtml, account: accountHtml }[v]();
+  wortel.innerHTML = balkHtml(tel, v) + (tel ? '' : zijHtml(v)) + '<div class="met-zij">' + (S.los ? '<div class="los-balk" role="status">' + esc(losTekst()) + '</div>' : '') + '<main id="pagina">' + pagina + '</main></div>';
+  tekenStatus(); scrollTo(0, blijf ? y : 0);
+  $$('textarea[data-groei]').forEach(groei);
+}
+function groei(t) { t.style.height = 'auto'; t.style.height = Math.min(320, t.scrollHeight + 2) + 'px'; }
+function balkHtml(tel, v) {
+  const letters = S.ik.naam.split(/\s+/).map(x => x.charAt(0)).join('').slice(0, 2).toUpperCase();
+  if (tel) return '<div class="balk"><button class="terug" data-ga="start" aria-label="Terug naar het startscherm">' + i('links') + 'Start</button><span class="naam">' + WEERGAVEN[v] + '</span><span class="stand"></span><button class="ikoon" data-doe="bug" aria-label="Bug report">' + i('bug') + '</button></div>';
+  return '<div class="balk"><span class="logo"></span><span class="naam">Dutchweek Universe</span><span class="groei"></span><span class="stand" role="status"></span>' +
+    '<button class="mini" data-doe="ververs" title="Haal de laatste gegevens op">' + i('ververs') + '<span class="t">Verversen</span></button><button class="mini" data-doe="bug" title="Bug report (B)">' + i('bug') + '<span class="t">Bug report</span></button>' +
+    '<button class="thema" data-doe="thema" title="Licht of donker (D)" aria-label="Wissel tussen licht en donker"></button><button class="ik" data-ga="account" title="Mijn account" aria-label="Mijn account">' + esc(letters) + '</button></div>';
+}
+function zijHtml(v) {
+  const k = (id, ic, naam, extra) => '<button data-ga="' + id + '"' + (v === id || (v === 'vandaag' && id === 'start') ? ' class="nu" aria-current="page"' : '') + ' title="' + naam + '">' + i(ic) + '<span class="lbl">' + naam + '</span>' + (extra || '') + '</button>';
+  const tools = S.d.tools.map(t => '<a ' + toolLink(t) + ' title="' + esc(t.naam) + '">' + i((TOOL_INFO[t.id] || {}).icoon || 'start') + '<span class="lbl">' + esc(t.naam) + '</span></a>').join('');
+  return '<nav class="zij" aria-label="Onderdelen">' + k('start', 'start', 'Start') + (mag('uren') ? k('uren', 'uren', 'Uren') : '') + (mag('notities') ? k('notities', 'notities', 'Notities') : '') +
+    (tools ? '<hr>' + tools : '') + (beheerder() ? '<hr>' + k('beheer', 'beheer', 'Beheer', S.d.bugsOpen ? '<span class="teller lbl">' + S.d.bugsOpen + '</span>' : '') : '') + '<div class="voet">' + VERSIE + '</div></nav>';
+}
+// Tools openen in een eigen tabblad. Zonder link gaat een beheerder naar de plek waar je die invult.
+function toolLink(t) { return t.url ? 'href="' + esc(t.url) + '" target="_blank" rel="noopener"' : 'href="#beheer" data-doe="toolLeeg" data-id="' + esc(t.id) + '"'; }
+
+/* ------------------------------------------------------------------ */
+/* Startscherm op de telefoon                                          */
+/* ------------------------------------------------------------------ */
+function thuisHtml() {
+  const s = seizoenStand(vandaag(), S.d), open = actieveNotities().filter(n => !n.klaar).length;
+  const app = (attr, ic, kleur, naam, n, uit) => '<' + (attr.startsWith('href') ? 'a' : 'button') + ' ' + attr + (uit ? ' class="uit"' : '') + '><span class="app" style="--k:' + kleur + '">' + ICOON[ic] + (n ? '<span class="teller">' + (n > 99 ? '99+' : n) + '</span>' : '') + '</span><span class="lbl">' + esc(naam) + '</span></' + (attr.startsWith('href') ? 'a' : 'button') + '>';
+  return '<div class="thuis"><div class="boven"><span>' + hoofdletter(voluit(vandaag())) + '</span><span class="stand" role="status"></span></div>' +
+    '<div class="teller-blok"><span class="groot">' + s.groot + '</span><div><b>' + esc(s.titel) + '</b><span>' + esc(s.onder) + '</span></div></div>' +
+    (S.los ? '<p class="los-tekst" role="status">' + esc(losTekst()) + '</p>' : '') +
+    '<div class="apps">' + app('data-ga="vandaag"', 'vandaag', '#0098DB', 'Vandaag') + (mag('uren') ? app('data-ga="uren"', 'uren', '#7B34A6', 'Uren') : '') + (mag('notities') ? app('data-ga="notities"', 'notities', '#2E8B57', 'Notities', open) : '') +
+    S.d.tools.map(t => { const o = TOOL_INFO[t.id] || { icoon: 'start', kleur: '#5E6A71', kort: t.naam }; return app(toolLink(t), o.icoon, o.kleur, o.kort, 0, !t.url); }).join('') +
+    (beheerder() ? app('data-ga="beheer"', 'beheer', '#6B5FC7', 'Beheer', S.d.bugsOpen) : '') + app('data-ga="account"', 'account', '#5E6A71', 'Account') + app('data-doe="bug"', 'bug', '#C23B3B', 'Bug report') + app('data-doe="ververs"', 'ververs', '#0079B0', 'Verversen') + '</div>' +
+    '<p class="onder">Universe ' + VERSIE + '</p></div>';
+}
+
+/* ------------------------------------------------------------------ */
+/* Startpagina met tegels                                              */
+/* ------------------------------------------------------------------ */
+const TEGELS = { seizoen: { naam: 'Seizoen', w: 4, h: 5 }, notities: { naam: 'Notities', w: 4, h: 5, deel: 'notities' }, uren: { naam: 'Uren', w: 4, h: 5, deel: 'uren' }, tools: { naam: 'Tools', w: 12, h: 2 } };
+const tg = (type, w, h) => ({ id: nieuwId('t'), type: type, w: w, h: h });
+function indeling() {
+  let v = S.d.voorkeuren.indeling;
+  if (!v || !Array.isArray(v.lijst) || !v.lijst.length) v = S.d.voorkeuren.indeling = { huidig: 'voorbereiding', lijst: [
+    { id: 'ochtend', naam: 'Ochtendoverleg', tegels: [tg('notities', 7, 5), tg('seizoen', 5, 5), tg('tools', 12, 2)] },
+    { id: 'voorbereiding', naam: 'Voorbereiding', tegels: [tg('seizoen', 4, 5), tg('notities', 4, 5), tg('uren', 4, 5), tg('tools', 12, 2)] },
+    { id: 'mobiel', naam: 'Mobiel', tegels: [tg('seizoen', 12, 5), tg('notities', 12, 5), tg('uren', 12, 5)] }] };
+  return v;
+}
+const huidigeIndeling = () => { const v = indeling(), id = telefoon() ? 'mobiel' : v.huidig; return v.lijst.find(x => x.id === id && (id !== 'mobiel' || telefoon())) || v.lijst.find(x => x.id !== 'mobiel') || v.lijst[0]; };
+const bewaarIndeling = () => muteer({ soort: 'voorkeur', sleutel: 'indeling', waarde: kopie(indeling()) });
+
+function startHtml() {
+  const v = indeling(), h = huidigeIndeling(), tel = telefoon();
+  const kop = '<div class="kop"><div><h1>' + esc(tel ? hoofdletter(voluit(vandaag())) : h.naam) + '</h1>' + (tel ? '' : '<p>' + hoofdletter(voluit(vandaag())) + '</p>') + '</div><div class="acties">' +
+    (tel ? '' : '<div class="pillen" role="group" aria-label="Indeling">' + v.lijst.filter(x => x.id !== 'mobiel').map(x => '<button data-doe="kiesIndeling" data-id="' + esc(x.id) + '" aria-pressed="' + (x === h) + '">' + esc(x.naam) + '</button>').join('') + '</div>') +
+    '<button class="licht" data-doe="bewerk">' + i(S.bewerk ? 'vink' : 'potlood') + (S.bewerk ? 'Klaar' : 'Indeling aanpassen') + '</button></div></div>';
+  const balk = !S.bewerk ? '' : '<div class="kaart bewerkbalk">' + (tel ? '' : '<label class="veld"><span>Naam</span><input class="in" id="indNaam" value="' + esc(h.naam) + '" maxlength="30"></label>') + '<label class="veld"><span>Tegel toevoegen</span><select class="in" id="indErbij"><option value="">Kies een tegel</option>' +
+    Object.keys(TEGELS).filter(k => !TEGELS[k].deel || mag(TEGELS[k].deel)).map(k => '<option value="' + k + '">' + TEGELS[k].naam + '</option>').join('') + '</select></label><span class="groei meta">' + (tel ? 'Sleep aan het greepje om de volgorde te veranderen.' : 'Sleep aan het greepje om te verplaatsen<span class="hint-breed"> en aan de hoek om te vergroten. Pijltjestoetsen werken ook.</span><span class="hint-smal">. Vergroten kan in een breder venster.</span>') + '</span>' +
+    (tel ? '' : '<button class="licht klein" data-doe="indKopie">Kopie maken</button>') + (!tel && v.lijst.filter(x => x.id !== 'mobiel').length > 1 ? '<button class="gevaar klein" data-doe="indWeg">Verwijderen</button>' : '') + '</div>';
+  const zien = h.tegels.filter(t => TEGELS[t.type] && (!TEGELS[t.type].deel || mag(TEGELS[t.type].deel)));
+  return kop + balk + '<div class="raster' + (S.bewerk ? ' bewerk' : '') + '" id="raster">' + zien.map(tegelHtml).join('') + '</div>' + (zien.length ? '' : '<p class="leeg">Deze indeling is nog leeg. Kies Indeling aanpassen en voeg een tegel toe.</p>');
+}
+function tegelHtml(t) {
+  const def = TEGELS[t.type], open = t.type === 'uren' || t.type === 'notities';
+  return '<section class="kaart tegel" data-tegel="' + esc(t.id) + '"' + (t.w > 6 ? ' data-breed' : '') + ' style="--w:' + t.w + ';--h:' + t.h + '"><header>' + (S.bewerk ? '<button class="ikoon greep" aria-label="' + def.naam + ' verplaatsen">' + i('greep') + '</button>' : '') + '<h2>' + def.naam + '</h2>' +
+    (S.bewerk ? '<button class="ikoon" data-doe="tegelWeg" data-id="' + esc(t.id) + '" aria-label="' + def.naam + ' weghalen">' + i('kruis') + '</button>' : open ? '<button class="ikoon" data-ga="' + t.type + '" aria-label="' + def.naam + ' openen">' + i('rechts') + '</button>' : '') + '</header>' +
+    '<div class="romp">' + { seizoen: seizoenTegel, notities: () => notitieInvoer('t') + notitieLijst(), uren: urenTegel, tools: toolsTegel }[t.type]() + '</div>' + (S.bewerk && !telefoon() ? '<span class="maat">' + t.w + ' × ' + t.h + '</span><button class="schaal" aria-label="' + def.naam + ' vergroten of verkleinen">' + ICOON.hoek + '</button>' : '') + '</section>';
+}
+function seizoenTegel() {
+  const d = vandaag(), s = seizoenStand(d, S.d);
+  return '<div class="stand-kop"><span class="groot">' + s.groot + '</span><div><b>' + esc(s.titel) + '</b><span class="meta">' + esc(s.onder) + '</span></div></div><ul class="events">' + S.d.evenementen.map(e => {
+    const n = verschil(d, e.van), nu = s.nu.includes(e.id);
+    return '<li class="' + (nu ? 'nu' : e.tot < d ? 'voorbij' : '') + '"><b>' + esc(e.naam) + '</b><span class="meta">' + bereik(e.van, e.tot) + '</span><span class="chip ' + (nu ? 'blauw' : '') + '">' + (nu ? 'nu' : e.tot < d ? 'geweest' : n === 1 ? 'morgen' : n + ' dagen') + '</span></li>';
+  }).join('') + '</ul>';
+}
+function toolsTegel() {
+  return S.d.tools.length ? '<div class="snel">' + S.d.tools.map(t => { const o = TOOL_INFO[t.id] || { icoon: 'start' }; return '<a ' + toolLink(t) + '><span class="vak" style="--k:' + (document.documentElement.dataset.theme === 'dark' ? 'var(--blue)' : o.kleur) + '">' + ICOON[o.icoon] + '</span><span><b>' + esc(t.naam) + '</b><span class="meta">' + (t.url ? esc(t.omschrijving) : 'Nog geen link ingevuld') + '</span></span></a>'; }).join('') + '</div>' : '<p class="leeg">Er zijn geen tools voor je aangezet.</p>';
+}
+function urenTegel() {
+  const d = vandaag(), T = urenTotalen(maandag(d));
+  return dagHtml(d, true) + cijfersHtml(T, d);
+}
+
+/* --- tegels slepen, schalen en met de pijltjes verplaatsen --- */
+document.addEventListener('pointerdown', e => {
+  if (!S.bewerk) return;
+  const greep = e.target.closest('.greep'), hoek = e.target.closest('.schaal'); if (!greep && !hoek) return;
+  e.preventDefault();
+  const el = e.target.closest('.tegel'), raster = $('#raster'), h = huidigeIndeling(), t = h.tegels.find(x => x.id === el.dataset.tegel), knop = greep || hoek, tel = telefoon();
+  knop.setPointerCapture(e.pointerId);
+  let beweeg;
+  if (greep) {
+    el.classList.add('sleept');
+    beweeg = ev => {
+      const onder = document.elementFromPoint(ev.clientX, ev.clientY), doel = onder && onder.closest('.tegel'); if (!doel || doel === el) return;
+      const r = doel.getBoundingClientRect(), voor = tel ? ev.clientY < r.top + r.height / 2 : ev.clientX < r.left + r.width / 2;
+      h.tegels.splice(h.tegels.indexOf(t), 1); h.tegels.splice(h.tegels.findIndex(x => x.id === doel.dataset.tegel) + (voor ? 0 : 1), 0, t);
+      raster.insertBefore(el, voor ? doel : doel.nextSibling);
+    };
+  } else {
+    const gat = 14, kb = (raster.clientWidth - gat * 11) / 12 + gat, rh = 72 + gat, s = { x: e.clientX, y: e.clientY, w: t.w, h: t.h };
+    beweeg = ev => { schaalTegel(el, t, s.w + Math.round((ev.clientX - s.x) / kb), s.h + Math.round((ev.clientY - s.y) / rh)); };
+  }
+  const los = () => { el.classList.remove('sleept'); knop.removeEventListener('pointermove', beweeg); knop.removeEventListener('pointerup', los); knop.removeEventListener('pointercancel', los); bewaarIndeling(); };
+  knop.addEventListener('pointermove', beweeg); knop.addEventListener('pointerup', los); knop.addEventListener('pointercancel', los);
+});
+function schaalTegel(el, t, w, h) {
+  t.w = Math.max(3, Math.min(12, w)); t.h = Math.max(2, Math.min(12, h));
+  el.style.setProperty('--w', t.w); el.style.setProperty('--h', t.h); el.toggleAttribute('data-breed', t.w > 6); const m = $('.maat', el); if (m) m.textContent = t.w + ' × ' + t.h;
+}
+document.addEventListener('keydown', e => {
+  if (!S.bewerk || !/^Arrow/.test(e.key)) return;
+  const el = e.target.closest && e.target.closest('.tegel'); if (!el || !e.target.matches('.greep,.schaal')) return;
+  e.preventDefault();
+  const h = huidigeIndeling(), n = h.tegels.findIndex(x => x.id === el.dataset.tegel), t = h.tegels[n], r = e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 1;
+  if (e.target.matches('.schaal')) { const hor = /Left|Right/.test(e.key); schaalTegel(el, t, t.w + (hor ? r : 0), t.h + (hor ? 0 : r)); }
+  else { const m = n + r; if (m < 0 || m >= h.tegels.length) return; h.tegels.splice(n, 1); h.tegels.splice(m, 0, t); const raster = $('#raster'); raster.insertBefore(el, r < 0 ? el.previousElementSibling : el.nextElementSibling.nextSibling); $('.greep', el).focus(); }
+  bewaarIndeling();
+});
+
+/* ------------------------------------------------------------------ */
+/* Notities                                                            */
+/* ------------------------------------------------------------------ */
+const ONDERWERPEN = { locatie: 'Locatie', persoon: 'Persoon', werkwijze: 'Werkwijze' };
+// Een dagnotitie blijft staan tot en met de volgende dag, zodat hij in de start-up nog op je scherm staat. Daarna gaat hij naar het archief.
+const notInArchief = n => (n.soort === 'vast' ? !!n.klaar && dagVan(n.klaar) < vandaag() : n.datum < plus(vandaag(), -1));
+const dagVan = iso => isoVan(new Date(new Date(iso).getTime() - 5 * 3600000));
+const actieveNotities = () => (mag('notities') ? S.d.notities.filter(n => !notInArchief(n)) : []);
+const opNieuwste = (a, b) => ((a.aangemaakt || '') < (b.aangemaakt || '') ? 1 : -1);
+S.nieuw = { onderwerp: '', vast: false };
+
+function notitieInvoer(v) {
+  return '<form class="not-in" data-vorm="notitie"><label class="sr" for="' + v + 'Not">Nieuwe notitie</label><textarea class="in" id="' + v + 'Not" rows="2" data-groei placeholder="Nieuwe notitie">' + esc(Kluis.lees('notitieConcept') || '') + '</textarea><div class="rij"><div class="pillen" role="group" aria-label="Onderwerp">' +
+    Object.keys(ONDERWERPEN).map(k => '<button type="button" data-doe="onderwerp" data-id="' + k + '" aria-pressed="' + (S.nieuw.onderwerp === k) + '">' + ONDERWERPEN[k] + '</button>').join('') +
+    '<button type="button" data-doe="vastzetten" aria-pressed="' + S.nieuw.vast + '">Vastzetten</button></div><button class="knop klein">Opslaan</button></div></form>';
+}
+function notitieRegel(n, archief) {
+  return '<div class="regel' + (n.klaar ? ' klaar' : '') + '"><button class="rond" data-doe="notKlaar" data-id="' + esc(n.id) + '" aria-pressed="' + !!n.klaar + '" aria-label="' + (n.klaar ? 'Weer openzetten' : 'Afvinken') + '">' + ICOON.vink + '</button><div class="tekst">' + esc(n.tekst) + (n.onderwerp ? '<span class="chip">' + ONDERWERPEN[n.onderwerp] + '</span>' : '') + '</div>' +
+    '<button class="ikoon" data-doe="notWijzig" data-id="' + esc(n.id) + '" aria-label="Notitie wijzigen">' + i('potlood') + '</button></div>';
+}
+function notitieLijst() {
+  const l = actieveNotities().sort(opNieuwste), open = (a, b) => !!a.klaar - !!b.klaar, d = vandaag();
+  const blok = (naam, r) => (r.length ? '<h3 class="sectie">' + naam + '</h3>' + r.sort(open).map(n => notitieRegel(n)).join('') : '');
+  return blok('Vastgezet', l.filter(n => n.soort === 'vast')) + blok('Vandaag', l.filter(n => n.soort !== 'vast' && n.datum >= d)) + blok('Gisteren', l.filter(n => n.soort !== 'vast' && n.datum < d)) || '<p class="leeg">Geen openstaande notities.</p>';
+}
+function notitiesHtml() {
+  const kop = '<div class="kop"><div><h1>Notities</h1><p>Dagnotities gaan na een dag naar het archief. Vastgezette notities blijven staan tot je ze afvinkt.</p></div><div class="pillen" role="group"><button data-doe="archief" data-id="" aria-pressed="' + !S.archief + '">Nu</button><button data-doe="archief" data-id="1" aria-pressed="' + S.archief + '">Archief</button></div></div>';
+  if (!S.archief) return '<div class="smal">' + kop + '<div class="kaart vorm">' + notitieInvoer('n') + '<div>' + notitieLijst() + '</div></div></div>';
+  return '<div class="smal">' + kop + '<div class="kaart vorm"><label class="sr" for="zoekNot">Zoeken in het archief</label><input class="in" id="zoekNot" type="search" placeholder="Zoeken in het archief"><div id="archiefLijst">' + archiefLijst('') + '</div></div></div>';
+}
+function archiefLijst(z) {
+  const l = S.d.notities.filter(n => notInArchief(n) && (!z || n.tekst.toLowerCase().includes(z))).sort((a, b) => (a.datum < b.datum ? 1 : a.datum > b.datum ? -1 : opNieuwste(a, b)));
+  let dag = '';
+  return l.map(n => (n.datum !== dag ? '<h3 class="sectie">' + hoofdletter(voluit((dag = n.datum))) + '</h3>' : '') + notitieRegel(n, true)).join('') || '<p class="leeg">' + (z ? 'Niets gevonden.' : 'Het archief is nog leeg.') + '</p>';
+}
+const notItem = (n, o) => Object.assign({ soort: 'notitie', id: n.id, datum: n.datum, type: n.soort, onderwerp: n.onderwerp || '', tekst: n.tekst, klaar: n.klaar || '', aangemaakt: n.aangemaakt }, o);
+function bewaarNieuweNotitie(veld) {
+  const t = veld.value.trim(); if (!t) return veld.focus();
+  muteer({ soort: 'notitie', id: nieuwId('n'), datum: vandaag(), type: S.nieuw.vast ? 'vast' : 'dag', onderwerp: S.nieuw.onderwerp, tekst: t, klaar: '', aangemaakt: new Date(NU()).toISOString() });
+  Kluis.weg('notitieConcept'); S.nieuw = { onderwerp: '', vast: false };
+  const id = veld.id; veld.value = ''; teken(true); const n = $('#' + id); if (n && !telefoon()) n.focus();
+}
+
+/* ------------------------------------------------------------------ */
+/* Uren                                                                */
+/* ------------------------------------------------------------------ */
+const urenInst = () => Object.assign({}, UREN_STANDAARD, S.d.voorkeuren.uren || {});
+const urenOp = d => S.d.uren.filter(r => r.datum === d);
+const dagDuur = d => urenOp(d).find(r => r.soort === 'duur');
+const dagBlokken = d => urenOp(d).filter(r => r.soort === 'blok').sort((a, b) => (a.van < b.van ? -1 : 1));
+const eventVan = r => r.event || eventVoor(r.datum, S.d);
+const dagEvent = d => { const r = urenOp(d).find(x => x.event); return r ? r.event : eventVoor(d, S.d); };
+const eventNaam = id => (S.d.evenementen.find(e => e.id === id) || {}).naam || '';
+const kmVan = (r, inst) => getal(r.km) + (r.kantoor ? 2 * inst.kmKantoor : 0);
+const kmTekst = n => n.toLocaleString('nl-NL') + ' km';
+
+function urenTotalen(ma) {
+  const D = S.d, inst = urenInst(), d = vandaag(), zo = plus(ma, 6), sz = seizoenVan(ma > d ? ma : d);
+  const inWeek = D.uren.filter(r => r.datum >= ma && r.datum <= zo), inSz = D.uren.filter(r => r.datum >= sz.van && r.datum <= sz.tot), ev = {};
+  inSz.forEach(r => { const e = eventVan(r); ev[e] = (ev[e] || 0) + getal(r.minuten); });
+  return { inst: inst, week: som(inWeek), seizoen: som(inSz), sz: sz, events: ev, dagen: new Set(inSz.filter(r => getal(r.minuten)).map(r => r.datum)).size, over: overuren(D.uren, D.opnames, inst, d),
+    kmWeek: som(inWeek, r => kmVan(r, inst)), kmSeizoen: som(inSz, r => kmVan(r, inst)), kantoorWeek: inWeek.filter(r => r.kantoor).length };
+}
+// Drie kerncijfers voor de tegel: deze week, het event waar je nu bij hoort (of alle events samen) en het seizoen.
+function cijfersHtml(T, d) {
+  const e = eventVoor(d, S.d), ev = e ? T.events[e] || 0 : Object.keys(T.events).filter(Boolean).reduce((s, k) => s + T.events[k], 0);
+  return '<div class="cijfers"><div><b>' + duur(T.week) + '</b><span>Deze week</span></div><div><b>' + duur(ev) + '</b><span>' + esc(e ? eventNaam(e) : 'Alle events') + '</span></div><div><b>' + duur(T.seizoen) + '</b><span>' + T.sz.naam + '</span></div></div>';
+}
+
+function urenHtml() {
+  if (!S.week) { S.week = maandag(vandaag()); S.dag = vandaag(); }
+  const ma = S.week, zo = plus(ma, 6), d = vandaag(), tel = telefoon(), T = urenTotalen(ma), dagen = [0, 1, 2, 3, 4, 5, 6].map(n => plus(ma, n));
+  return '<div class="kop"><div><h1>Week ' + weekNr(ma) + '</h1><p>' + bereik(ma, zo) + ' · <b id="weekTot">' + duur(T.week) + '</b></p></div><div class="acties"><button class="licht" data-doe="week" data-id="-7" aria-label="Vorige week">' + i('links') + '</button>' +
+    '<button class="licht" data-doe="week" data-id="0"' + (ma === maandag(d) ? ' disabled' : '') + '>Deze week</button><button class="licht" data-doe="week" data-id="7" aria-label="Volgende week">' + i('rechts') + '</button></div></div>' +
+    '<div class="uren"><div><div class="kaart strook" id="strook">' + strookHtml(dagen) + '</div><div id="dagen">' + (tel ? [S.dag] : dagen).map(x => '<div class="kaart">' + dagHtml(x) + '</div>').join('') + '</div></div><aside id="standen">' + standenHtml(T) + '</aside></div>';
+}
+function strookHtml(dagen) {
+  return dagen.map(x => { const m = som(urenOp(x)); return '<button data-doe="dag" data-id="' + x + '" class="' + (m ? 'heeft ' : '') + (x === vandaag() ? 'vandaag ' : '') + (telefoon() && x === S.dag ? 'gekozen' : '') + '" aria-label="' + voluit(x) + ', ' + duur(m) + '"' + (telefoon() && x === S.dag ? ' aria-current="date"' : '') + '>' + dagNaam(x).slice(0, 2) + '<b>' + Number(x.slice(8)) + '</b><em>' + (m ? Math.floor(m / 60) + ':' + p2(m % 60) : '–') + '</em></button>'; }).join('');
+}
+
+/**
+ * Eén dag. In een reisperiode vul je blokken in (begin, eind, pauze), daarbuiten de duur met een toelichting.
+ * Staat er al iets in de andere vorm, dan blijft dat zichtbaar en aan te passen.
+ */
+function dagHtml(d, klein) {
+  const p = periodeVan(d, S.d), r = dagDuur(d), b = dagBlokken(d), c = S.concept[d] || [], ev = dagEvent(d), tot = som(urenOp(d));
+  const blokken = p || b.length || c.length, los = !p || r;
+  return '<section class="dag" id="dag-' + d + '" data-dag="' + d + '"' + (klein ? ' style="padding:0 0 14px"' : '') + '><header><h2>' + hoofdletter(dagNaam(d)) + ' <span class="meta">' + kort(d) + '</span></h2>' + (d === vandaag() ? '<span class="chip blauw">vandaag</span>' : '') + (p ? eventKeuze(d, p, ev) : '') + '<b class="tot">' + duur(tot) + '</b></header>' +
+    (blokken ? '<div class="blokken">' + b.map(x => blokHtml(x, b)).join('') + c.map(x => blokHtml(x, b, true)).join('') + '</div><div class="blokvoet"><button class="licht klein" data-doe="blokErbij" data-id="' + d + '">' + i('plus') + 'Blok toevoegen</button></div>' : '') +
+    (los ? '<div' + (blokken ? ' style="margin-top:14px"' : '') + '>' + duurHtml(d, r || {}, klein) + '</div>' : '') + '</section>';
+}
+function eventKeuze(d, p, ev) {
+  const l = eventsIn(p, S.d); if (l.length < 2) return '';
+  return '<label><span class="sr">Telt mee bij event</span><select class="evkeuze" title="Telt mee bij dit event" id="ev-' + d + '" data-veld="event">' + l.map(e => '<option value="' + esc(e.id) + '"' + (e.id === ev ? ' selected' : '') + '>' + esc(e.naam) + '</option>').join('') + '</select></label>';
+}
+// Op de telefoon het tijdwiel van het toestel, op de laptop een gewoon veld: dat staat altijd op 24 uur.
+const tijdVeld = () => (telefoon() ? 'type="time"' : 'type="text" inputmode="numeric" maxlength="6" placeholder="00:00" autocomplete="off"');
+function overlap(x, l) { const a = blokMin(x.van, x.tot, x.pauze); if (a.fout) return false; const o = y => { const b = blokMin(y.van, y.tot, y.pauze), v = verschil(x.datum, y.datum) * 1440; return a.begin < b.eind + v && b.begin + v < a.eind; }; return l.concat(dagBlokken(plus(x.datum, 1)), dagBlokken(plus(x.datum, -1))).some(y => y.id !== x.id && o(y)); }
+function blokHtml(x, l, nieuw) {
+  const m = blokMin(x.van, x.tot, x.pauze), over = !m.fout && m.eind > 1440, k = esc(x.id), tijd = tijdVeld();
+  return '<div class="blok" data-blok="' + k + '"' + (nieuw ? ' data-nieuw="1"' : '') + '><label class="sr" for="v-' + k + '">Begintijd</label><input class="in tijd" ' + tijd + ' id="v-' + k + '" data-veld="van" value="' + esc(x.van) + '"><span class="meta">tot</span><label class="sr" for="t-' + k + '">Eindtijd</label><input class="in tijd" ' + tijd + ' id="t-' + k + '" data-veld="tot" value="' + esc(x.tot) + '">' +
+    '<label class="pau">pauze <input class="in" id="p-' + k + '" data-veld="pauze" inputmode="numeric" maxlength="4" value="' + (getal(x.pauze) || '') + '" placeholder="0"> min</label><span class="duur">' + (m.fout ? '' : duur(m.min)) + '</span><button class="ikoon" data-doe="blokWeg" data-id="' + k + '" aria-label="Blok verwijderen">' + i('weg') + '</button>' +
+    '<span class="uitleg meta' + (nieuw ? '' : ' ') + '">' + (nieuw ? 'Vul begin en eind in, dan wordt het blok opgeslagen.' : overlap(x, l) ? '<span class="rood">Dit blok overlapt met een ander blok.</span>' : over ? 'Loopt door tot de volgende dag.' : '') + '</span></div>';
+}
+function duurHtml(d, r, klein) {
+  const inst = urenInst();
+  return '<div class="dag-rij"><label class="veld"><span>Gewerkt</span><input class="in" id="du-' + d + '" data-veld="duur" value="' + (getal(r.minuten) ? duur(r.minuten) : '') + '" placeholder="7,5 of 7u30" autocomplete="off"></label>' +
+    '<label class="veld"><span>Toelichting</span><textarea class="in" id="to-' + d + '" data-veld="toelichting" data-groei rows="1" maxlength="4000">' + esc(r.toelichting || '') + '</textarea></label></div>' +
+    '<div class="dag-extra"><label class="vink"><input type="checkbox" id="ka-' + d + '" data-veld="kantoor"' + (r.kantoor ? ' checked' : '') + '> Kantoordag <span class="meta">' + kmTekst(2 * inst.kmKantoor) + '</span></label>' + (klein ? '' : '<label class="vink"><input type="checkbox" id="sc-' + d + '" data-veld="schatting"' + (r.schatting ? ' checked' : '') + '> Geschat</label>') +
+    (klein ? '' : '<span class="km"><label class="sr" for="km-' + d + '">Losse kilometers</label><input class="in" id="km-' + d + '" data-veld="km" inputmode="numeric" maxlength="5" placeholder="km" value="' + (getal(r.km) || '') + '"><label class="sr" for="kt-' + d + '">Waarheen</label><input class="in" id="kt-' + d + '" data-veld="kmToelichting" maxlength="300" placeholder="Losse rit: waarheen en waarvoor" value="' + esc(r.kmToelichting || '') + '"></span>') + '</div>';
+}
+
+function standenHtml(T) {
+  const o = T.over, rij = (n, w, k) => '<div class="som ' + (k || '') + '"><span>' + n + '</span><b>' + w + '</b></div>', nu = eventVoor(vandaag(), S.d);
+  const evs = S.d.evenementen.filter(e => T.events[e.id] || e.id === nu);
+  return '<div class="kaart zijkaart"><h2>Totalen</h2>' + rij('Week ' + weekNr(S.week), duur(T.week), 'hoofd') + rij(T.sz.naam, duur(T.seizoen), 'hoofd') + rij('Gewerkte dagen', T.dagen) +
+    '<h3 class="sectie" style="margin-top:10px">Per event</h3>' + (evs.length ? evs.map(e => rij(esc(e.naam), duur(T.events[e.id] || 0))).join('') : '') + rij('Buiten de events', duur(T.events[''] || 0)) + '</div>' +
+    '<div class="kaart zijkaart"><h2>Overuren</h2>' + rij('Saldo', metTeken(o.saldo), 'hoofd') + rij('Opgebouwd over ' + o.weken + (o.weken === 1 ? ' week' : ' weken'), metTeken(o.opgebouwd)) + rij('Deze week', o.boven ? metTeken(o.boven) : o.deze ? duur(T.inst.normMin - o.deze) + ' tot de norm' : 'nog niets') + (T.inst.beginMin ? rij('Beginsaldo', metTeken(T.inst.beginMin)) : '') + rij('Opgenomen', duur(o.opgenomen)) +
+    S.d.opnames.slice().sort((a, b) => (a.datum < b.datum ? 1 : -1)).map(x => '<div class="som sub"><span>' + kort(x.datum) + (x.toelichting ? ', ' + esc(x.toelichting) : '') + '</span><b>' + duur(x.minuten) + ' <button class="link" data-doe="opnameWeg" data-id="' + esc(x.id) + '" aria-label="Opname verwijderen">weg</button></b></div>').join('') +
+    '<details' + (S.opOpen ? ' open' : '') + ' data-open="opOpen"><summary>Opname boeken</summary><form class="opname" data-vorm="opname"><label class="sr" for="opD">Datum</label><input class="in" type="date" id="opD" value="' + vandaag() + '"><label class="sr" for="opU">Uren</label><input class="in" id="opU" placeholder="4u"><label class="sr" for="opT">Waarvoor</label><input class="in breed" id="opT" maxlength="300" placeholder="Waarvoor opgenomen"><button class="licht breed">Boeken</button></form></details></div>' +
+    '<div class="kaart zijkaart"><h2>Kilometers</h2>' + rij('Week ' + weekNr(S.week), kmTekst(T.kmWeek), 'hoofd') + rij('Kantoordagen deze week', T.kantoorWeek) + rij(T.sz.naam, kmTekst(T.kmSeizoen)) + '</div>' +
+    '<div class="kaart zijkaart"><h2>Verantwoording</h2><button class="knop vol" data-doe="wim">Mail voor Wim opmaken</button></div>' +
+    '<div class="kaart zijkaart"><details' + (S.instOpen ? ' open' : '') + ' data-open="instOpen"><summary>Afspraken en overnemen</summary><div class="inst">' +
+    '<label class="veld"><span>Norm per week</span><input class="in" id="uN" data-inst="normMin" value="' + duur(T.inst.normMin) + '"></label><label class="veld"><span>Kantoor enkele reis</span><input class="in" id="uK" data-inst="kmKantoor" inputmode="numeric" value="' + T.inst.kmKantoor + '"></label>' +
+    '<label class="veld"><span>Overuren tellen vanaf</span><input class="in" type="date" id="uV" data-inst="overVanaf" value="' + esc(T.inst.overVanaf) + '"></label><label class="veld"><span>Beginsaldo overuren</span><input class="in" id="uB" data-inst="beginMin" value="' + (T.inst.beginMin ? metTeken(T.inst.beginMin) : '') + '" placeholder="0"></label></div>' +
+    (S.ik.rol === 'hoofd' ? '<p class="meta" style="margin:14px 0 8px">Neem de dagen uit je oude Urenlogboek over. Dagen die hier al staan, blijven zoals ze zijn.</p><button class="licht vol" data-doe="overnemen">Urenlogboek overnemen</button>' : '') + '</details></div>';
+}
+
+/* --- invoer verwerken --- */
+function duurItem(d, o) {
+  const r = dagDuur(d) || {};
+  const it = Object.assign({ soort: 'uren', type: 'duur', id: r.id || 'd:' + S.ik.id + ':' + d, datum: d, minuten: getal(r.minuten), toelichting: r.toelichting || '', kantoor: !!r.kantoor, km: getal(r.km), kmToelichting: r.kmToelichting || '', schatting: !!r.schatting, event: r.event || '' }, o);
+  if (!it.minuten && !it.toelichting.trim() && !it.kantoor && !it.km && !it.kmToelichting.trim()) { if (r.id) muteer({ soort: 'uren', id: r.id, weg: true }); return; }
+  if (r.id && !Object.keys(o).some(k => String(o[k] || '') !== String((k === 'kantoor' || k === 'schatting' ? !!r[k] : r[k]) || ''))) return;   // niets veranderd
+  muteer(it);
+}
+const blokItem = (x, o) => Object.assign({ soort: 'uren', type: 'blok', id: x.id, datum: x.datum, van: x.van, tot: x.tot, pauze: getal(x.pauze), event: x.event || eventVoor(x.datum, S.d) }, o);
+let typTimer = null, typActie = null;
+function straks(f) { clearTimeout(typTimer); typActie = f; typTimer = setTimeout(typKlaar, 600); }
+function typKlaar() { clearTimeout(typTimer); const f = typActie; typActie = null; if (f) f(); }
+
+function urenVeld(el, klaar) {
+  const dag = el.closest('[data-dag]').dataset.dag, veld = el.dataset.veld;
+  if (veld === 'event') { dagBlokken(dag).concat(dagDuur(dag) || []).forEach(r => muteer(r.soort === 'blok' ? blokItem(r, { event: el.value }) : duurItemEvent(r, el.value))); (S.concept[dag] || []).forEach(x => { x.event = el.value; }); return ververUren(); }
+  if (veld === 'van' || veld === 'tot' || veld === 'pauze') return blokVeld(el, dag, klaar);
+  if (veld === 'duur') {
+    const m = leesDuur(el.value); el.classList.toggle('mis', isNaN(m));
+    if (isNaN(m)) { if (klaar) toast('Dit lees ik niet als tijd. Probeer 7,5 of 7u30.'); return; }
+    if (!klaar) return;
+    duurItem(dag, { minuten: m }); el.value = m ? duur(m) : '';
+  } else if (veld === 'kantoor' || veld === 'schatting') duurItem(dag, { [veld]: el.checked });
+  else if (veld === 'km') { const n = Math.round(Number(el.value.replace(',', '.'))); if (isNaN(n) || n < 0) { el.classList.add('mis'); return; } el.classList.remove('mis'); duurItem(dag, { km: n }); }
+  else duurItem(dag, { [veld]: el.value });
+  ververUren(dag);
+}
+const duurItemEvent = (r, ev) => ({ soort: 'uren', type: 'duur', id: r.id, datum: r.datum, minuten: getal(r.minuten), toelichting: r.toelichting || '', kantoor: !!r.kantoor, km: getal(r.km), kmToelichting: r.kmToelichting || '', schatting: !!r.schatting, event: ev });
+function blokVeld(el, dag, klaar) {
+  const rij = el.closest('.blok'), id = rij.dataset.blok, nieuw = !!rij.dataset.nieuw, w = v => $('[data-veld="' + v + '"]', rij).value;
+  const x = nieuw ? S.concept[dag].find(y => y.id === id) : S.d.uren.find(y => y.id === id); if (!x) return;
+  const v = { van: leesKlok(w('van')), tot: leesKlok(w('tot')), pauze: w('pauze') }, m = blokMin(v.van, v.tot, v.pauze), uitleg = $('.uitleg', rij);
+  if (el.dataset.veld !== 'pauze') { const mis = !!el.value.trim() && !v[el.dataset.veld]; if (klaar) { el.classList.toggle('mis', mis); if (mis) { uitleg.innerHTML = '<span class="rood">Deze tijd lees ik niet. Probeer 9:00 of 18:30.</span>'; return; } if (v[el.dataset.veld]) el.value = v[el.dataset.veld]; } }
+  $('.duur', rij).textContent = m.fout ? '' : duur(m.min);
+  if (nieuw) Object.assign(x, v);
+  if (m.fout) { if (v.van && v.tot) uitleg.innerHTML = '<span class="rood">' + m.fout + '</span>'; else if (!nieuw) uitleg.innerHTML = '<span class="rood">' + m.fout + ' Tot die tijd blijft het oude blok bewaard.</span>'; return; }
+  if (!klaar) return;
+  if (!nieuw && x.van === v.van && x.tot === v.tot && getal(x.pauze) === m.pauze) return;
+  if (nieuw) { S.concept[dag] = S.concept[dag].filter(y => y.id !== id); if (!S.concept[dag].length) delete S.concept[dag]; }
+  muteer(blokItem(x, { van: v.van, tot: v.tot, pauze: m.pauze, event: x.event || dagEvent(dag) }));
+  if (nieuw) { delete rij.dataset.nieuw; uitleg.textContent = m.eind > 1440 ? 'Loopt door tot de volgende dag.' : ''; }
+  ververUren(dag);
+}
+// Werkt alleen de cijfers bij en laat de velden waar je in typt met rust.
+function ververUren(dag) {
+  if (S.weergave === 'uren') {
+    const T = urenTotalen(S.week), st = $('#standen'), foc = st && st.contains(document.activeElement);
+    if (st && !foc) st.innerHTML = standenHtml(T);
+    if ($('#weekTot')) $('#weekTot').textContent = duur(T.week);
+    if ($('#strook')) $('#strook').innerHTML = strookHtml([0, 1, 2, 3, 4, 5, 6].map(n => plus(S.week, n)));
+  } else $$('.cijfers').forEach(c => { c.outerHTML = cijfersHtml(urenTotalen(maandag(vandaag())), vandaag()); });
+  if (dag) { const s = $('#dag-' + dag); if (s) $('.tot', s).textContent = duur(som(urenOp(dag))); }
+}
+function hertekenDag(d) { const s = $('#dag-' + d); if (!s) return; const klein = !!s.closest('.tegel'), t = document.createElement('template'); t.innerHTML = dagHtml(d, klein); s.replaceWith(t.content.firstChild); $$('#dag-' + d + ' textarea[data-groei]').forEach(groei); }
+
+function instVeld(el) {
+  const k = el.dataset.inst, inst = urenInst(); let v = el.value.trim();
+  if (k === 'normMin' || k === 'beginMin') { const neg = /^[-−]/.test(v), m = /^\d+$/.test(v.replace(/^[-−+]\s*/, '')) ? Number(v.replace(/^[-−+]\s*/, '')) * 60 : urenRuim(v.replace(/^[-−+]\s*/, '')); if (isNaN(m) || (k === 'normMin' && neg)) { el.classList.add('mis'); return toast('Vul dit in uren in, bijvoorbeeld 14 of 7u30.'); } v = neg ? -m : m; }
+  if (k === 'kmKantoor') { v = Math.round(Number(v.replace(',', '.'))); if (isNaN(v) || v < 0 || v > 2000) { el.classList.add('mis'); return; } }
+  if (String(inst[k]) === String(v)) return;
+  inst[k] = v; muteer({ soort: 'voorkeur', sleutel: 'uren', waarde: inst }); el.classList.remove('mis'); el.blur(); setTimeout(() => teken(true), 0);
+}
+// Saldi mogen ook boven de 24 uur uitkomen.
+function urenRuim(s) { const m = /^(\d+)\s*(?:u|uur|:)\s*(\d{1,2})?/.exec(s.replace(',', '.').toLowerCase()); return m ? +m[1] * 60 + +(m[2] || 0) : /^\d+[.,]\d+$/.test(s) ? Math.round(Number(s.replace(',', '.')) * 60) : s === '' ? 0 : NaN; }
+
+/* --- mail voor Wim --- */
+function wimMail() {
+  const ma = S.week, zo = plus(ma, 6), T = urenTotalen(ma), dagen = [0, 1, 2, 3, 4, 5, 6].map(n => plus(ma, n)).map(d => {
+    const r = dagDuur(d), b = dagBlokken(d), m = som(urenOp(d)); if (!r && !b.length) return null;
+    return { kop: hoofdletter(voluit(d)) + ': ' + duurVoluit(m) + (r && r.schatting ? ' (geschat)' : ''), regels: b.map(x => x.van + ' tot ' + x.tot + (getal(x.pauze) ? ', ' + x.pauze + ' min pauze' : '')).concat(r && r.toelichting ? r.toelichting.split('\n').map(x => x.replace(/^\s*[-•]\s*/, '').trim()).filter(Boolean) : []) };
+  }).filter(Boolean);
+  const km = []; if (T.kantoorWeek) km.push('Kantoor: ' + T.kantoorWeek + ' × ' + kmTekst(2 * T.inst.kmKantoor));
+  S.d.uren.filter(r => r.datum >= ma && r.datum <= zo && getal(r.km)).sort((a, b) => (a.datum < b.datum ? -1 : 1)).forEach(r => km.push(hoofdletter(voluit(r.datum)) + ': ' + kmTekst(getal(r.km)) + (r.kmToelichting ? ', ' + r.kmToelichting : '')));
+  const tot = ['Totaal week ' + weekNr(ma) + ': ' + duurVoluit(T.week), 'Stand ' + T.sz.naam.toLowerCase() + ': ' + duurVoluit(T.seizoen)], kt = 'Totaal: ' + kmTekst(T.kmWeek) + ' deze week, ' + kmTekst(T.kmSeizoen) + ' dit seizoen';
+  const naam = S.ik.naam.split(' ')[0], aanhef = 'Hoi Wim,', intro = 'Hierbij mijn uren van week ' + weekNr(ma) + ' (' + bereik(ma, zo) + ').';
+  return { onderwerp: 'Urenverantwoording week ' + weekNr(ma), leeg: !dagen.length,
+    tekst: [aanhef, '', intro, ''].concat(dagen.map(x => x.kop + '\n' + x.regels.map(y => '- ' + y).join('\n') + (x.regels.length ? '\n' : '')), tot, km.length ? ['', 'Kilometers'].concat(km.map(x => '- ' + x), kt) : [], ['', 'Groet,', naam]).join('\n'),
+    html: '<p>' + aanhef + '</p><p>' + intro + '</p>' + dagen.map(x => '<p style="margin:12px 0 0"><b>' + esc(x.kop) + '</b></p>' + (x.regels.length ? '<ul style="margin:2px 0 0;padding-left:20px">' + x.regels.map(y => '<li>' + esc(y) + '</li>').join('') + '</ul>' : '')).join('') + '<p style="margin:16px 0 0"><b>' + tot.map(esc).join('<br>') + '</b></p>' + (km.length ? '<p style="margin:16px 0 0"><b>Kilometers</b></p><ul style="margin:2px 0 0;padding-left:20px">' + km.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul><p style="margin:2px 0 0">' + esc(kt) + '</p>' : '') + '<p style="margin:16px 0 0">Groet,<br>' + esc(naam) + '</p>' };
+}
+async function kopieer(tekst, html) {
+  try {
+    if (html && window.ClipboardItem) await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([tekst], { type: 'text/plain' }) })]);
+    else await navigator.clipboard.writeText(tekst);
+    return true;
+  } catch (e) { try { await navigator.clipboard.writeText(tekst); return true; } catch (x) { return false; } }
+}
+
+/* ------------------------------------------------------------------ */
+/* Beheer: accounts, tools, bug reports                                */
+/* ------------------------------------------------------------------ */
+const ROLLEN = { hoofd: 'Hoofdbeheerder', beheerder: 'Beheerder', gebruiker: 'Gebruiker' };
+const ONDERDELEN = { uren: 'Uren', notities: 'Notities', takenbord: 'Takenbord', dwb: 'Briefingsysteem', dws: 'Stocksysteem', mails: 'Mails' };
+function beheerHtml() {
+  if (!beheerder()) return '<p class="leeg">Dit onderdeel is alleen voor beheerders.</p>';
+  const t = S.beheer, tab = (id, n) => '<button data-doe="beheerTab" data-id="' + id + '" aria-pressed="' + (t === id) + '">' + n + '</button>';
+  return '<div class="kop"><div><h1>Beheer</h1></div><div class="acties"><div class="pillen" role="group">' + tab('accounts', 'Accounts') + tab('tools', 'Tools') + tab('bugs', 'Bug reports' + (S.d.bugsOpen ? ' (' + S.d.bugsOpen + ')' : '')) + '</div>' + (t === 'accounts' ? '<button class="knop" data-doe="accNieuw">' + i('plus') + 'Account maken</button>' : '') + '</div></div>' +
+    '<div class="lijst" id="beheerLijst">' + (t === 'accounts' ? accountsHtml() : t === 'tools' ? toolsHtml() : bugsHtml()) + '</div>';
+}
+function laadLijst(fn, k) { roep(fn).then(l => { S[k] = l; if (S.weergave === 'beheer') hertekenRustig(); }).catch(e => { const x = $('#beheerLijst'); if (x && !S[k]) x.innerHTML = '<p class="melding let">' + esc(e.code === 'net' ? 'Voor beheer heb je verbinding nodig.' : e.message) + '</p>'; }); }
+function accountsHtml() {
+  if (!S.accounts) { laadLijst('accounts', 'accounts'); return '<p class="leeg">Accounts laden…</p>'; }
+  return S.accounts.map(a => { const vast = a.rol === 'hoofd' && a.id !== S.ik.id; return '<div class="kaart acc"><span class="ik" style="display:grid;place-items:center" aria-hidden="true">' + esc(a.naam.charAt(0).toUpperCase()) + '</span><div class="wie"><b>' + esc(a.naam) + '</b><div class="meta">' + esc(a.gebruikersnaam) + (a.laatst ? ' · laatst gezien ' + geleden(a.laatst) : ' · nog niet ingelogd') + (a.apparaten.length ? ' · ' + a.apparaten.length + (a.apparaten.length === 1 ? ' apparaat' : ' apparaten') : '') + '</div></div>' +
+    (a.geblokkeerdTot ? '<span class="chip rood">op slot tot ' + kloktijd(a.geblokkeerdTot) + '</span>' : '') + (a.actief ? '' : '<span class="chip oranje">uitgezet</span>') + (a.rol === 'gebruiker' && a.verborgen.length ? '<span class="chip">' + a.verborgen.length + ' verborgen</span>' : '') + '<span class="chip ' + (a.rol === 'gebruiker' ? '' : 'blauw') + '">' + ROLLEN[a.rol] + '</span>' +
+    (vast ? '' : '<button class="licht klein" data-doe="accWijzig" data-id="' + esc(a.id) + '">Wijzigen</button>') + '</div>'; }).join('');
+}
+function toolsHtml() {
+  return '<p class="meta">Vul per tool de link in, voor Apps Script is dat de link die eindigt op /exec. Tools openen in deze versie in een eigen tabblad.</p>' + S.d.tools.map(t => { const o = TOOL_INFO[t.id] || { icoon: 'start' }; return '<div class="kaart tool"><span class="vak">' + ICOON[o.icoon] + '</span><div><b>' + esc(t.naam) + '</b><div class="meta">' + esc(t.omschrijving || '') + '</div></div><label class="veld"><span class="sr">Link van ' + esc(t.naam) + '</span><input class="in" id="tl-' + esc(t.id) + '" data-tool="' + esc(t.id) + '" type="url" inputmode="url" autocapitalize="none" spellcheck="false" placeholder="https://script.google.com/macros/s/…/exec" value="' + esc(t.url || '') + '"></label></div>'; }).join('');
+}
+const BUGSOORT = { fout: 'Fout', layout: 'Layout', snelheid: 'Snelheid', suggestie: 'Suggestie' };
+function bugsHtml() {
+  if (!S.bugs) { laadLijst('bugs', 'bugs'); return '<p class="leeg">Meldingen laden…</p>'; }
+  const open = S.bugs.filter(b => b.status === 'open'), dicht = S.bugs.filter(b => b.status !== 'open');
+  const h = b => '<div class="kaart bug"><div class="acties"><span class="chip ' + (b.soort === 'fout' ? 'rood' : 'blauw') + '">' + (BUGSOORT[b.soort] || 'Melding') + '</span><span class="meta groei">' + esc(b.door) + ' · ' + esc(WEERGAVEN[b.tool] || b.tool || '') + ' · ' + geleden(b.tijd) + ' · versie ' + esc(b.versie || '') + '</span><button class="licht klein" data-doe="bugKopie" data-id="' + esc(b.id) + '">' + i('kopie') + 'Kopieer</button><button class="licht klein" data-doe="bugStatus" data-id="' + esc(b.id) + '">' + (b.status === 'open' ? 'Opgelost' : 'Weer openen') + '</button></div><p class="tekst">' + esc(b.tekst || '(alleen een screenshot)') + '</p>' +
+    (b.bestanden ? '<p class="meta">' + b.bestanden.split('\n').map((u, n) => '<a href="' + esc(/^https:\/\//.test(u) ? u : '#') + '" target="_blank" rel="noopener">Screenshot ' + (n + 1) + '</a>').join(' · ') + '</p>' : '') + '</div>';
+  return (open.length ? (open.length > 1 ? '<div><button class="licht klein" data-doe="bugKopie">' + i('kopie') + 'Kopieer alle open meldingen</button></div>' : '') + open.map(h).join('') : '<p class="leeg">Geen open meldingen.</p>') + (dicht.length ? '<details><summary>Opgelost (' + dicht.length + ')</summary><div class="lijst">' + dicht.map(h).join('') + '</div></details>' : '');
+}
+const bugTekst = b => ['Bug report Universe ' + (b.versie || ''), 'Soort: ' + (BUGSOORT[b.soort] || '-'), 'Door: ' + b.door, 'Onderdeel: ' + (WEERGAVEN[b.tool] || b.tool || '-'), 'Tijd: ' + b.tijd, 'Scherm: ' + (b.scherm || '-'), 'Browser: ' + (b.browser || '-'), 'Omschrijving: ' + (b.tekst || '-')].concat(b.fouten ? ['Foutmeldingen: ' + b.fouten] : [], b.bestanden ? ['Screenshots: ' + b.bestanden.replace(/\n/g, ', ')] : []).join('\n');
+
+function accountVenster(a) {
+  const nieuw = !a, zelf = a && a.id === S.ik.id, vast = a && (a.rol === 'hoofd' || zelf); a = a || { rol: 'gebruiker', verborgen: [], actief: true, naam: '', gebruikersnaam: '' };
+  venster(nieuw ? 'Account maken' : a.naam, '<form id="fAcc" data-id="' + esc(a.id || '') + '" novalidate style="display:grid;gap:14px"><p id="aMeld" class="melding fout" role="alert" hidden></p><div class="twee"><label class="veld"><span>Naam</span><input class="in" id="aNaam" maxlength="80" autocomplete="off" value="' + esc(a.naam) + '"></label><label class="veld"><span>Gebruikersnaam</span><input class="in" id="aGn" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="off" value="' + esc(a.gebruikersnaam) + '"' + (nieuw ? '' : ' disabled') + '></label></div>' +
+    (vast ? '' : '<div class="veld"><span>Rol</span><div class="pillen" id="aRol" role="group"><button type="button" data-doe="rol" data-id="gebruiker" aria-pressed="' + (a.rol === 'gebruiker') + '">Gebruiker</button><button type="button" data-doe="rol" data-id="beheerder" aria-pressed="' + (a.rol === 'beheerder') + '">Beheerder</button></div><small id="aUitleg">' + rolUitleg(a.rol) + '</small></div>' +
+      '<fieldset id="aDelen" style="border:0;padding:0;margin:0"' + (a.rol === 'beheerder' ? ' hidden' : '') + '><legend class="label meta" style="padding:0;margin-bottom:8px;font-weight:600">Deze gebruiker ziet</legend><div class="twee">' + Object.keys(ONDERDELEN).map(k => '<label class="vink"><input type="checkbox" data-deel="' + k + '"' + (a.verborgen.includes(k) ? '' : ' checked') + '> ' + ONDERDELEN[k] + '</label>').join('') + '</div></fieldset>') +
+    (zelf ? '<p class="meta">Je eigen wachtwoord wijzig je onder Mijn account.</p>' : nieuw ? wachtwoordVeld('aWoord', 'Wachtwoord') : '<details><summary>Nieuw wachtwoord geven</summary>' + wachtwoordVeld('aWoord', 'Nieuw wachtwoord') + '</details>') +
+    (nieuw || zelf ? '' : '<div class="acties">' + (a.geblokkeerdTot ? '<button type="button" class="licht klein" data-doe="accSlot">Van slot halen</button>' : '') + (a.apparaten.length ? '<button type="button" class="licht klein" data-doe="accUit">Overal uitloggen</button>' : '') + '<button type="button" class="licht klein" data-doe="accUren">Uren bekijken</button><button type="button" class="licht klein" data-doe="accAan">' + (a.actief ? 'Uitzetten' : 'Weer aanzetten') + '</button><button type="button" class="gevaar klein" data-doe="accWeg">Verwijderen</button></div>') + '</form>',
+  '<button class="licht" data-doe="sluit">Annuleren</button><button class="knop" form="fAcc" id="aKnop">' + (nieuw ? 'Account maken' : 'Opslaan') + '</button>');
+  if (nieuw && !telefoon()) $('#aNaam').focus();
+}
+const rolUitleg = r => (r === 'beheerder' ? 'Ziet alles, beheert accounts en instellingen. Kan niets aan de hoofdbeheerder veranderen.' : 'Ziet alleen wat hieronder aanstaat en kan niemand toevoegen.');
+async function bewaarAccount(f) {
+  const id = f.dataset.id, a = S.accounts.find(x => x.id === id), naam = $('#aNaam').value.trim(), gn = $('#aGn').value.trim().toLowerCase(), w = $('#aWoord') ? $('#aWoord').value : '', rolK = $('#aRol [aria-pressed="true"]'), rol = rolK ? rolK.dataset.id : null;
+  const meld = t => { const m = $('#aMeld'); m.textContent = t; m.hidden = false; $('#aKnop').disabled = false; };
+  if (!naam) return meld('Vul een naam in.');
+  if (!id && !/^[a-z0-9._@-]{2,60}$/.test(gn)) return meld('Een gebruikersnaam bestaat uit letters, cijfers, punt, streepje, _ of @, zonder spaties.');
+  if (!id || w) { const fout = wachtwoordFout(w, gn); if (fout) return meld(fout); }
+  const delen = $$('[data-deel]').filter(x => !x.checked).map(x => x.dataset.deel);
+  $('#aKnop').disabled = true;
+  try {
+    if (!id) S.accounts = await roep('accountMaak', { naam: naam, gebruikersnaam: gn, rol: rol, verborgen: delen, sleutel: await maakSleutel(gn, w) });
+    else {
+      S.accounts = await roep('accountWijzig', Object.assign({ id: id, naam: naam }, rol ? { rol: rol, verborgen: delen } : {}));
+      if (w) S.accounts = await roep('accountSleutel', { id: id, sleutel: await maakSleutel(a.gebruikersnaam, w) });
+    }
+    if (S.weergave === 'beheer') teken(true);
+    if (w) {
+      const t = 'Universe: ' + startUrl() + '\nGebruikersnaam: ' + gn + '\nWachtwoord: ' + w;
+      venster(id ? 'Nieuw wachtwoord staat klaar' : 'Account is gemaakt', '<p>Geef dit aan ' + esc(naam) + '. Het wachtwoord is hierna niet meer op te vragen.</p><div class="eenmalig" id="eenmalig"><span>' + esc(gn) + '</span><code>' + esc(w) + '</code></div>', '<button class="licht" data-doe="sluit">Klaar</button><button class="knop" data-doe="kopieer" data-tekst="' + esc(t) + '">Kopieer gegevens</button>');
+    } else { sluitVenster(); toast('Opgeslagen'); if (id === S.ik.id) ververs(); }
+  } catch (e) { if (S.token) meld(e.message); }
+}
+const startUrl = () => location.origin + location.pathname.replace(/index\.html$/, '');
+
+async function urenVanAnder(a) {
+  venster('Uren van ' + a.naam, '<p class="leeg">Laden…</p>', '<button class="licht" data-doe="sluit">Sluiten</button>');
+  try {
+    const r = await roep('urenVan', { id: a.id }), w = {}, inst = Object.assign({}, UREN_STANDAARD, r.inst || {});
+    r.uren.forEach(x => { const m = maandag(x.datum); (w[m] = w[m] || []).push(x); });
+    const o = overuren(r.uren, r.opnames, inst, vandaag());
+    $('#venster .inhoud').innerHTML = r.uren.length ? '<div class="cijfers" style="grid-template-columns:1fr 1fr"><div><b>' + duur(som(r.uren)) + '</b><span>Totaal</span></div><div><b>' + metTeken(o.saldo) + '</b><span>Saldo overuren</span></div></div>' + Object.keys(w).sort().reverse().map(m => '<div><div class="som hoofd"><span>Week ' + weekNr(m) + '</span><b>' + duur(som(w[m])) + '</b></div>' + w[m].sort((x, y) => (x.datum + x.van < y.datum + y.van ? -1 : 1)).map(x => '<div class="som"><span>' + voluit(x.datum) + (x.soort === 'blok' ? ', ' + x.van + ' tot ' + x.tot : x.toelichting ? '<br><span class="meta">' + esc(x.toelichting).replace(/\n/g, '<br>') + '</span>' : '') + '</span><b>' + duur(x.minuten) + '</b></div>').join('') + '</div>').join('') : '<p class="leeg">Nog geen uren ingevuld.</p>';
+  } catch (e) { const x = $('#venster .inhoud'); if (x) x.innerHTML = '<p class="melding let">' + esc(e.message) + '</p>'; }
+}
+
+/* ------------------------------------------------------------------ */
+/* Mijn account                                                        */
+/* ------------------------------------------------------------------ */
+function accountHtml() {
+  return '<div class="smal"><div class="kop"><div><h1>' + esc(S.ik.naam) + '</h1><p>' + esc(S.ik.gebruikersnaam) + ' · ' + ROLLEN[S.ik.rol] + '</p></div></div>' +
+    '<form class="kaart vorm" id="fWoord" novalidate style="margin-bottom:14px"><h2 style="font-size:16px">Wachtwoord wijzigen</h2><input type="text" name="username" autocomplete="username" value="' + esc(S.ik.gebruikersnaam) + '" hidden><p id="wMeld" class="melding fout" role="alert" hidden></p>' +
+    '<div class="veld"><label class="label" for="wOud">Huidig wachtwoord</label><div class="oog"><input class="in" id="wOud" type="password" autocomplete="current-password"><button type="button" data-doe="toon">Toon</button></div></div>' + wachtwoordVeld('wNieuw', 'Nieuw wachtwoord') + '<div><button class="knop" id="wKnop">Wijzigen</button></div><p class="meta">Je andere apparaten worden daarna uitgelogd. Weet je je huidige wachtwoord niet meer? ' + (S.ik.rol === 'hoofd' ? 'Voer in Apps Script nieuweInstallatiecode uit.' : 'Vraag een beheerder om een nieuw wachtwoord.') + '</p></form>' +
+    '<div class="kaart vorm"><h2 style="font-size:16px">Weergave en sessie</h2><div class="acties"><button class="licht" data-doe="thema">Wissel licht en donker</button><button class="licht" data-doe="uit">' + i('uit') + 'Uitloggen</button><button class="licht" data-doe="uitOveral">Op al mijn apparaten uitloggen</button></div></div></div>';
+}
+async function wijzigWoord() {
+  const oud = $('#wOud').value, nieuw = $('#wNieuw').value, meld = t => { const m = $('#wMeld'); m.textContent = t; m.hidden = false; $('#wKnop').disabled = false; };
+  if (!oud) return meld('Vul je huidige wachtwoord in.');
+  const f = wachtwoordFout(nieuw, S.ik.gebruikersnaam); if (f) return meld(f);
+  $('#wKnop').disabled = true;
+  try { await roep('wachtwoord', { oud: await maakSleutel(S.ik.gebruikersnaam, oud), nieuw: await maakSleutel(S.ik.gebruikersnaam, nieuw) }); teken(); toast('Je wachtwoord is gewijzigd'); } catch (e) { if (S.token) meld(e.message); }
+}
+
+/* ------------------------------------------------------------------ */
+/* Bug report                                                          */
+/* ------------------------------------------------------------------ */
+const fouten = [];
+const noteer = t => { fouten.unshift(kloktijd(new Date().toISOString()) + ' ' + String(t).slice(0, 300)); fouten.length = Math.min(6, fouten.length); };
+addEventListener('error', e => noteer(e.message + ' (' + (e.lineno || 0) + ')'));
+addEventListener('unhandledrejection', e => { const r = e.reason || {}; if (!r.code) noteer(r.message || r); });
+const bug = { soort: 'fout', afb: [], tekst: '' };
+function bugVenster() {
+  venster('Bug report', '<div class="veld"><span>Soort</span><div class="pillen" role="group">' + Object.keys(BUGSOORT).map(k => '<button data-doe="bugSoort" data-id="' + k + '" aria-pressed="' + (bug.soort === k) + '">' + BUGSOORT[k] + '</button>').join('') + '</div></div>' +
+    '<label class="veld"><span>Wat ging er mis, of hoe zie je het liever?</span><textarea class="in" id="bTekst" rows="4">' + esc(bug.tekst) + '</textarea></label><button class="zone" id="bZone" data-doe="bugKies">' + (telefoon() ? 'Tik om een screenshot te kiezen' : 'Plak een screenshot met Ctrl+V, sleep hem hierheen of klik om te kiezen') + '</button><input type="file" id="bBestand" accept="image/*" multiple hidden>' +
+    '<div class="plaatjes">' + bug.afb.map((a, n) => '<div><img src="' + a + '" alt="Screenshot ' + (n + 1) + '"><button data-doe="bugAfbWeg" data-id="' + n + '" aria-label="Screenshot weghalen">' + ICOON.kruis + '</button></div>').join('') + '</div><p id="bMeld" class="melding fout" role="alert" hidden></p>',
+  '<button class="licht" data-doe="sluit">Annuleren</button><button class="knop" id="bKnop" data-doe="bugStuur">Versturen</button>');
+  if (!telefoon()) $('#bTekst').focus();
+}
+async function bugPlaatjes(l) {
+  for (const f of Array.from(l).filter(x => /^image\//.test(x.type))) {
+    if (bug.afb.length >= 3) { toast('Maximaal drie screenshots per melding.'); break; }
+    try {
+      const url = URL.createObjectURL(f), im = new Image(); await new Promise((ok, mis) => { im.onload = ok; im.onerror = mis; im.src = url; });
+      const s = Math.min(1, 1600 / Math.max(im.width, im.height)), c = document.createElement('canvas'); c.width = Math.round(im.width * s); c.height = Math.round(im.height * s);
+      const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(im, 0, 0, c.width, c.height); URL.revokeObjectURL(url); bug.afb.push(c.toDataURL('image/jpeg', .82));
+    } catch (e) { toast('Deze afbeelding kan ik niet openen.'); }
+  }
+  bugVenster();
+}
+async function bugStuur() {
+  const k = $('#bKnop'), meld = t => { const m = $('#bMeld'); m.textContent = t; m.hidden = false; k.disabled = false; k.textContent = 'Versturen'; };
+  if (!bug.tekst.trim() && !bug.afb.length) return meld('Beschrijf wat er mis ging of voeg een screenshot toe.');
+  k.disabled = true; k.textContent = 'Versturen…';
+  try {
+    await roep('bugMeld', { soort: bug.soort, tekst: bug.tekst, afbeeldingen: bug.afb, tool: S.weergave, pagina: location.hash, versie: VERSIE, scherm: innerWidth + ' × ' + innerHeight + (telefoon() ? ' (telefoon)' : ''), browser: navigator.userAgent, fouten: fouten.join('\n') });
+    bug.tekst = ''; bug.afb = []; S.bugs = null; sluitVenster(); toast('Je melding is verstuurd'); ververs().catch(() => {});
+  } catch (e) { if (S.token) meld(e.code === 'net' ? 'Versturen lukt nu niet, er is geen verbinding. Je tekst blijft staan zolang Universe open is.' : e.message); }
+}
+
+/* ------------------------------------------------------------------ */
+/* Venster, vraag en toast                                             */
+/* ------------------------------------------------------------------ */
+const V = $('#venster');
+const leegVenster = () => { const t = $('#toast'); if (V.contains(t)) document.body.appendChild(t); V.innerHTML = ''; };
+function venster(titel, inhoud, voet) { leegVenster(); V.innerHTML = '<header><h2 id="vTitel">' + esc(titel) + '</h2><button class="ikoon" data-doe="sluit" aria-label="Sluiten">' + i('kruis') + '</button></header><div class="inhoud">' + inhoud + '</div><footer>' + voet + '</footer>'; if (!V.open) V.showModal(); }
+let vraagAntw = null;
+function sluitVenster() { if (V.open) V.close(); }
+V.addEventListener('close', () => { leegVenster(); if (vraagAntw) { vraagAntw(false); vraagAntw = null; } });
+V.addEventListener('click', e => { if (e.target === V) sluitVenster(); });
+function vraag(tekst, knop) { return new Promise(ok => { venster('Even checken', '<p>' + esc(tekst) + '</p>', '<button class="licht" data-doe="sluit">Annuleren</button><button class="gevaar" data-doe="ja">' + esc(knop) + '</button>'); vraagAntw = ok; }); }
+let toastTimer = null, toastActie = null;
+function toast(tekst, knop, actie) {
+  const t = $('#toast'); t.innerHTML = '<span>' + esc(tekst) + '</span>' + (knop ? '<button data-doe="toastKnop">' + esc(knop) + '</button>' : ''); toastActie = actie || null;
+  // Boven een open venster uit: de toast gaat mee de bovenste laag in.
+  (V.open ? V : document.body).appendChild(t); void t.offsetWidth; t.classList.add('zien'); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('zien'), knop ? 7000 : 3200);
+}
+
+/* ------------------------------------------------------------------ */
+/* Knoppen                                                             */
+/* ------------------------------------------------------------------ */
+const doelAcc = () => S.accounts.find(x => x.id === $('#fAcc').dataset.id);
+async function accDoe(fn, args, tekst) { try { S.accounts = await roep(fn, args); sluitVenster(); if (S.weergave === 'beheer') teken(true); toast(tekst); } catch (e) { if (S.token) toast(e.message); } }
+const DOE = {
+  opnieuw: () => start(), uit: () => logUit(), uitOveral: () => logUit(true), sluit: sluitVenster, ja: () => { const f = vraagAntw; vraagAntw = null; sluitVenster(); if (f) f(true); },
+  toastKnop: () => { $('#toast').classList.remove('zien'); if (toastActie) toastActie(); },
+  toon: el => { const v = $('input', el.parentNode); v.type = v.type === 'password' ? 'text' : 'password'; el.textContent = v.type === 'password' ? 'Toon' : 'Verberg'; },
+  genereer: el => { const v = $('#' + el.dataset.voor); v.value = genereer(); v.type = 'text'; const k = $('button', v.parentNode); if (k) k.textContent = 'Verberg'; v.select(); },
+  ververs: () => { S.accounts = S.bugs = null; ververs(true).then(() => { verstuur(); teken(true); toast('Bijgewerkt'); }).catch(e => { if (S.token) toast(e.message); }); },
+  bug: bugVenster, thema: () => zetThema(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark', true),
+  toolLeeg: el => { if (!beheerder()) return toast('Voor deze tool is nog geen link ingevuld. Vraag een beheerder.'); S.beheer = 'tools'; ga('beheer'); const v = $('#tl-' + el.dataset.id); if (v) v.focus(); },
+  // indeling
+  kiesIndeling: el => { indeling().huidig = el.dataset.id; bewaarIndeling(); teken(true); },
+  bewerk: () => { S.bewerk = !S.bewerk; teken(true); },
+  tegelWeg: el => { const h = huidigeIndeling(), n = h.tegels.findIndex(t => t.id === el.dataset.id), t = h.tegels[n]; h.tegels.splice(n, 1); bewaarIndeling(); teken(true); toast(TEGELS[t.type].naam + ' weggehaald', 'Ongedaan maken', () => { h.tegels.splice(n, 0, t); bewaarIndeling(); teken(true); }); },
+  indKopie: () => { const v = indeling(), k = kopie(huidigeIndeling()); k.id = nieuwId('i'); k.naam = (k.naam + ' kopie').slice(0, 30); k.tegels.forEach(t => { t.id = nieuwId('t'); }); v.lijst.push(k); v.huidig = k.id; bewaarIndeling(); teken(true); },
+  indWeg: () => { const v = indeling(), h = huidigeIndeling(), n = v.lijst.indexOf(h); v.lijst.splice(n, 1); v.huidig = v.lijst.find(x => x.id !== 'mobiel').id; S.bewerk = false; bewaarIndeling(); teken(); toast(h.naam + ' verwijderd', 'Ongedaan maken', () => { v.lijst.splice(n, 0, h); v.huidig = h.id; bewaarIndeling(); teken(); }); },
+  // notities
+  onderwerp: el => { S.nieuw.onderwerp = S.nieuw.onderwerp === el.dataset.id ? '' : el.dataset.id; $$('[data-doe="onderwerp"]').forEach(k => k.setAttribute('aria-pressed', S.nieuw.onderwerp === k.dataset.id)); },
+  vastzetten: () => { S.nieuw.vast = !S.nieuw.vast; $$('[data-doe="vastzetten"]').forEach(k => k.setAttribute('aria-pressed', S.nieuw.vast)); },
+  archief: el => { S.archief = !!el.dataset.id; teken(); },
+  notKlaar: el => { const n = S.d.notities.find(x => x.id === el.dataset.id); if (n) { muteer(notItem(n, { klaar: n.klaar ? '' : new Date(NU()).toISOString() })); teken(true); } },
+  notWijzig: el => { const n = S.d.notities.find(x => x.id === el.dataset.id); if (!n) return; venster('Notitie wijzigen', '<form id="fNot" data-id="' + esc(n.id) + '" style="display:grid;gap:14px"><label class="veld"><span>Notitie</span><textarea class="in" id="nTekst" rows="5" maxlength="4000">' + esc(n.tekst) + '</textarea></label><label class="veld"><span>Onderwerp</span><select class="in" id="nOnd"><option value="">Geen</option>' + Object.keys(ONDERWERPEN).map(k => '<option value="' + k + '"' + (n.onderwerp === k ? ' selected' : '') + '>' + ONDERWERPEN[k] + '</option>').join('') + '</select></label><label class="vink"><input type="checkbox" id="nVast"' + (n.soort === 'vast' ? ' checked' : '') + '> Vastgezet tot afgevinkt</label></form>', '<button class="gevaar" data-doe="notWeg" data-id="' + esc(n.id) + '">Verwijderen</button><button class="knop" form="fNot">Opslaan</button>'); },
+  notWeg: el => { const n = S.d.notities.find(x => x.id === el.dataset.id); sluitVenster(); if (!n) return; muteer({ soort: 'notitie', id: n.id, weg: true }); teken(true); toast('Notitie verwijderd', 'Ongedaan maken', () => { muteer(notItem(n)); teken(true); }); },
+  // uren
+  week: el => { typKlaar(); const n = +el.dataset.id; S.week = n ? plus(S.week, n) : maandag(vandaag()); S.dag = S.week === maandag(vandaag()) ? vandaag() : n < 0 ? plus(S.week, 6) : S.week; teken(); },
+  dag: el => { typKlaar(); S.dag = el.dataset.id; if (telefoon()) teken(true); else $('#dag-' + S.dag).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); },
+  blokErbij: el => { const d = el.dataset.id, x = { id: nieuwId('b'), datum: d, van: '', tot: '', pauze: '', event: dagEvent(d) }; (S.concept[d] = S.concept[d] || []).push(x); hertekenDag(d); $('#v-' + x.id).focus(); },
+  blokWeg: el => { const id = el.dataset.id, d = el.closest('[data-dag]').dataset.dag, x = S.d.uren.find(r => r.id === id); if (S.concept[d]) S.concept[d] = S.concept[d].filter(c => c.id !== id); if (x) { muteer({ soort: 'uren', id: id, weg: true }); toast('Blok verwijderd', 'Ongedaan maken', () => { muteer(blokItem(x)); hertekenDag(d); ververUren(d); }); } hertekenDag(d); ververUren(d); },
+  opnameWeg: el => { const x = S.d.opnames.find(r => r.id === el.dataset.id); muteer({ soort: 'opname', id: x.id, weg: true }); ververUren(); toast('Opname verwijderd', 'Ongedaan maken', () => { muteer({ soort: 'opname', id: x.id, datum: x.datum, minuten: getal(x.minuten), toelichting: x.toelichting || '' }); ververUren(); }); },
+  wim: () => { typKlaar(); const m = wimMail(); if (m.leeg) return toast('In deze week staan nog geen uren.'); venster('Mail voor Wim', '<p class="meta">Onderwerp: ' + esc(m.onderwerp) + '</p><div class="wim">' + m.html + '</div>', '<a class="licht" href="mailto:wim@dutchweek.nl?subject=' + encodeURIComponent(m.onderwerp) + '&body=' + encodeURIComponent(m.tekst) + '">Openen in mail</a><button class="knop" data-doe="wimKopie">Kopieer met opmaak</button>'); },
+  wimKopie: async () => { const m = wimMail(); toast((await kopieer(m.tekst, m.html)) ? 'Gekopieerd, plak hem in Outlook' : 'Kopiëren lukt niet in deze browser. Selecteer de tekst met de hand.'); },
+  overnemen: async el => { el.disabled = true; el.textContent = 'Bezig met overnemen…'; try { const r = await roep('urenOvernemen'); await ververs(true); teken(true); venster('Urenlogboek overgenomen', '<p>' + (r.dagen ? r.dagen + (r.dagen === 1 ? ' dag' : ' dagen') + ' overgenomen, samen ' + duurVoluit(r.minuten) + '.' : 'Er waren geen nieuwe dagen om over te nemen.') + (r.opnames ? ' Ook ' + r.opnames + ' opnames van overuren zijn mee.' : '') + (r.overgeslagen ? ' ' + r.overgeslagen + (r.overgeslagen === 1 ? ' dag stond' : ' dagen stonden') + ' er al.' : '') + '</p>', '<button class="knop" data-doe="sluit">Klaar</button>'); } catch (e) { if (S.token) { toast(e.message); teken(true); } } },
+  // beheer
+  beheerTab: el => { S.beheer = el.dataset.id; teken(); }, accNieuw: () => accountVenster(), accWijzig: el => accountVenster(S.accounts.find(a => a.id === el.dataset.id)),
+  rol: el => { $$('#aRol button').forEach(b => b.setAttribute('aria-pressed', b === el)); $('#aUitleg').textContent = rolUitleg(el.dataset.id); $('#aDelen').hidden = el.dataset.id === 'beheerder'; },
+  accSlot: () => accDoe('accountWijzig', { id: doelAcc().id, deblokkeer: true }, 'Het account is van slot'), accUit: () => accDoe('accountUitloggen', { id: doelAcc().id }, 'Overal uitgelogd'), accUren: () => urenVanAnder(doelAcc()),
+  accAan: () => { const a = doelAcc(); accDoe('accountWijzig', { id: a.id, actief: !a.actief }, a.actief ? a.naam + ' kan niet meer inloggen' : a.naam + ' kan weer inloggen'); },
+  accWeg: async () => { const a = doelAcc(); if (await vraag('Account van ' + a.naam + ' verwijderen? Inloggen kan daarna niet meer. De ingevulde uren blijven in de Sheet staan.', 'Verwijderen')) accDoe('accountWeg', { id: a.id }, 'Account verwijderd'); },
+  kopieer: async el => toast((await kopieer(el.dataset.tekst)) ? 'Gekopieerd' : 'Kopiëren lukt niet. Selecteer de gegevens met de hand.'),
+  bugSoort: el => { bug.soort = el.dataset.id; $$('[data-doe="bugSoort"]').forEach(b => b.setAttribute('aria-pressed', b === el)); }, bugKies: () => $('#bBestand').click(), bugAfbWeg: el => { bug.afb.splice(+el.dataset.id, 1); bugVenster(); }, bugStuur: bugStuur,
+  bugKopie: async el => { const l = el.dataset.id ? S.bugs.filter(b => b.id === el.dataset.id) : S.bugs.filter(b => b.status === 'open'); toast((await kopieer(l.map(bugTekst).join('\n\n'))) ? 'Gekopieerd, plak het in de chat' : 'Kopiëren lukt niet in deze browser.'); },
+  bugStatus: async el => { const b = S.bugs.find(x => x.id === el.dataset.id); try { S.bugs = await roep('bugStatus', { id: b.id, status: b.status === 'open' ? 'opgelost' : 'open' }); S.d.bugsOpen = S.bugs.filter(x => x.status === 'open').length; teken(true); } catch (e) { if (S.token) toast(e.message); } }
+};
+
+function ga(naar) { typKlaar(); S.bewerk = false; if (naar === 'uren') { S.week = maandag(vandaag()); S.dag = vandaag(); } if (location.hash.slice(1) === naar || (naar === 'start' && !location.hash)) { S.weergave = naar; teken(); } else location.hash = naar; }
+addEventListener('hashchange', () => { if (!S.token && location.hash === '#herstel') return tekenInrichten(true); if (!S.d) return; const n = location.hash.slice(1) || 'start'; S.weergave = WEERGAVEN[n] && (mag(n)) ? n : 'start'; if (S.weergave === 'uren' && !S.week) { S.week = maandag(vandaag()); S.dag = vandaag(); } S.bewerk = false; teken(); });
+
+document.addEventListener('click', e => {
+  const g = e.target.closest('[data-ga]'); if (g) { e.preventDefault(); return ga(g.dataset.ga); }
+  const d = e.target.closest('[data-doe]'); if (d && DOE[d.dataset.doe]) { if (d.tagName === 'A' || d.type !== 'submit' || !d.form) e.preventDefault(); DOE[d.dataset.doe](d); }
+});
+document.addEventListener('toggle', e => { if (e.target.dataset && e.target.dataset.open) S[e.target.dataset.open] = e.target.open; }, true);
+document.addEventListener('input', e => {
+  const t = e.target;
+  if (t.matches('[data-groei]')) groei(t);
+  if (/Not$/.test(t.id) && t.closest('.not-in')) Kluis.zet('notitieConcept', t.value);
+  else if (t.id === 'zoekNot') $('#archiefLijst').innerHTML = archiefLijst(t.value.trim().toLowerCase());
+  else if (t.id === 'bTekst') bug.tekst = t.value;
+  else if (t.id === 'indNaam') { huidigeIndeling().naam = t.value.trim() || 'Naamloos'; straks(bewaarIndeling); }
+  else if (t.dataset.veld && t.closest('[data-dag]')) { if (['toelichting', 'kmToelichting'].includes(t.dataset.veld)) straks(() => urenVeld(t)); else if (['duur', 'pauze'].includes(t.dataset.veld) || (t.type === 'time' && t.value)) urenVeld(t); }
+});
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.dataset.veld && t.closest('[data-dag]')) { if (typActie) { clearTimeout(typTimer); typActie = null; } urenVeld(t, true); }
+  else if (t.dataset.inst) instVeld(t);
+  else if (t.id === 'indErbij' && t.value) { huidigeIndeling().tegels.push(tg(t.value, TEGELS[t.value].w, TEGELS[t.value].h)); bewaarIndeling(); teken(true); }
+  else if (t.dataset.tool) roep('toolZet', { id: t.dataset.tool, url: t.value.trim() }).then(l => { S.d.tools = l; bewaarBeeld(); t.classList.remove('mis'); toast('Link opgeslagen'); }).catch(x => { t.classList.add('mis'); toast(x.message); });
+  else if (t.id === 'bBestand') bugPlaatjes(t.files);
+});
+document.addEventListener('submit', e => {
+  e.preventDefault(); const f = e.target;
+  if (f.id === 'fLogin' || f.id === 'fInricht') login(f.id === 'fInricht');
+  else if (f.dataset.vorm === 'notitie') bewaarNieuweNotitie($('textarea', f));
+  else if (f.dataset.vorm === 'opname') { const m = urenRuim($('#opU').value.trim()) || leesDuur($('#opU').value), d = $('#opD').value; if (!m || isNaN(m) || !d) return toast('Vul een datum en het aantal uren in, bijvoorbeeld 4u.'); muteer({ soort: 'opname', id: nieuwId('o'), datum: d, minuten: m, toelichting: $('#opT').value.trim() }); document.activeElement.blur(); S.opOpen = false; teken(true); toast('Opname geboekt'); }
+  else if (f.id === 'fNot') { const n = S.d.notities.find(x => x.id === f.dataset.id), t = $('#nTekst').value.trim(); if (!t) return $('#nTekst').focus(); const o = { tekst: t, onderwerp: $('#nOnd').value, type: $('#nVast').checked ? 'vast' : 'dag' }; sluitVenster(); if (n) muteer(notItem(n, o)); teken(true); }
+  else if (f.id === 'fAcc') bewaarAccount(f); else if (f.id === 'fWoord') wijzigWoord();
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && !e.shiftKey && !telefoon() && e.target.matches && e.target.matches('.not-in textarea')) { e.preventDefault(); return bewaarNieuweNotitie(e.target); }
+  if (e.key === 'Enter' && e.target.matches && e.target.matches('.dag input, .inst input, [data-tool]')) return e.target.blur();
+  if (!S.d || V.open || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+  if (e.key.toLowerCase() === 'b') { e.preventDefault(); bugVenster(); } else if (e.key.toLowerCase() === 'd') DOE.thema();
+});
+document.addEventListener('paste', e => { if (V.open && $('#bZone')) { const l = Array.from((e.clipboardData || {}).files || []); if (l.length) { e.preventDefault(); bugPlaatjes(l); } } });
+['dragover', 'drop', 'dragleave'].forEach(s => document.addEventListener(s, e => { const z = e.target.closest && e.target.closest('#bZone'); if (V.open) e.preventDefault(); if (!z) return; z.classList.toggle('over', s === 'dragover'); if (s === 'drop') bugPlaatjes(e.dataTransfer.files); }));
+
+async function login(eerste) {
+  const naam = $('#lNaam').value.trim(), w = $('#lWoord').value, blijven = $('#lBlijf').checked, knop = $('#lKnop'), tekst = knop.textContent, meld = t => { const m = $('#lMeld'); m.textContent = t; m.className = 'melding fout'; m.hidden = false; knop.disabled = false; knop.textContent = tekst; };
+  if (!naam || !w) return meld('Vul je gebruikersnaam en wachtwoord in.');
+  if (eerste) { const f = !$('#iCode').value.trim() ? 'Vul de installatiecode in.' : $('#iNaam') && !$('#iNaam').value.trim() ? 'Vul je naam in.' : wachtwoordFout(w, naam); if (f) return meld(f); }
+  knop.disabled = true; knop.textContent = 'Even geduld…';
+  try {
+    const ap = /iPhone/.test(navigator.userAgent) ? 'iPhone' : /iPad/.test(navigator.userAgent) ? 'iPad' : /Android/.test(navigator.userAgent) ? 'Android' : /Mac/.test(navigator.userAgent) ? 'Mac' : /Windows/.test(navigator.userAgent) ? 'Windows' : 'Computer';
+    begin(await roep(eerste ? 'inrichten' : 'login', { gebruikersnaam: naam, sleutel: await maakSleutel(naam, w), blijven: blijven, apparaat: ap, code: eerste ? $('#iCode').value : undefined, naam: eerste && $('#iNaam') ? $('#iNaam').value.trim() : undefined }), blijven);
+  } catch (e) { if ($('#lMeld')) meld(e.message); }
+}
+
+/* ------------------------------------------------------------------ */
+/* Opstarten                                                           */
+/* ------------------------------------------------------------------ */
+function zetThema(t, bewaar) { document.documentElement.dataset.theme = t; const m = $('meta[name="theme-color"]'); if (m) m.content = t === 'dark' ? '#141B22' : '#FFFFFF'; if (bewaar) { Kluis.zet('thema', t); if (S.d && !V.open) hertekenRustig(); } }
+function start() {
+  if (!TEST && window.top !== window.self) { wortel.innerHTML = '<div class="laden"><p>Open Universe rechtstreeks in je browser.</p></div>'; return; }
+  if (!TEST && !/^https:\/\/script\.google\.com\/.+\/exec$/.test(API_URL) && !/^http:\/\/localhost/.test(API_URL)) { wortel.innerHTML = '<div class="laden"><span class="logo" style="animation:none"></span><p>Universe is nog niet gekoppeld. Zet in config.js de link van je web-app, die eindigt op /exec.</p></div>'; return; }
+  const s = Kluis.lees('sessie') || Kluis.lees('sessie', true);
+  if ((!s || !s.token) && location.hash === '#herstel') return tekenInrichten(true);
+  if (!s || !s.token) {
+    tekenLogin();
+    roep('status').then(r => { if (!r.ingericht && !S.token) tekenInrichten(); }).catch(e => { const m = $('#lMeld'); if (m && !S.token) { m.hidden = false; m.className = 'melding let'; m.textContent = e.code === 'net' ? 'Je hebt nu geen verbinding. Inloggen kan zodra je weer bereik hebt.' : e.message; } });
+    return;
+  }
+  S.token = s.token; S.ik = s.ik; S.blijven = s.blijven;
+  const b = Kluis.lees(beeldSleutel(), !S.blijven), h = location.hash.slice(1);
+  if (WEERGAVEN[h]) S.weergave = h;
+  if (b && b.d) { S.ik = b.ik; S.d = b.d; S.laatst = b.laatst; Wacht.lees().forEach(it => pasToe(S.d, it)); teken(); } else tekenLaden('Je gegevens worden opgehaald');
+  ververs().then(() => verstuur()).catch(e => { if (S.token && !S.d) tekenLaden(e.message, true); });
+}
+addEventListener('online', () => { if (S.token) { herkansing = 0; ververs().then(() => verstuur()).catch(() => {}); } });
+addEventListener('offline', () => zetLos(true));
+document.addEventListener('visibilitychange', () => {
+  if (!S.token) return;
+  if (document.visibilityState === 'hidden') { typKlaar(); verstuur({ afsluiten: true }); }
+  else if (NU() - S.laatst > 60000) ververs().then(() => verstuur()).catch(() => {});
+});
+setInterval(() => { if (S.token && document.visibilityState === 'visible' && !S.bewerk && (S.los || NU() - S.laatst > 240000)) ververs().then(() => verstuur()).catch(() => {}); }, 20000);
+// Alleen als het toestel echt wisselt, bijvoorbeeld een ander scherm of de keuze in de testomgeving.
+function controleerToestel() { const t = toestel(); if (t === document.documentElement.dataset.toestel) return; document.documentElement.dataset.toestel = t; S.bewerk = false; if (S.weergave === 'vandaag' && t === 'laptop') S.weergave = 'start'; if (S.d) teken(); }
+addEventListener('resize', controleerToestel);
+let dagNu = vandaag(); setInterval(() => { if (vandaag() !== dagNu) { dagNu = vandaag(); if (S.d) hertekenRustig(); } }, 60000);
+
+if ('serviceWorker' in navigator && !TEST && window.isSecureContext) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+  navigator.serviceWorker.addEventListener('message', e => { if (e.data === 'nieuw') toast('Er staat een nieuwe versie van Universe klaar', 'Openen', () => { typKlaar(); verstuur({ afsluiten: true }); location.reload(); }); });
+}
+start();
+
+</script>
+</body>
+</html>
